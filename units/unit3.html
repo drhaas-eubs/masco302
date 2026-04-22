@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Unit 3 — From the Idea to the Product · MASCO302</title>
+<link rel="stylesheet" href="../assets/styles.css" />
+<meta name="robots" content="noindex,nofollow" />
+<style>
+  body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+  input, textarea { -webkit-user-select: text; user-select: text; }
+  @media print { body * { display: none !important; } body::before { content: "MASCO302 — © 2026 Dr. Hildegard Haas · EU Business School. Printing is disabled."; display: block; font-family: Arial; font-size: 14pt; color: #C8102E; text-align: center; margin-top: 20mm; } }
+</style>
+<script>
+  document.addEventListener('contextmenu', e => e.preventDefault());
+  document.addEventListener('copy', e => { e.preventDefault(); if (e.clipboardData) e.clipboardData.setData('text/plain', 'MASCO302 © 2026 Dr. Hildegard Haas — content protected.'); });
+  document.addEventListener('cut', e => e.preventDefault());
+  document.addEventListener('keydown', e => {
+    if ((e.ctrlKey || e.metaKey) && ['c','x','p','s','u'].includes(e.key.toLowerCase())) {
+      if (!['INPUT','TEXTAREA'].includes(e.target.tagName)) e.preventDefault();
+    }
+    if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && ['I','J','C'].includes(e.key))) e.preventDefault();
+  });
+  window.addEventListener('beforeprint', e => { document.body.style.display = 'none'; setTimeout(() => { document.body.style.display = ''; }, 100); });
+</script>
+</head>
+<body oncopy="return false" oncut="return false" oncontextmenu="return false">
+  <div class="top-band"><strong>MASCO302</strong><span class="dot">·</span>New Product Development for Growth<span class="dot">·</span>© 2026 Dr. Hildegard Haas<span class="dot">·</span>EU Business School</div>
+  <div class="banner">
+    <div class="course-meta">MASCO302 · Masters Level 7 · EU Business School</div>
+    <h1>New Product Development for Growth</h1>
+    <div class="tagline">Project-based course following the Lean Startup method — ideation to go-to-market</div>
+    <div class="author-line">Dr. Hildegard Haas · <a href="mailto:hildegard.haas@euruni.edu">hildegard.haas@euruni.edu</a> · <a href="https://www.euruni.edu">www.euruni.edu</a></div>
+  </div>
+  <div class="back-link"><a href="../index.html">← Back to Course Overview</a></div>
+
+  <div class="page-head">
+    <div class="kicker">MASCO302 · Unit 3 · Weeks 4–6</div>
+    <h1>From the Idea to the Product</h1>
+    <div class="subtitle">Lean Canvas, Problem–Solution Fit, MVP, Iteration, and Product–Market Fit</div>
+    <div class="instructions">Click any framework card to open it in detail</div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card"><div class="stat-num">7</div><div class="stat-label">Slibraries</div></div>
+    <div class="stat-card"><div class="stat-num">35</div><div class="stat-label">Frameworks</div></div>
+    <div class="stat-card"><div class="stat-num">10–16</div><div class="stat-label">Sets</div></div>
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="fwSearch" placeholder="🔍 Search 120 frameworks…" autocomplete="off" />
+    <div id="fwSearchResults"></div>
+  </div>
+  <script>
+  (function(){
+    const SEARCH_INDEX = [{"n":"NPD Failure Statistics","d":"~70–80% of new products fail; disciplined process halves that rate.","u":1,"s":1,"ut":"The Project"},{"n":"The Innovator's Dilemma","d":"Why great firms fail by listening too closely to today's best customers.","u":1,"s":1,"ut":"The Project"},{"n":"Three Horizons of Growth","d":"Core, emerging, and disruptive innovation portfolio balance.","u":1,"s":1,"ut":"The Project"},{"n":"Jobs-to-be-Done (JTBD) Lens","d":"Customers 'hire' products to make progress in a specific circumstance.","u":1,"s":1,"ut":"The Project"},{"n":"Diffusion of Innovation Curve","d":"Five adopter categories shaping product launch sequencing.","u":1,"s":1,"ut":"The Project"},{"n":"Kolb's Experiential Learning Cycle","d":"Four-stage loop — concrete experience, reflective observation, abstract conceptualisation, active experimentation — that","u":1,"s":2,"ut":"The Project"},{"n":"Active Learning Typology","d":"Presentation, Case, Role Play, Hackathon, Business Challenge.","u":1,"s":2,"ut":"The Project"},{"n":"Double-Loop Learning","d":"Revise mental models, not just actions, when evidence contradicts assumptions.","u":1,"s":2,"ut":"The Project"},{"n":"Thumbnail Thinking","d":"Build a mental catalogue of visuals; pattern-match under pressure.","u":1,"s":2,"ut":"The Project"},{"n":"Slibrary Concept","d":"Curated libraries of single-slide frameworks organised by domain.","u":1,"s":2,"ut":"The Project"},{"n":"Project Charter","d":"One-page founding document: purpose, scope, stakeholders, risks, milestones, budget.","u":1,"s":3,"ut":"The Project"},{"n":"SMART+R Goals","d":"Specific, Measurable, Achievable, Relevant, Time-bound + Reviewable.","u":1,"s":3,"ut":"The Project"},{"n":"Stakeholder Analysis","d":"Systematic identification, attribute assessment, and engagement planning per stakeholder.","u":1,"s":3,"ut":"The Project"},{"n":"Stakeholder Map","d":"Power × Interest grid placing each stakeholder in one of four engagement quadrants.","u":1,"s":3,"ut":"The Project"},{"n":"Team Alignment Map","d":"Joint objectives, commitments, resources, risks (Strategyzer format).","u":1,"s":3,"ut":"The Project"},{"n":"Working Agreement Canvas","d":"Explicit norms on meetings, decisions, conflict, and communication.","u":1,"s":3,"ut":"The Project"},{"n":"RACI Matrix","d":"Responsible / Accountable / Consulted / Informed clarity per task.","u":1,"s":3,"ut":"The Project"},{"n":"Kanban Flow Visualisation","d":"Limit work-in-progress; make flow and blockers visible.","u":1,"s":3,"ut":"The Project"},{"n":"Agile Manifesto","d":"Four core values and twelve principles that define Agile product development.","u":1,"s":4,"ut":"The Project"},{"n":"Scrum Framework","d":"Three roles (Product Owner, Scrum Master, Team), three artifacts, five events.","u":1,"s":4,"ut":"The Project"},{"n":"Sprint Cycle","d":"Fixed time-box (1–4 weeks) of plan → build → review → retrospect to ship a potentially shippable increment.","u":1,"s":4,"ut":"The Project"},{"n":"User Story","d":"'As a [user], I want [goal], so that [benefit]' — lightweight, customer-centred requirement format.","u":1,"s":4,"ut":"The Project"},{"n":"Agile Ceremonies","d":"Sprint Planning, Daily Standup, Sprint Review, Retrospective — the four recurring team rhythms.","u":1,"s":4,"ut":"The Project"},{"n":"Waterfall Model","d":"Sequential hand-offs; fit for certain requirements and regulated environments.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"BAH Model (Booz Allen Hamilton)","d":"Seven-stage classical new-product process; still taught in FMCG.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Development Funnel","d":"Narrowing from many ideas to few launches with formal screens.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Cooper's Stage-Gate","d":"Phased process with explicit Go/Kill gates; discipline for capital-intensive NPD.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Trott's Integrated Model","d":"Parallel activities across marketing, R&D, and operations with knowledge flows.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Design Thinking","d":"Empathise, Define, Ideate, Prototype, Test — problem-first design.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Double Diamond","d":"Discover–Define–Develop–Deliver with two divergence/convergence cycles.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Lean Startup (BML)","d":"Build–Measure–Learn loops with validated learning as unit of progress.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Scrum & Agile","d":"Iterative delivery in sprints with cross-functional teams.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Dual-Track Agile","d":"Parallel discovery + delivery tracks; keeps backlog evidence-based.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Cynefin Framework","d":"Simple / Complicated / Complex / Chaotic contexts demand different approaches.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Stacey Matrix","d":"Certainty × Agreement: plan, negotiate, or experiment.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Exploration vs Exploitation (Ambidexterity)","d":"Firms need distinct structures for new and existing business.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Discovery-Driven Planning","d":"Reverse income statement; test assumptions cheapest first.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Design Sprint (5-day)","d":"Compressed hybrid method for answering critical product questions.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Validated Learning","d":"Empirical evidence of what customers want, not what they say.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Build–Measure–Learn Loop","d":"The fundamental feedback cycle; optimise loop speed, not output.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Lean Canvas","d":"One-page business model adapted for early-stage startups.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Innovation Accounting","d":"Metrics for progress when revenue is zero: cohort-based learning milestones.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Vanity vs Actionable Metrics","d":"Distinguish metrics that flatter vs those that drive decisions.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Assumptions Map (Desirability/Feasibility/Viability)","d":"Sort hypotheses by risk & evidence to prioritise testing order.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Riskiest Assumption Test (RAT)","d":"Test the single assumption that would kill the business if wrong.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Strategyzer Test Card","d":"Hypothesis, test, metric, criterion — in a single canvas.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Fake-door / Landing Page Test","d":"Signal-demand via a landing page before building.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Strategyzer Learning Card","d":"Observation, insight, decision, next action after a test.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Runway Triangle","d":"Runway = Cash / Burn; pivots must be decided inside the triangle.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Engine of Growth (Sticky/Viral/Paid)","d":"Which engine drives sustainable growth determines which metrics matter.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Failed-Path Audit","d":"Post-mortem on why a cohort didn't convert; distinguishes signal from noise.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Pivot vs Persevere Decision","d":"Innovation-accounting evidence guides the monthly pivot-or-persevere meeting.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Ten Pivot Typologies (Ries)","d":"Zoom-in, zoom-out, customer segment, need, platform, business architecture, value capture, engine of growth, channel, te","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"The Mom Test","d":"Interview technique that extracts evidence from people inclined to flatter you.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Jobs-to-be-Done Interview","d":"Reconstruct the timeline of first thought → first use.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Problem Interview Script","d":"Structure focused on past behaviour, not future intent.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Five Whys","d":"Surface root cause beneath symptomatic complaints.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Problem Tree","d":"Root causes → core problem → effects; visualise problem space.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Landing Page MVP","d":"Signal demand via conversion on a page describing the promise.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Prototype MVP","d":"Clickable or physical mock-up to test usability and desirability.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Wizard-of-Oz MVP","d":"Product looks automated; humans operate behind the curtain.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Concierge MVP","d":"Manual delivery of service before automating; highest-fidelity signal.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Single-Feature MVP","d":"Ship one complete job-solution, nothing else; invite depth over breadth.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Problem–Solution Fit Canvas","d":"Map evidence of (a) problem existence and (b) solution desirability.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Leading vs Lagging Indicators","d":"Signal today vs measurement tomorrow — design for leading indicators.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Strategyzer Experiment Library","d":"44 validated experiments with fidelity, cost, and evidence strength.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Smoke Test Framework","d":"Pre-launch demand test via landing page + paid click sample.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"False-Positive Guard","d":"Detect survivorship, confirmation, and sampling bias in MVP data.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Jobs-to-be-Done (JTBD) Framework","d":"Functional, emotional, social dimensions of the job.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Pain Gain Map","d":"Visual segment-level pain & gain ranking.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Outcome-Driven Innovation (ODI)","d":"Identify under-served customer outcomes using importance–satisfaction gaps.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Value Proposition Canvas","d":"Jobs, pains, gains mapped to products, pain relievers, gain creators.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Fit–Feedback Loop","d":"Proof-of-fit evidence drives VP iteration each cycle.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Product–Market Fit Pyramid","d":"Target customer → Underserved needs → VP → Feature set → UX.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Retention Curve Flattening","d":"Cohort retention curves that flatten above zero indicate PMF; curves that decay to zero do not.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Sean Ellis 40% Test","d":"'How disappointed would you be if you could no longer use this product?' — 40%+ 'Very disappointed' = PMF signal.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Net Promoter Score (NPS)","d":"Promoter minus Detractor %; complement — not substitute — for retention analysis.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Superhuman PMF Engine","d":"Iteratively improve VP for those who would be 'very disappointed' until threshold passes.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Jobs-Based Segmentation","d":"Segment by job-to-be-done rather than demographics.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Ideal Customer Profile (ICP)","d":"Firmographic + behavioural + psychographic portrait of the customer with highest LTV-to-CAC ratio.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Beachhead Market","d":"Narrow initial segment for concentrated learning and referenceability.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Bowling Pin Strategy","d":"Sequence adjacent segments; each prior segment knocks the next forward.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Crossing the Chasm","d":"Early adopter → early majority gap requires a whole-product pivot.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Category Design","d":"Create a new category rather than compete in an existing one.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"April Dunford Positioning Framework","d":"Competitive alternatives, unique attributes, value to a specific segment.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Brand Archetypes (12)","d":"Archetypal narrative identities that resonate with deep customer motives.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"StoryBrand 7-Part Framework","d":"Customer is the Hero; brand is the Guide with a plan.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Message House","d":"Core message + three supporting pillars + proof points.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Sales-Led Growth vs PLG vs Community-Led","d":"Three modern GTM motions with distinct unit economics.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Product-Led Growth (PLG) Loop","d":"The product itself drives acquisition, activation, and retention.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Value-Based Pricing","d":"Price anchored on quantified customer value, not cost-plus.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Van Westendorp Price Sensitivity Meter","d":"Four-question survey revealing acceptable price range.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Freemium Flywheel","d":"Free tier funnels into paid tier via depth-of-use constraints.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Waitlist Strategy","d":"Invite-only scarcity to shape perception and cohort discipline.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Community-Led Launch","d":"Seed community pre-launch; convert members into GTM ambassadors.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Private Beta → Public Beta → GA","d":"Staged launch with cohort learning between stages.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Product Hunt / Hacker News Launch Playbook","d":"Public-launch tactics for consumer and developer products.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Pirate Metrics (AARRR)","d":"Acquisition, Activation, Retention, Referral, Revenue — the GTM scorecard.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"CAC (Customer Acquisition Cost)","d":"Total acquisition spend ÷ new customers in period.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"LTV (Lifetime Value)","d":"(Avg revenue per user × gross margin) ÷ churn rate.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"LTV:CAC Ratio","d":"3:1 is rule of thumb; below 1:1 is cash-destroying.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"CAC Payback Period","d":"Months until cumulative gross profit equals CAC.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Contribution Margin","d":"Revenue minus variable costs per unit; gates scalability.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Three-Statement Model","d":"Integrated P&L, balance sheet, cash flow with full linkage.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Bottoms-Up Forecast","d":"Build revenue from activity drivers rather than top-down market share.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Sensitivity Analysis","d":"Move one driver at a time; identify break points.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Scenario Analysis","d":"Best/Base/Worst cases with explicit driver changes.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Burn Multiple","d":"Net burn ÷ net new ARR; <1 is efficient, >2 is concerning.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Bootstrap vs Venture vs RBF","d":"Three funding archetypes with distinct governance and growth implications.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Seed → Series A → B → C Staircase","d":"Capital-raising stages aligned to milestones (PMF, GTM scale, etc.).","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Venture Capital Method","d":"Exit value ÷ required return ÷ target ownership → today's valuation.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Comparable Company Valuation","d":"EV/Revenue or EV/EBITDA multiples from public peers.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Rule of 40","d":"Growth % + EBITDA margin ≥ 40% is the SaaS efficiency benchmark.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Freytag's Pyramid","d":"Classical five-stage dramatic arc — exposition, rising action, climax, falling action, resolution — a durable structural","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Plot Storyline Structure","d":"Inciting incident → Point of no return → Crisis → Climax.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Character Transformation Arc","d":"Wrong way → moment of insight → full understanding.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Three Narrative Types","d":"Summary, Scenic, Transitions — mix to control pace.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Message–Story Fit","d":"Check whether the primary life-lesson from the story matches the intended message.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Guy Kawasaki 10/20/30 Rule","d":"10 slides, 20 minutes, 30-point minimum font.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Sequoia Pitch Template","d":"Purpose → Problem → Solution → Why Now → Market → Product → Business Model → Team.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Y Combinator Pitch Format","d":"Standard format used by 2,000+ YC companies.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Pixar Story Spine","d":"Once upon a time… Every day… Until one day… Because of that…","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"StoryBrand 7-Part Applied to Pitch","d":"Customer-as-hero framing scaled to investor audiences.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Nancy Duarte Resonate Arc","d":"'What is' vs 'What could be' oscillation to build emotional arc.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Cialdini's Seven Principles","d":"Reciprocity, commitment, social proof, liking, authority, scarcity, unity.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Pre-Mortem","d":"Imagine the project has failed in 6 months; write the post-mortem before launch.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"After-Action Review (AAR)","d":"What did we expect? What happened? Why the gap? What do we change?","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Double-Loop Learning Retrospective","d":"Interrogate the mental models beneath failed actions.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"}];
+    const inp = document.getElementById('fwSearch');
+    const out = document.getElementById('fwSearchResults');
+    if (!inp) return;
+    const unitPath = (u) => '../units/unit' + u + '.html';
+    function render(q) {
+      if (!q || q.length < 2) { out.innerHTML = ''; out.style.display = 'none'; return; }
+      const ql = q.toLowerCase();
+      const hits = SEARCH_INDEX.filter(f => f.n.toLowerCase().includes(ql) || f.d.toLowerCase().includes(ql)).slice(0, 8);
+      if (hits.length === 0) { out.innerHTML = '<div class="search-empty">No framework matches "' + q.replace(/[<>]/g,'') + '"</div>'; out.style.display = 'block'; return; }
+      out.innerHTML = hits.map(f => '<a class="search-hit" href="' + unitPath(f.u) + '"><div class="hit-name">' + f.n + '</div><div class="hit-meta">Unit ' + f.u + ' · Slibrary ' + f.s + ' · ' + f.ut + '</div></a>').join('');
+      out.style.display = 'block';
+    }
+    inp.addEventListener('input', e => render(e.target.value));
+    inp.addEventListener('focus', e => { if (e.target.value) render(e.target.value); });
+    document.addEventListener('click', e => { if (!e.target.closest('.search-box')) out.style.display = 'none'; });
+  })();
+  </script>
+
+  <div class="gallery-page">
+    <div class="sets"><section class="set">
+      <div class="set-head">
+        <span class="set-num">10</span>
+        <h2>Slibrary 10 — Pivots &amp; Persistence</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u3s10f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <line x1="20" y1="125" x2="180" y2="125"/>
+    <line x1="20" y1="120" x2="20" y2="130" stroke-dasharray="2,2"/>
+    <line x1="100" y1="120" x2="100" y2="130" stroke-dasharray="2,2"/>
+    <line x1="180" y1="120" x2="180" y2="130" stroke-dasharray="2,2"/>
+    <path d="M 170 90 L 185 100 L 155 100 Z" fill="currentColor" stroke="none"/>
+    <path d="M 155 100 L 155 108 L 170 108" />
+    <text x="100" y="50" font-family="Arial" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">CASH ÷ BURN</text>
+    <text x="100" y="145" font-family="Arial" font-size="8" font-style="italic" text-anchor="middle" fill="currentColor" stroke="none">= months of runway</text>
+  </svg></div>
+        <h3>Runway Triangle</h3>
+        <div class="fw-desc">Runway = Cash / Burn; pivots must be decided inside the triangle.</div>
+        <span class="fw-slib-tag">Slibrary 10 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s10f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8">
+    <g>
+      <circle cx="55" cy="75" r="22"/>
+      <circle cx="55" cy="75" r="7"/>
+      <path d="M 55 51 L 55 58 M 55 92 L 55 99 M 31 75 L 38 75 M 72 75 L 79 75 M 72 58 L 68 62 M 42 62 L 38 58 M 42 88 L 38 92 M 72 92 L 68 88" stroke-linecap="round"/>
+    </g>
+    <g>
+      <circle cx="110" cy="50" r="16"/>
+      <circle cx="110" cy="50" r="5"/>
+      <path d="M 110 32 L 110 37 M 110 63 L 110 68 M 92 50 L 97 50 M 123 50 L 128 50" stroke-linecap="round"/>
+    </g>
+    <g>
+      <circle cx="145" cy="95" r="20"/>
+      <circle cx="145" cy="95" r="6"/>
+      <path d="M 145 73 L 145 79 M 145 111 L 145 117 M 123 95 L 129 95 M 161 95 L 167 95 M 131 81 L 135 85 M 131 109 L 135 105 M 159 81 L 155 85 M 159 109 L 155 105" stroke-linecap="round"/>
+    </g>
+  </svg></div>
+        <h3>Engine of Growth (Sticky/Viral/Paid)</h3>
+        <div class="fw-desc">Which engine drives sustainable growth determines which metrics matter.</div>
+        <span class="fw-slib-tag">Slibrary 10 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s10f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M 65 130 L 65 55 Q 65 25 100 25 Q 135 25 135 55 L 135 130 Z"/>
+    <line x1="40" y1="130" x2="160" y2="130"/>
+    <text x="100" y="80" font-family="Arial" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">R.I.P.</text>
+    <text x="100" y="105" font-family="Arial" font-size="8" text-anchor="middle" fill="currentColor" stroke="none">the idea</text>
+  </svg></div>
+        <h3>Failed-Path Audit</h3>
+        <div class="fw-desc">Post-mortem on why a cohort didn't convert; distinguishes signal from noise.</div>
+        <span class="fw-slib-tag">Slibrary 10 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s10f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="100" cy="30" r="15"/>
+    <path d="M 100 45 L 100 75"/>
+    <path d="M 100 75 L 50 110"/>
+    <path d="M 100 75 L 150 110"/>
+    <circle cx="50" cy="120" r="12"/>
+    <circle cx="150" cy="120" r="12"/>
+  </svg></div>
+        <h3>Pivot vs Persevere Decision</h3>
+        <div class="fw-desc">Innovation-accounting evidence guides the monthly pivot-or-persevere meeting.</div>
+        <span class="fw-slib-tag">Slibrary 10 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s10f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g>
+      <line x1="30" y1="35" x2="50" y2="35"/>
+      <polygon points="50,35 45,32 45,38" fill="currentColor" stroke="none"/>
+    </g>
+    <g>
+      <line x1="65" y1="30" x2="80" y2="45"/>
+      <polygon points="80,45 74,42 77,38" fill="currentColor" stroke="none"/>
+    </g>
+    <g>
+      <line x1="95" y1="40" x2="110" y2="30"/>
+      <polygon points="110,30 103,30 106,36" fill="currentColor" stroke="none"/>
+    </g>
+    <g>
+      <line x1="125" y1="35" x2="145" y2="35"/>
+      <polygon points="145,35 140,32 140,38" fill="currentColor" stroke="none"/>
+    </g>
+    <g>
+      <line x1="160" y1="30" x2="175" y2="45"/>
+      <polygon points="175,45 169,42 172,38" fill="currentColor" stroke="none"/>
+    </g>
+    <g>
+      <line x1="30" y1="75" x2="50" y2="75"/>
+      <polygon points="50,75 45,72 45,78" fill="currentColor" stroke="none"/>
+    </g>
+    <g>
+      <line x1="65" y1="85" x2="80" y2="70"/>
+      <polygon points="80,70 74,73 77,77" fill="currentColor" stroke="none"/>
+    </g>
+    <g>
+      <line x1="95" y1="75" x2="115" y2="75"/>
+      <polygon points="115,75 110,72 110,78" fill="currentColor" stroke="none"/>
+    </g>
+    <g>
+      <line x1="125" y1="70" x2="140" y2="85"/>
+      <polygon points="140,85 134,82 137,78" fill="currentColor" stroke="none"/>
+    </g>
+    <g>
+      <line x1="155" y1="75" x2="175" y2="75"/>
+      <polygon points="175,75 170,72 170,78" fill="currentColor" stroke="none"/>
+    </g>
+    <text x="100" y="130" font-family="Arial" font-size="11" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">10 PIVOTS</text>
+  </svg></div>
+        <h3>Ten Pivot Typologies (Ries)</h3>
+        <div class="fw-desc">Zoom-in, zoom-out, customer segment, need, platform, business architecture, value capture, engine of growth, channel, technology.</div>
+        <span class="fw-slib-tag">Slibrary 10 →</span>
+      </div></div>
+    </section><section class="set">
+      <div class="set-head">
+        <span class="set-num">11</span>
+        <h2>Slibrary 11 — Problem Discovery</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u3s11f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 35 35 h 110 a 10 10 0 0 1 10 10 v 45 a 10 10 0 0 1 -10 10 h -55 l -25 20 v -20 h -30 a 10 10 0 0 1 -10 -10 v -45 a 10 10 0 0 1 10 -10 z"/>
+    <text x="90" y="78" font-family="Arial" font-size="32" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">?</text>
+    <circle cx="50" cy="55" r="2" fill="currentColor" stroke="none"/>
+    <circle cx="58" cy="55" r="2" fill="currentColor" stroke="none"/>
+    <circle cx="66" cy="55" r="2" fill="currentColor" stroke="none"/>
+  </svg></div>
+        <h3>The Mom Test</h3>
+        <div class="fw-desc">Interview technique that extracts evidence from people inclined to flatter you.</div>
+        <span class="fw-slib-tag">Slibrary 11 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s11f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="14" y="30" width="52" height="36" rx="3"/>
+    <rect x="74" y="30" width="52" height="36" rx="3"/>
+    <rect x="134" y="30" width="52" height="36" rx="3"/>
+    <text x="40" y="45" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">When___</text>
+    <text x="100" y="45" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">I want___</text>
+    <text x="160" y="45" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">So I can___</text>
+    <line x1="22" y1="58" x2="58" y2="58" stroke-width="1"/>
+    <line x1="82" y1="58" x2="118" y2="58" stroke-width="1"/>
+    <line x1="142" y1="58" x2="178" y2="58" stroke-width="1"/>
+    <path d="M 40 72 L 40 90"/>
+    <polygon points="40,90 36,84 44,84" fill="currentColor" stroke="none"/>
+    <path d="M 100 72 L 100 90"/>
+    <polygon points="100,90 96,84 104,84" fill="currentColor" stroke="none"/>
+    <path d="M 160 72 L 160 90"/>
+    <polygon points="160,90 156,84 164,84" fill="currentColor" stroke="none"/>
+    <text x="40" y="108" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">SITUATION</text>
+    <text x="100" y="108" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">MOTIVATION</text>
+    <text x="160" y="108" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">OUTCOME</text>
+    <text x="100" y="130" font-family="Arial" font-size="7" font-style="italic" text-anchor="middle" fill="currentColor" stroke="none">Christensen (2016)</text>
+  </svg></div>
+        <h3>Jobs-to-be-Done Interview</h3>
+        <div class="fw-desc">Reconstruct the timeline of first thought → first use.</div>
+        <span class="fw-slib-tag">Slibrary 11 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s11f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M 30 25 h 100 a 10 10 0 0 1 10 10 v 35 a 10 10 0 0 1 -10 10 h -50 l -20 20 v -20 h -30 a 10 10 0 0 1 -10 -10 v -35 a 10 10 0 0 1 10 -10 z"/>
+    <path d="M 80 75 h 90 a 10 10 0 0 1 10 10 v 25 a 10 10 0 0 1 -10 10 h -60 l -15 15 v -15 h -15 a 10 10 0 0 1 -10 -10 v -25 a 10 10 0 0 1 10 -10 z"/>
+  </svg></div>
+        <h3>Problem Interview Script</h3>
+        <div class="fw-desc">Structure focused on past behaviour, not future intent.</div>
+        <span class="fw-slib-tag">Slibrary 11 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s11f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <text x="20" y="95" font-family="Arial" font-size="38" font-weight="700" fill="currentColor" stroke="none">?</text>
+    <text x="50" y="95" font-family="Arial" font-size="38" font-weight="700" fill="currentColor" stroke="none">?</text>
+    <text x="80" y="95" font-family="Arial" font-size="38" font-weight="700" fill="currentColor" stroke="none">?</text>
+    <text x="110" y="95" font-family="Arial" font-size="38" font-weight="700" fill="currentColor" stroke="none">?</text>
+    <text x="140" y="95" font-family="Arial" font-size="38" font-weight="700" fill="currentColor" stroke="none">?</text>
+    <path d="M 38 75 L 42 75 M 68 75 L 72 75 M 98 75 L 102 75 M 128 75 L 132 75 M 158 75 L 180 75" stroke-linecap="round"/>
+    <polygon points="180,75 173,72 173,78" fill="currentColor" stroke="none"/>
+  </svg></div>
+        <h3>Five Whys</h3>
+        <div class="fw-desc">Surface root cause beneath symptomatic complaints.</div>
+        <span class="fw-slib-tag">Slibrary 11 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s11f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <line x1="100" y1="125" x2="100" y2="60"/>
+    <line x1="100" y1="60" x2="60" y2="30"/>
+    <line x1="100" y1="60" x2="140" y2="30"/>
+    <line x1="100" y1="60" x2="100" y2="25"/>
+    <line x1="100" y1="125" x2="70" y2="140"/>
+    <line x1="100" y1="125" x2="130" y2="140"/>
+    <circle cx="60" cy="30" r="3" fill="currentColor"/>
+    <circle cx="100" cy="25" r="3" fill="currentColor"/>
+    <circle cx="140" cy="30" r="3" fill="currentColor"/>
+  </svg></div>
+        <h3>Problem Tree</h3>
+        <div class="fw-desc">Root causes → core problem → effects; visualise problem space.</div>
+        <span class="fw-slib-tag">Slibrary 11 →</span>
+      </div></div>
+    </section><section class="set">
+      <div class="set-head">
+        <span class="set-num">12</span>
+        <h2>Slibrary 12 — MVP Typologies</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u3s12f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <rect x="30" y="25" width="140" height="100" rx="4"/>
+    <line x1="30" y1="45" x2="170" y2="45"/>
+    <circle cx="42" cy="35" r="2" fill="currentColor"/>
+    <circle cx="52" cy="35" r="2" fill="currentColor"/>
+    <circle cx="62" cy="35" r="2" fill="currentColor"/>
+    <rect x="45" y="60" width="50" height="30"/>
+    <line x1="105" y1="65" x2="150" y2="65"/>
+    <line x1="105" y1="75" x2="150" y2="75"/>
+    <line x1="105" y1="85" x2="135" y2="85"/>
+    <rect x="45" y="100" width="30" height="10" rx="2"/>
+  </svg></div>
+        <h3>Landing Page MVP</h3>
+        <div class="fw-desc">Signal demand via conversion on a page describing the promise.</div>
+        <span class="fw-slib-tag">Slibrary 12 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s12f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="30" y="25" width="140" height="100"/>
+    <line x1="100" y1="25" x2="100" y2="125"/>
+    <line x1="30" y1="75" x2="170" y2="75"/>
+  </svg></div>
+        <h3>Prototype MVP</h3>
+        <div class="fw-desc">Clickable or physical mock-up to test usability and desirability.</div>
+        <span class="fw-slib-tag">Slibrary 12 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s12f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <line x1="25" y1="30" x2="175" y2="30" stroke-width="3"/>
+    <path d="M 40 30 Q 35 60 50 75 Q 40 100 50 125 L 35 125 L 35 30"/>
+    <path d="M 160 30 Q 165 60 150 75 Q 160 100 150 125 L 165 125 L 165 30"/>
+    <path d="M 70 30 L 70 125 M 85 30 L 85 125 M 100 30 L 100 125 M 115 30 L 115 125 M 130 30 L 130 125"/>
+  </svg></div>
+        <h3>Wizard-of-Oz MVP</h3>
+        <div class="fw-desc">Product looks automated; humans operate behind the curtain.</div>
+        <span class="fw-slib-tag">Slibrary 12 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s12f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="55" cy="45" r="12"/>
+    <path d="M 40 80 L 40 108 L 50 108 L 50 125 L 60 125 L 60 108 L 70 108 L 70 80 Z"/>
+    <circle cx="145" cy="45" r="12"/>
+    <path d="M 130 80 L 130 108 L 140 108 L 140 125 L 150 125 L 150 108 L 160 108 L 160 80 Z"/>
+    <path d="M 75 75 L 100 85 L 125 75" stroke-linejoin="round"/>
+    <circle cx="100" cy="85" r="5"/>
+  </svg></div>
+        <h3>Concierge MVP</h3>
+        <div class="fw-desc">Manual delivery of service before automating; highest-fidelity signal.</div>
+        <span class="fw-slib-tag">Slibrary 12 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s12f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="35" y="25" width="130" height="100" rx="4"/>
+    <line x1="55" y1="50" x2="145" y2="50"/>
+    <line x1="55" y1="70" x2="145" y2="70"/>
+    <line x1="55" y1="90" x2="110" y2="90"/>
+    <path d="M 120 105 L 135 120 L 155 85"/>
+  </svg></div>
+        <h3>Single-Feature MVP</h3>
+        <div class="fw-desc">Ship one complete job-solution, nothing else; invite depth over breadth.</div>
+        <span class="fw-slib-tag">Slibrary 12 →</span>
+      </div></div>
+    </section><section class="set">
+      <div class="set-head">
+        <span class="set-num">13</span>
+        <h2>Slibrary 13 — Experiment Design &amp; Signal Interpretation</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u3s13f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="25" y="30" width="60" height="90"/>
+    <circle cx="55" cy="75" r="22"/>
+    <path d="M 85 75 L 115 75"/>
+    <rect x="115" y="30" width="60" height="90"/>
+    <path d="M 115 30 L 175 75 L 115 120 Z"/>
+    <text x="55" y="79" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">JOBS</text>
+    <text x="145" y="79" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">VALUE</text>
+  </svg></div>
+        <h3>Problem–Solution Fit Canvas</h3>
+        <div class="fw-desc">Map evidence of (a) problem existence and (b) solution desirability.</div>
+        <span class="fw-slib-tag">Slibrary 13 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s13f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="20" y1="75" x2="180" y2="75" stroke-dasharray="3,3"/>
+    <line x1="30" y1="50" x2="110" y2="50"/>
+    <polygon points="110,50 103,46 103,54" fill="currentColor" stroke="none"/>
+    <text x="70" y="43" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">LEADING</text>
+    <line x1="80" y1="105" x2="170" y2="105"/>
+    <polygon points="170,105 163,101 163,109" fill="currentColor" stroke="none"/>
+    <text x="125" y="123" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">LAGGING</text>
+  </svg></div>
+        <h3>Leading vs Lagging Indicators</h3>
+        <div class="fw-desc">Signal today vs measurement tomorrow — design for leading indicators.</div>
+        <span class="fw-slib-tag">Slibrary 13 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s13f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <rect x="20" y="35" width="55" height="70" rx="3"/>
+    <rect x="85" y="35" width="55" height="70" rx="3"/>
+    <rect x="150" y="35" width="40" height="70" rx="3"/>
+    <line x1="32" y1="55" x2="63" y2="55"/>
+    <line x1="32" y1="68" x2="63" y2="68"/>
+    <line x1="32" y1="81" x2="55" y2="81"/>
+    <line x1="97" y1="55" x2="128" y2="55"/>
+    <line x1="97" y1="68" x2="128" y2="68"/>
+    <line x1="97" y1="81" x2="120" y2="81"/>
+  </svg></div>
+        <h3>Strategyzer Experiment Library</h3>
+        <div class="fw-desc">44 validated experiments with fidelity, cost, and evidence strength.</div>
+        <span class="fw-slib-tag">Slibrary 13 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s13f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 75 130 L 85 120 L 80 110 L 90 105 L 85 95 L 95 85 L 85 75 L 95 65 L 90 55 L 100 45"/>
+    <path d="M 120 130 L 115 118 L 125 108 L 115 98 L 125 88 L 118 78 L 128 68 L 122 58"/>
+    <rect x="65" y="125" width="70" height="10" rx="2"/>
+  </svg></div>
+        <h3>Smoke Test Framework</h3>
+        <div class="fw-desc">Pre-launch demand test via landing page + paid click sample.</div>
+        <span class="fw-slib-tag">Slibrary 13 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s13f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="100" y1="20" x2="100" y2="130"/>
+    <line x1="50" y1="50" x2="150" y2="50"/>
+    <path d="M 35 50 L 50 85 L 65 50 Z"/>
+    <path d="M 135 50 L 150 85 L 165 50 Z"/>
+    <line x1="80" y1="130" x2="120" y2="130"/>
+  </svg></div>
+        <h3>False-Positive Guard</h3>
+        <div class="fw-desc">Detect survivorship, confirmation, and sampling bias in MVP data.</div>
+        <span class="fw-slib-tag">Slibrary 13 →</span>
+      </div></div>
+    </section><section class="set">
+      <div class="set-head">
+        <span class="set-num">14</span>
+        <h2>Slibrary 14 — Value Proposition Tools</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u3s14f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="14" y="30" width="52" height="36" rx="3"/>
+    <rect x="74" y="30" width="52" height="36" rx="3"/>
+    <rect x="134" y="30" width="52" height="36" rx="3"/>
+    <text x="40" y="45" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">When___</text>
+    <text x="100" y="45" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">I want___</text>
+    <text x="160" y="45" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">So I can___</text>
+    <line x1="22" y1="58" x2="58" y2="58" stroke-width="1"/>
+    <line x1="82" y1="58" x2="118" y2="58" stroke-width="1"/>
+    <line x1="142" y1="58" x2="178" y2="58" stroke-width="1"/>
+    <path d="M 40 72 L 40 90"/>
+    <polygon points="40,90 36,84 44,84" fill="currentColor" stroke="none"/>
+    <path d="M 100 72 L 100 90"/>
+    <polygon points="100,90 96,84 104,84" fill="currentColor" stroke="none"/>
+    <path d="M 160 72 L 160 90"/>
+    <polygon points="160,90 156,84 164,84" fill="currentColor" stroke="none"/>
+    <text x="40" y="108" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">SITUATION</text>
+    <text x="100" y="108" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">MOTIVATION</text>
+    <text x="160" y="108" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">OUTCOME</text>
+    <text x="100" y="130" font-family="Arial" font-size="7" font-style="italic" text-anchor="middle" fill="currentColor" stroke="none">Christensen (2016)</text>
+  </svg></div>
+        <h3>Jobs-to-be-Done (JTBD) Framework</h3>
+        <div class="fw-desc">Functional, emotional, social dimensions of the job.</div>
+        <span class="fw-slib-tag">Slibrary 14 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s14f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="100" y1="20" x2="100" y2="130"/>
+    <line x1="50" y1="50" x2="150" y2="50"/>
+    <path d="M 35 50 L 50 85 L 65 50 Z"/>
+    <path d="M 135 50 L 150 85 L 165 50 Z"/>
+    <line x1="80" y1="130" x2="120" y2="130"/>
+  </svg></div>
+        <h3>Pain Gain Map</h3>
+        <div class="fw-desc">Visual segment-level pain &amp; gain ranking.</div>
+        <span class="fw-slib-tag">Slibrary 14 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s14f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="40" y="70" width="30" height="55"/>
+    <rect x="85" y="45" width="30" height="80"/>
+    <rect x="130" y="90" width="30" height="35"/>
+    <line x1="25" y1="125" x2="175" y2="125"/>
+  </svg></div>
+        <h3>Outcome-Driven Innovation (ODI)</h3>
+        <div class="fw-desc">Identify under-served customer outcomes using importance–satisfaction gaps.</div>
+        <span class="fw-slib-tag">Slibrary 14 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s14f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="25" y="30" width="60" height="90"/>
+    <circle cx="55" cy="75" r="22"/>
+    <path d="M 85 75 L 115 75"/>
+    <rect x="115" y="30" width="60" height="90"/>
+    <path d="M 115 30 L 175 75 L 115 120 Z"/>
+    <text x="55" y="79" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">JOBS</text>
+    <text x="145" y="79" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">VALUE</text>
+  </svg></div>
+        <h3>Value Proposition Canvas</h3>
+        <div class="fw-desc">Jobs, pains, gains mapped to products, pain relievers, gain creators.</div>
+        <span class="fw-slib-tag">Slibrary 14 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s14f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <circle cx="100" cy="75" r="50"/>
+    <path d="M 143 50 L 150 32 L 133 40" stroke-linejoin="round"/>
+    <path d="M 57 100 L 50 118 L 67 110" stroke-linejoin="round"/>
+  </svg></div>
+        <h3>Fit–Feedback Loop</h3>
+        <div class="fw-desc">Proof-of-fit evidence drives VP iteration each cycle.</div>
+        <span class="fw-slib-tag">Slibrary 14 →</span>
+      </div></div>
+    </section><section class="set">
+      <div class="set-head">
+        <span class="set-num">15</span>
+        <h2>Slibrary 15 — Measuring Product-Market Fit</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u3s15f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M 100 20 L 170 130 L 30 130 Z"/>
+    <line x1="65" y1="87" x2="135" y2="87"/>
+    <line x1="50" y1="110" x2="150" y2="110"/>
+    <line x1="82" y1="56" x2="118" y2="56"/>
+  </svg></div>
+        <h3>Product–Market Fit Pyramid</h3>
+        <div class="fw-desc">Target customer → Underserved needs → VP → Feature set → UX.</div>
+        <span class="fw-slib-tag">Slibrary 15 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s15f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <line x1="20" y1="130" x2="180" y2="130"/>
+    <line x1="20" y1="130" x2="20" y2="25"/>
+    <path d="M 20 30 Q 40 32 60 80 Q 80 110 120 115 Q 150 117 180 118"/>
+    <line x1="120" y1="115" x2="120" y2="130" stroke-dasharray="2,2"/>
+    <text x="120" y="145" font-family="Arial" font-size="8" font-style="italic" text-anchor="middle" fill="currentColor" stroke="none">flat tail</text>
+  </svg></div>
+        <h3>Retention Curve Flattening</h3>
+        <div class="fw-desc">Cohort retention curves that flatten above zero indicate PMF; curves that decay to zero do not.</div>
+        <span class="fw-slib-tag">Slibrary 15 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s15f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <circle cx="100" cy="75" r="50"/>
+    <path d="M 100 75 L 100 25 A 50 50 0 0 1 147.55 91.45 Z" fill="currentColor" stroke="none" opacity="0.85"/>
+    <text x="100" y="140" font-family="Arial" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">40%</text>
+  </svg></div>
+        <h3>Sean Ellis 40% Test</h3>
+        <div class="fw-desc">'How disappointed would you be if you could no longer use this product?' — 40%+ 'Very disappointed' = PMF signal.</div>
+        <span class="fw-slib-tag">Slibrary 15 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s15f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M 35 115 A 65 65 0 0 1 165 115"/>
+    <line x1="50" y1="115" x2="50" y2="105"/>
+    <line x1="100" y1="50" x2="100" y2="60"/>
+    <line x1="150" y1="115" x2="150" y2="105"/>
+    <line x1="100" y1="115" x2="140" y2="75"/>
+    <circle cx="100" cy="115" r="5" fill="currentColor"/>
+  </svg></div>
+        <h3>Net Promoter Score (NPS)</h3>
+        <div class="fw-desc">Promoter minus Detractor %; complement — not substitute — for retention analysis.</div>
+        <span class="fw-slib-tag">Slibrary 15 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s15f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="75" r="45"/>
+    <circle cx="100" cy="75" r="8" fill="currentColor" stroke="none"/>
+    <path d="M 100 30 L 140 75 L 100 120 L 60 75 Z"/>
+    <path d="M 137 55 L 145 48 L 140 60" stroke-linejoin="round"/>
+    <path d="M 118 107 L 128 113 L 117 117" stroke-linejoin="round"/>
+    <path d="M 60 103 L 58 114 L 68 108" stroke-linejoin="round"/>
+    <path d="M 63 50 L 55 44 L 58 55" stroke-linejoin="round"/>
+  </svg></div>
+        <h3>Superhuman PMF Engine</h3>
+        <div class="fw-desc">Iteratively improve VP for those who would be 'very disappointed' until threshold passes.</div>
+        <span class="fw-slib-tag">Slibrary 15 →</span>
+      </div></div>
+    </section><section class="set">
+      <div class="set-head">
+        <span class="set-num">16</span>
+        <h2>Slibrary 16 — Ideal Customer Profile &amp; Segmentation</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u3s16f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <circle cx="100" cy="75" r="50"/>
+    <path d="M 100 75 L 100 25 A 50 50 0 0 1 147.55 91.45 Z" fill="currentColor" stroke="none" opacity="0.85"/>
+    <text x="100" y="140" font-family="Arial" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">40%</text>
+  </svg></div>
+        <h3>Jobs-Based Segmentation</h3>
+        <div class="fw-desc">Segment by job-to-be-done rather than demographics.</div>
+        <span class="fw-slib-tag">Slibrary 16 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s16f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <circle cx="100" cy="75" r="55"/>
+    <circle cx="100" cy="75" r="38"/>
+    <circle cx="100" cy="75" r="22"/>
+    <circle cx="100" cy="75" r="6" fill="currentColor"/>
+  </svg></div>
+        <h3>Ideal Customer Profile (ICP)</h3>
+        <div class="fw-desc">Firmographic + behavioural + psychographic portrait of the customer with highest LTV-to-CAC ratio.</div>
+        <span class="fw-slib-tag">Slibrary 16 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s16f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 15 95 Q 60 90 100 93 Q 140 96 185 92"/>
+    <path d="M 15 110 Q 50 108 100 112 Q 150 115 185 108" stroke-dasharray="3,3"/>
+    <rect x="85" y="60" width="30" height="30"/>
+    <polygon points="100,45 85,60 115,60" fill="currentColor" stroke="none"/>
+    <line x1="100" y1="90" x2="100" y2="125" stroke-dasharray="2,2"/>
+    <path d="M 92 125 L 108 125 L 110 130 L 90 130 Z"/>
+  </svg></div>
+        <h3>Beachhead Market</h3>
+        <div class="fw-desc">Narrow initial segment for concentrated learning and referenceability.</div>
+        <span class="fw-slib-tag">Slibrary 16 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s16f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <circle cx="100" cy="35" r="8" fill="currentColor" stroke="none"/>
+    <circle cx="84" cy="60" r="7"/>
+    <circle cx="116" cy="60" r="7"/>
+    <circle cx="68" cy="85" r="7"/>
+    <circle cx="100" cy="85" r="7"/>
+    <circle cx="132" cy="85" r="7"/>
+    <circle cx="52" cy="110" r="7"/>
+    <circle cx="84" cy="110" r="7"/>
+    <circle cx="116" cy="110" r="7"/>
+    <circle cx="148" cy="110" r="7"/>
+  </svg></div>
+        <h3>Bowling Pin Strategy</h3>
+        <div class="fw-desc">Sequence adjacent segments; each prior segment knocks the next forward.</div>
+        <span class="fw-slib-tag">Slibrary 16 →</span>
+      </div>
+      <div class="fw-card" data-fw="u3s16f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M 20 125 Q 50 125 60 100 Q 72 60 85 45 Q 95 40 100 45 L 100 45"/>
+    <path d="M 100 45 Q 105 40 115 45 Q 128 60 140 100 Q 150 125 180 125"/>
+    <line x1="20" y1="130" x2="180" y2="130"/>
+    <line x1="100" y1="45" x2="100" y2="130" stroke-dasharray="2,2"/>
+    <text x="100" y="15" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">CHASM</text>
+    <path d="M 96 18 L 96 40" stroke-dasharray="2,2"/>
+    <path d="M 104 18 L 104 40" stroke-dasharray="2,2"/>
+  </svg></div>
+        <h3>Crossing the Chasm</h3>
+        <div class="fw-desc">Early adopter → early majority gap requires a whole-product pivot.</div>
+        <span class="fw-slib-tag">Slibrary 16 →</span>
+      </div></div>
+    </section></div>
+  </div>
+
+  <div id="fwModal" class="fw-modal" role="dialog" aria-hidden="true" aria-labelledby="fwModalTitle">
+    <div class="fw-modal-backdrop" data-close="1"></div>
+    <div class="fw-modal-panel" role="document">
+      <button class="fw-modal-close" aria-label="Close" data-close="1">×</button>
+      <div class="fw-modal-slib" id="fwModalSlib"></div>
+      <h2 class="fw-modal-title" id="fwModalTitle"></h2>
+      <div class="fw-modal-definition" id="fwModalDef"></div>
+      <div class="fw-modal-subtitle" id="fwModalSubtitle"></div>
+      <div class="fw-modal-visual" id="fwModalVisual"></div>
+      <h3 class="fw-modal-section-head">How and when to apply</h3>
+      <ul class="fw-modal-apply" id="fwModalApply"></ul>
+      <h3 class="fw-modal-section-head">References (Harvard style)</h3>
+      <ol class="fw-modal-refs" id="fwModalRefs"></ol>
+    </div>
+  </div>
+  <script>
+  (function(){
+    const DETAILS = {"u3s10f1":{"slibNum":10,"slibName":"Pivots & Persistence","name":"Runway Triangle","desc":"Runway = Cash / Burn; pivots must be decided inside the triangle.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <line x1=\"20\" y1=\"125\" x2=\"180\" y2=\"125\"/>\n    <line x1=\"20\" y1=\"120\" x2=\"20\" y2=\"130\" stroke-dasharray=\"2,2\"/>\n    <line x1=\"100\" y1=\"120\" x2=\"100\" y2=\"130\" stroke-dasharray=\"2,2\"/>\n    <line x1=\"180\" y1=\"120\" x2=\"180\" y2=\"130\" stroke-dasharray=\"2,2\"/>\n    <path d=\"M 170 90 L 185 100 L 155 100 Z\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 155 100 L 155 108 L 170 108\" />\n    <text x=\"100\" y=\"50\" font-family=\"Arial\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CASH ÷ BURN</text>\n    <text x=\"100\" y=\"145\" font-family=\"Arial\" font-size=\"8\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">= months of runway</text>\n  </svg>","definition":"Runway = Cash / Burn; pivots must be decided inside the triangle.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse runway = cash /","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Graham, P. (2008) 'The default alive or default dead test', Paul Graham Essays, May. Available at: http://paulgraham.com/aord.html.","Feld, B. and Mendelson, J. (2019) Venture Deals: Be Smarter Than Your Lawyer and Venture Capitalist. 4th edn. Hoboken: Wiley."]},"u3s10f2":{"slibNum":10,"slibName":"Pivots & Persistence","name":"Engine of Growth (Sticky/Viral/Paid)","desc":"Which engine drives sustainable growth determines which metrics matter.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\">\n    <g>\n      <circle cx=\"55\" cy=\"75\" r=\"22\"/>\n      <circle cx=\"55\" cy=\"75\" r=\"7\"/>\n      <path d=\"M 55 51 L 55 58 M 55 92 L 55 99 M 31 75 L 38 75 M 72 75 L 79 75 M 72 58 L 68 62 M 42 62 L 38 58 M 42 88 L 38 92 M 72 92 L 68 88\" stroke-linecap=\"round\"/>\n    </g>\n    <g>\n      <circle cx=\"110\" cy=\"50\" r=\"16\"/>\n      <circle cx=\"110\" cy=\"50\" r=\"5\"/>\n      <path d=\"M 110 32 L 110 37 M 110 63 L 110 68 M 92 50 L 97 50 M 123 50 L 128 50\" stroke-linecap=\"round\"/>\n    </g>\n    <g>\n      <circle cx=\"145\" cy=\"95\" r=\"20\"/>\n      <circle cx=\"145\" cy=\"95\" r=\"6\"/>\n      <path d=\"M 145 73 L 145 79 M 145 111 L 145 117 M 123 95 L 129 95 M 161 95 L 167 95 M 131 81 L 135 85 M 131 109 L 135 105 M 159 81 L 155 85 M 159 109 L 155 105\" stroke-linecap=\"round\"/>\n    </g>\n  </svg>","definition":"Which engine drives sustainable growth determines which metrics matter.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse which engine drives sustainable","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Ries, E. (2022) The Lean Startup: 10th Anniversary Edition. New York: Currency."]},"u3s10f3":{"slibNum":10,"slibName":"Pivots & Persistence","name":"Failed-Path Audit","desc":"Post-mortem on why a cohort didn't convert; distinguishes signal from noise.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\">\n    <path d=\"M 65 130 L 65 55 Q 65 25 100 25 Q 135 25 135 55 L 135 130 Z\"/>\n    <line x1=\"40\" y1=\"130\" x2=\"160\" y2=\"130\"/>\n    <text x=\"100\" y=\"80\" font-family=\"Arial\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">R.I.P.</text>\n    <text x=\"100\" y=\"105\" font-family=\"Arial\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">the idea</text>\n  </svg>","definition":"Post-mortem on why a cohort didn't convert; distinguishes signal from noise.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse post-mortem on why a","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["McGrath, R.G. (2011) 'Failing by design', Harvard Business Review, 89(4), pp. 76–83.","Edmondson, A.C. (2011) 'Strategies for learning from failure', Harvard Business Review, 89(4), pp. 48–55."]},"u3s10f4":{"slibNum":10,"slibName":"Pivots & Persistence","name":"Pivot vs Persevere Decision","desc":"Innovation-accounting evidence guides the monthly pivot-or-persevere meeting.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <circle cx=\"100\" cy=\"30\" r=\"15\"/>\n    <path d=\"M 100 45 L 100 75\"/>\n    <path d=\"M 100 75 L 50 110\"/>\n    <path d=\"M 100 75 L 150 110\"/>\n    <circle cx=\"50\" cy=\"120\" r=\"12\"/>\n    <circle cx=\"150\" cy=\"120\" r=\"12\"/>\n  </svg>","definition":"Innovation-accounting evidence guides the monthly pivot-or-persevere meeting.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse innovation-accounting evidence guides the","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Ries, E. (2022) The Lean Startup: 10th Anniversary Edition. New York: Currency.","Maurya, A. (2022) Running Lean: Iterate from Plan A to a Plan That Works. 3rd edn. Sebastopol: O'Reilly."]},"u3s10f5":{"slibNum":10,"slibName":"Pivots & Persistence","name":"Ten Pivot Typologies (Ries)","desc":"Zoom-in, zoom-out, customer segment, need, platform, business architecture, value capture, engine of growth, channel, technology.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <g>\n      <line x1=\"30\" y1=\"35\" x2=\"50\" y2=\"35\"/>\n      <polygon points=\"50,35 45,32 45,38\" fill=\"currentColor\" stroke=\"none\"/>\n    </g>\n    <g>\n      <line x1=\"65\" y1=\"30\" x2=\"80\" y2=\"45\"/>\n      <polygon points=\"80,45 74,42 77,38\" fill=\"currentColor\" stroke=\"none\"/>\n    </g>\n    <g>\n      <line x1=\"95\" y1=\"40\" x2=\"110\" y2=\"30\"/>\n      <polygon points=\"110,30 103,30 106,36\" fill=\"currentColor\" stroke=\"none\"/>\n    </g>\n    <g>\n      <line x1=\"125\" y1=\"35\" x2=\"145\" y2=\"35\"/>\n      <polygon points=\"145,35 140,32 140,38\" fill=\"currentColor\" stroke=\"none\"/>\n    </g>\n    <g>\n      <line x1=\"160\" y1=\"30\" x2=\"175\" y2=\"45\"/>\n      <polygon points=\"175,45 169,42 172,38\" fill=\"currentColor\" stroke=\"none\"/>\n    </g>\n    <g>\n      <line x1=\"30\" y1=\"75\" x2=\"50\" y2=\"75\"/>\n      <polygon points=\"50,75 45,72 45,78\" fill=\"currentColor\" stroke=\"none\"/>\n    </g>\n    <g>\n      <line x1=\"65\" y1=\"85\" x2=\"80\" y2=\"70\"/>\n      <polygon points=\"80,70 74,73 77,77\" fill=\"currentColor\" stroke=\"none\"/>\n    </g>\n    <g>\n      <line x1=\"95\" y1=\"75\" x2=\"115\" y2=\"75\"/>\n      <polygon points=\"115,75 110,72 110,78\" fill=\"currentColor\" stroke=\"none\"/>\n    </g>\n    <g>\n      <line x1=\"125\" y1=\"70\" x2=\"140\" y2=\"85\"/>\n      <polygon points=\"140,85 134,82 137,78\" fill=\"currentColor\" stroke=\"none\"/>\n    </g>\n    <g>\n      <line x1=\"155\" y1=\"75\" x2=\"175\" y2=\"75\"/>\n      <polygon points=\"175,75 170,72 170,78\" fill=\"currentColor\" stroke=\"none\"/>\n    </g>\n    <text x=\"100\" y=\"130\" font-family=\"Arial\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">10 PIVOTS</text>\n  </svg>","definition":"Ries's taxonomy of ten pivot types — zoom-in, zoom-out, customer-segment, customer-need, platform, business-architecture, value-capture, engine-of-growth, channel and technology — each representing a structural change to one element of the business model while keeping others constant. The taxonomy forces the team to name what is changing.","whenToApply":["When accumulated evidence invalidates a core business-model assumption and the team must change direction","Before announcing a 'pivot' — to name precisely which element is changing, avoiding vague strategy changes dressed up as pivots","In retrospective reviews to understand the history of past pivots and detect pivot-avoidance patterns"],"harvardRefs":["Ries, E. (2022) The Lean Startup: 10th Anniversary Edition. New York: Currency."]},"u3s11f1":{"slibNum":11,"slibName":"Problem Discovery","name":"The Mom Test","desc":"Interview technique that extracts evidence from people inclined to flatter you.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <path d=\"M 35 35 h 110 a 10 10 0 0 1 10 10 v 45 a 10 10 0 0 1 -10 10 h -55 l -25 20 v -20 h -30 a 10 10 0 0 1 -10 -10 v -45 a 10 10 0 0 1 10 -10 z\"/>\n    <text x=\"90\" y=\"78\" font-family=\"Arial\" font-size=\"32\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">?</text>\n    <circle cx=\"50\" cy=\"55\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"58\" cy=\"55\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"66\" cy=\"55\" r=\"2\" fill=\"currentColor\" stroke=\"none\"/>\n  </svg>","definition":"A customer-interview discipline developed by Fitzpatrick which argues that useful interviews ask about the customer's past behaviour in specific situations, not their opinions about future products. Named for the observation that even one's mother will give politely useless answers to direct questions about a product idea.","whenToApply":["During the discovery phase of any new product, before any solution is built","When interviewing existing customers about why they actually use the product (versus why the team thinks they use it)","In any conversation where the team is tempted to ask 'would you use this?' — the Mom Test forbids it"],"harvardRefs":["Fitzpatrick, R. (2019) The Mom Test: How to Talk to Customers and Learn if Your Business is a Good Idea When Everyone is Lying to You. London: Founder Centric."]},"u3s11f2":{"slibNum":11,"slibName":"Problem Discovery","name":"Jobs-to-be-Done Interview","desc":"Reconstruct the timeline of first thought → first use.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <rect x=\"14\" y=\"30\" width=\"52\" height=\"36\" rx=\"3\"/>\n    <rect x=\"74\" y=\"30\" width=\"52\" height=\"36\" rx=\"3\"/>\n    <rect x=\"134\" y=\"30\" width=\"52\" height=\"36\" rx=\"3\"/>\n    <text x=\"40\" y=\"45\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">When___</text>\n    <text x=\"100\" y=\"45\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I want___</text>\n    <text x=\"160\" y=\"45\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">So I can___</text>\n    <line x1=\"22\" y1=\"58\" x2=\"58\" y2=\"58\" stroke-width=\"1\"/>\n    <line x1=\"82\" y1=\"58\" x2=\"118\" y2=\"58\" stroke-width=\"1\"/>\n    <line x1=\"142\" y1=\"58\" x2=\"178\" y2=\"58\" stroke-width=\"1\"/>\n    <path d=\"M 40 72 L 40 90\"/>\n    <polygon points=\"40,90 36,84 44,84\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 100 72 L 100 90\"/>\n    <polygon points=\"100,90 96,84 104,84\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 160 72 L 160 90\"/>\n    <polygon points=\"160,90 156,84 164,84\" fill=\"currentColor\" stroke=\"none\"/>\n    <text x=\"40\" y=\"108\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SITUATION</text>\n    <text x=\"100\" y=\"108\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">MOTIVATION</text>\n    <text x=\"160\" y=\"108\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">OUTCOME</text>\n    <text x=\"100\" y=\"130\" font-family=\"Arial\" font-size=\"7\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Christensen (2016)</text>\n  </svg>","definition":"Reconstruct the timeline of first thought → first use.. The protocol brings discipline to what would otherwise be informal conversation, ensuring comparability of responses across respondents.","whenToApply":["Before any significant investment decision, as an evidence-gathering step","When existing customer research feels thin or relies on opinions rather than observed behaviour","In teaching contexts to build the discipline of evidence-based product decisions"],"harvardRefs":["Christensen, C.M., Hall, T., Dillon, K. and Duncan, D.S. (2016) Competing Against Luck: The Story of Innovation and Customer Choice. New York: HarperBusiness.","Klement, A. (2018) When Coffee and Kale Compete: Become Great at Making Products People Will Buy. Brooklyn: NYC Publishing."]},"u3s11f3":{"slibNum":11,"slibName":"Problem Discovery","name":"Problem Interview Script","desc":"Structure focused on past behaviour, not future intent.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\">\n    <path d=\"M 30 25 h 100 a 10 10 0 0 1 10 10 v 35 a 10 10 0 0 1 -10 10 h -50 l -20 20 v -20 h -30 a 10 10 0 0 1 -10 -10 v -35 a 10 10 0 0 1 10 -10 z\"/>\n    <path d=\"M 80 75 h 90 a 10 10 0 0 1 10 10 v 25 a 10 10 0 0 1 -10 10 h -60 l -15 15 v -15 h -15 a 10 10 0 0 1 -10 -10 v -25 a 10 10 0 0 1 10 -10 z\"/>\n  </svg>","definition":"Structure focused on past behaviour, not future intent.. The protocol brings discipline to what would otherwise be informal conversation, ensuring comparability of responses across respondents.","whenToApply":["Before any significant investment decision, as an evidence-gathering step","When existing customer research feels thin or relies on opinions rather than observed behaviour","In teaching contexts to build the discipline of evidence-based product decisions"],"harvardRefs":["Maurya, A. (2022) Running Lean: Iterate from Plan A to a Plan That Works. 3rd edn. Sebastopol: O'Reilly.","Constable, G. (2014) Talking to Humans: Success Starts with Understanding Your Customers. New York: Giff Constable."]},"u3s11f4":{"slibNum":11,"slibName":"Problem Discovery","name":"Five Whys","desc":"Surface root cause beneath symptomatic complaints.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <text x=\"20\" y=\"95\" font-family=\"Arial\" font-size=\"38\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">?</text>\n    <text x=\"50\" y=\"95\" font-family=\"Arial\" font-size=\"38\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">?</text>\n    <text x=\"80\" y=\"95\" font-family=\"Arial\" font-size=\"38\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">?</text>\n    <text x=\"110\" y=\"95\" font-family=\"Arial\" font-size=\"38\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">?</text>\n    <text x=\"140\" y=\"95\" font-family=\"Arial\" font-size=\"38\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">?</text>\n    <path d=\"M 38 75 L 42 75 M 68 75 L 72 75 M 98 75 L 102 75 M 128 75 L 132 75 M 158 75 L 180 75\" stroke-linecap=\"round\"/>\n    <polygon points=\"180,75 173,72 173,78\" fill=\"currentColor\" stroke=\"none\"/>\n  </svg>","definition":"A root-cause-analysis technique developed at Toyota in which the team asks 'why?' at least five times in succession, each time probing deeper into the causal chain. The method converts vague problem statements into actionable root causes.","whenToApply":["After an incident or failure, as a simple first-pass diagnostic before formal post-mortem","When a proposed solution addresses only the immediate symptom and the real driver is unclear","In retrospectives to convert a complaint into a fixable problem"],"harvardRefs":["Ohno, T. (1988) Toyota Production System: Beyond Large-Scale Production. Cambridge: Productivity Press.","Serrat, O. (2017) 'The five whys technique', in Knowledge Solutions. Singapore: Springer, pp. 307–310."]},"u3s11f5":{"slibNum":11,"slibName":"Problem Discovery","name":"Problem Tree","desc":"Root causes → core problem → effects; visualise problem space.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <line x1=\"100\" y1=\"125\" x2=\"100\" y2=\"60\"/>\n    <line x1=\"100\" y1=\"60\" x2=\"60\" y2=\"30\"/>\n    <line x1=\"100\" y1=\"60\" x2=\"140\" y2=\"30\"/>\n    <line x1=\"100\" y1=\"60\" x2=\"100\" y2=\"25\"/>\n    <line x1=\"100\" y1=\"125\" x2=\"70\" y2=\"140\"/>\n    <line x1=\"100\" y1=\"125\" x2=\"130\" y2=\"140\"/>\n    <circle cx=\"60\" cy=\"30\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"100\" cy=\"25\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"140\" cy=\"30\" r=\"3\" fill=\"currentColor\"/>\n  </svg>","definition":"A structured cause-and-effect diagram used in development planning and root-cause analysis, in which a central problem is written in the trunk, root causes branch downward, and effects branch upward. It forces explicit reasoning about causal chains rather than jumping to symptoms.","whenToApply":["When a team is debating what the 'real' problem is and needs a shared visual vocabulary","Before selecting a solution — to check the solution addresses a root cause, not a surface symptom","In policy analysis and complex stakeholder conversations where causation is contested"],"harvardRefs":["Snowdon, W., Schultz, J. and Swinburn, B. (2008) 'Problem and solution trees: A practical approach for identifying potential interventions to improve population nutrition', Health Promotion International, 23(4), pp. 345–353."]},"u3s12f1":{"slibNum":12,"slibName":"MVP Typologies","name":"Landing Page MVP","desc":"Signal demand via conversion on a page describing the promise.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\">\n    <rect x=\"30\" y=\"25\" width=\"140\" height=\"100\" rx=\"4\"/>\n    <line x1=\"30\" y1=\"45\" x2=\"170\" y2=\"45\"/>\n    <circle cx=\"42\" cy=\"35\" r=\"2\" fill=\"currentColor\"/>\n    <circle cx=\"52\" cy=\"35\" r=\"2\" fill=\"currentColor\"/>\n    <circle cx=\"62\" cy=\"35\" r=\"2\" fill=\"currentColor\"/>\n    <rect x=\"45\" y=\"60\" width=\"50\" height=\"30\"/>\n    <line x1=\"105\" y1=\"65\" x2=\"150\" y2=\"65\"/>\n    <line x1=\"105\" y1=\"75\" x2=\"150\" y2=\"75\"/>\n    <line x1=\"105\" y1=\"85\" x2=\"135\" y2=\"85\"/>\n    <rect x=\"45\" y=\"100\" width=\"30\" height=\"10\" rx=\"2\"/>\n  </svg>","definition":"An experimental web page describing the product with a clear call-to-action (sign up, pre-order, pay deposit) used to measure demand before the product is built. The metric is conversion rate on the action, not page views or time on page.","whenToApply":["To test demand for a specific value proposition or message before building the product","When the riskiest assumption is that anyone will pay attention — the landing page can be shipped in a day","As a channel experiment — run the same landing page against different traffic sources to compare CAC signals"],"harvardRefs":["Maurya, A. (2022) Running Lean: Iterate from Plan A to a Plan That Works. 3rd edn. Sebastopol: O'Reilly.","Blank, S. (2020) The Four Steps to the Epiphany. 3rd edn. Hoboken: Wiley."]},"u3s12f2":{"slibNum":12,"slibName":"MVP Typologies","name":"Prototype MVP","desc":"Clickable or physical mock-up to test usability and desirability.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <rect x=\"30\" y=\"25\" width=\"140\" height=\"100\"/>\n    <line x1=\"100\" y1=\"25\" x2=\"100\" y2=\"125\"/>\n    <line x1=\"30\" y1=\"75\" x2=\"170\" y2=\"75\"/>\n  </svg>","definition":"Clickable or physical mock-up to test usability and desirability.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse clickable or physical mock-up","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Houde, S. and Hill, C. (1997) 'What do prototypes prototype?', in Helander, M., Landauer, T. and Prabhu, P. (eds.) Handbook of Human-Computer Interaction. 2nd edn. Amsterdam: Elsevier, pp. 367–381.","Buxton, B. (2007) Sketching User Experiences: Getting the Design Right and the Right Design. San Francisco: Morgan Kaufmann."]},"u3s12f3":{"slibNum":12,"slibName":"MVP Typologies","name":"Wizard-of-Oz MVP","desc":"Product looks automated; humans operate behind the curtain.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <line x1=\"25\" y1=\"30\" x2=\"175\" y2=\"30\" stroke-width=\"3\"/>\n    <path d=\"M 40 30 Q 35 60 50 75 Q 40 100 50 125 L 35 125 L 35 30\"/>\n    <path d=\"M 160 30 Q 165 60 150 75 Q 160 100 150 125 L 165 125 L 165 30\"/>\n    <path d=\"M 70 30 L 70 125 M 85 30 L 85 125 M 100 30 L 100 125 M 115 30 L 115 125 M 130 30 L 130 125\"/>\n  </svg>","definition":"Product looks automated; humans operate behind the curtain.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse product looks automated humans","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Bland, D.J. and Osterwalder, A. (2019) Testing Business Ideas: A Field Guide for Rapid Experimentation. Hoboken: Wiley.","Ries, E. (2022) The Lean Startup: 10th Anniversary Edition. New York: Currency."]},"u3s12f4":{"slibNum":12,"slibName":"MVP Typologies","name":"Concierge MVP","desc":"Manual delivery of service before automating; highest-fidelity signal.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <circle cx=\"55\" cy=\"45\" r=\"12\"/>\n    <path d=\"M 40 80 L 40 108 L 50 108 L 50 125 L 60 125 L 60 108 L 70 108 L 70 80 Z\"/>\n    <circle cx=\"145\" cy=\"45\" r=\"12\"/>\n    <path d=\"M 130 80 L 130 108 L 140 108 L 140 125 L 150 125 L 150 108 L 160 108 L 160 80 Z\"/>\n    <path d=\"M 75 75 L 100 85 L 125 75\" stroke-linejoin=\"round\"/>\n    <circle cx=\"100\" cy=\"85\" r=\"5\"/>\n  </svg>","definition":"An experimental product form in which the team delivers the value proposition entirely manually, one customer at a time, without any product infrastructure. The method allows direct observation of what customers actually value before investment in engineering.","whenToApply":["When the riskiest assumption is desirability — will customers pay for this outcome at all?","When the product concept is novel enough that automated testing would produce false signals","Before any significant engineering investment — it is almost always the cheapest learning instrument"],"harvardRefs":["Blank, S. (2020) The Four Steps to the Epiphany. 3rd edn. Hoboken: Wiley.","Ries, E. (2022) The Lean Startup: 10th Anniversary Edition. New York: Currency."]},"u3s12f5":{"slibNum":12,"slibName":"MVP Typologies","name":"Single-Feature MVP","desc":"Ship one complete job-solution, nothing else; invite depth over breadth.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <rect x=\"35\" y=\"25\" width=\"130\" height=\"100\" rx=\"4\"/>\n    <line x1=\"55\" y1=\"50\" x2=\"145\" y2=\"50\"/>\n    <line x1=\"55\" y1=\"70\" x2=\"145\" y2=\"70\"/>\n    <line x1=\"55\" y1=\"90\" x2=\"110\" y2=\"90\"/>\n    <path d=\"M 120 105 L 135 120 L 155 85\"/>\n  </svg>","definition":"Ship one complete job-solution, nothing else; invite depth over breadth.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse ship one complete job-solution","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Ries, E. (2022) The Lean Startup: 10th Anniversary Edition. New York: Currency.","Gothelf, J. and Seiden, J. (2016) Lean UX: Designing Great Products with Agile Teams. 2nd edn. Sebastopol: O'Reilly."]},"u3s13f1":{"slibNum":13,"slibName":"Experiment Design & Signal Interpretation","name":"Problem–Solution Fit Canvas","desc":"Map evidence of (a) problem existence and (b) solution desirability.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <rect x=\"25\" y=\"30\" width=\"60\" height=\"90\"/>\n    <circle cx=\"55\" cy=\"75\" r=\"22\"/>\n    <path d=\"M 85 75 L 115 75\"/>\n    <rect x=\"115\" y=\"30\" width=\"60\" height=\"90\"/>\n    <path d=\"M 115 30 L 175 75 L 115 120 Z\"/>\n    <text x=\"55\" y=\"79\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">JOBS</text>\n    <text x=\"145\" y=\"79\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">VALUE</text>\n  </svg>","definition":"Map evidence of (a) problem existence and (b) solution desirability.. As a single-page visual, the canvas aligns a team on a complex concept and exposes gaps or inconsistencies that prose descriptions tend to hide.","whenToApply":["When the team needs a shared one-page view of map evidence of a that all stakeholders can read at a glance","When diagnosing internal disagreement — gaps appear visually where verbal alignment is missing","As a working document that is revised as new evidence comes in, rather than a one-time artefact"],"harvardRefs":["Dziuban, D. (2017) Problem-Solution Fit Canvas. Available at: https://www.problemsolutionfit.com.","Maurya, A. (2022) Running Lean: Iterate from Plan A to a Plan That Works. 3rd edn. Sebastopol: O'Reilly."]},"u3s13f2":{"slibNum":13,"slibName":"Experiment Design & Signal Interpretation","name":"Leading vs Lagging Indicators","desc":"Signal today vs measurement tomorrow — design for leading indicators.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <line x1=\"20\" y1=\"75\" x2=\"180\" y2=\"75\" stroke-dasharray=\"3,3\"/>\n    <line x1=\"30\" y1=\"50\" x2=\"110\" y2=\"50\"/>\n    <polygon points=\"110,50 103,46 103,54\" fill=\"currentColor\" stroke=\"none\"/>\n    <text x=\"70\" y=\"43\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">LEADING</text>\n    <line x1=\"80\" y1=\"105\" x2=\"170\" y2=\"105\"/>\n    <polygon points=\"170,105 163,101 163,109\" fill=\"currentColor\" stroke=\"none\"/>\n    <text x=\"125\" y=\"123\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">LAGGING</text>\n  </svg>","definition":"Signal today vs measurement tomorrow — design for leading indicators.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse signal today vs measurement","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Kaplan, R.S. and Norton, D.P. (1996) The Balanced Scorecard: Translating Strategy into Action. Boston: Harvard Business School Press.","Parmenter, D. (2020) Key Performance Indicators: Developing, Implementing, and Using Winning KPIs. 4th edn. Hoboken: Wiley."]},"u3s13f3":{"slibNum":13,"slibName":"Experiment Design & Signal Interpretation","name":"Strategyzer Experiment Library","desc":"44 validated experiments with fidelity, cost, and evidence strength.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\">\n    <rect x=\"20\" y=\"35\" width=\"55\" height=\"70\" rx=\"3\"/>\n    <rect x=\"85\" y=\"35\" width=\"55\" height=\"70\" rx=\"3\"/>\n    <rect x=\"150\" y=\"35\" width=\"40\" height=\"70\" rx=\"3\"/>\n    <line x1=\"32\" y1=\"55\" x2=\"63\" y2=\"55\"/>\n    <line x1=\"32\" y1=\"68\" x2=\"63\" y2=\"68\"/>\n    <line x1=\"32\" y1=\"81\" x2=\"55\" y2=\"81\"/>\n    <line x1=\"97\" y1=\"55\" x2=\"128\" y2=\"55\"/>\n    <line x1=\"97\" y1=\"68\" x2=\"128\" y2=\"68\"/>\n    <line x1=\"97\" y1=\"81\" x2=\"120\" y2=\"81\"/>\n  </svg>","definition":"44 validated experiments with fidelity, cost, and evidence strength.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse 44 validated experiments with","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Bland, D.J. and Osterwalder, A. (2019) Testing Business Ideas: A Field Guide for Rapid Experimentation. Hoboken: Wiley."]},"u3s13f4":{"slibNum":13,"slibName":"Experiment Design & Signal Interpretation","name":"Smoke Test Framework","desc":"Pre-launch demand test via landing page + paid click sample.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M 75 130 L 85 120 L 80 110 L 90 105 L 85 95 L 95 85 L 85 75 L 95 65 L 90 55 L 100 45\"/>\n    <path d=\"M 120 130 L 115 118 L 125 108 L 115 98 L 125 88 L 118 78 L 128 68 L 122 58\"/>\n    <rect x=\"65\" y=\"125\" width=\"70\" height=\"10\" rx=\"2\"/>\n  </svg>","definition":"Pre-launch demand test via landing page + paid click sample.. The protocol brings discipline to what would otherwise be informal conversation, ensuring comparability of responses across respondents.","whenToApply":["Before any significant investment decision, as an evidence-gathering step","When existing customer research feels thin or relies on opinions rather than observed behaviour","In teaching contexts to build the discipline of evidence-based product decisions"],"harvardRefs":["Bland, D.J. and Osterwalder, A. (2019) Testing Business Ideas: A Field Guide for Rapid Experimentation. Hoboken: Wiley."]},"u3s13f5":{"slibNum":13,"slibName":"Experiment Design & Signal Interpretation","name":"False-Positive Guard","desc":"Detect survivorship, confirmation, and sampling bias in MVP data.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"130\"/>\n    <line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\"/>\n    <path d=\"M 35 50 L 50 85 L 65 50 Z\"/>\n    <path d=\"M 135 50 L 150 85 L 165 50 Z\"/>\n    <line x1=\"80\" y1=\"130\" x2=\"120\" y2=\"130\"/>\n  </svg>","definition":"Detect survivorship, confirmation, and sampling bias in MVP data.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse detect survivorship confirmation and","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Kohavi, R., Tang, D. and Xu, Y. (2020) Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing. Cambridge: Cambridge University Press.","Kahneman, D. (2011) Thinking, Fast and Slow. New York: Farrar, Straus and Giroux."]},"u3s14f1":{"slibNum":14,"slibName":"Value Proposition Tools","name":"Jobs-to-be-Done (JTBD) Framework","desc":"Functional, emotional, social dimensions of the job.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <rect x=\"14\" y=\"30\" width=\"52\" height=\"36\" rx=\"3\"/>\n    <rect x=\"74\" y=\"30\" width=\"52\" height=\"36\" rx=\"3\"/>\n    <rect x=\"134\" y=\"30\" width=\"52\" height=\"36\" rx=\"3\"/>\n    <text x=\"40\" y=\"45\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">When___</text>\n    <text x=\"100\" y=\"45\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I want___</text>\n    <text x=\"160\" y=\"45\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">So I can___</text>\n    <line x1=\"22\" y1=\"58\" x2=\"58\" y2=\"58\" stroke-width=\"1\"/>\n    <line x1=\"82\" y1=\"58\" x2=\"118\" y2=\"58\" stroke-width=\"1\"/>\n    <line x1=\"142\" y1=\"58\" x2=\"178\" y2=\"58\" stroke-width=\"1\"/>\n    <path d=\"M 40 72 L 40 90\"/>\n    <polygon points=\"40,90 36,84 44,84\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 100 72 L 100 90\"/>\n    <polygon points=\"100,90 96,84 104,84\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 160 72 L 160 90\"/>\n    <polygon points=\"160,90 156,84 164,84\" fill=\"currentColor\" stroke=\"none\"/>\n    <text x=\"40\" y=\"108\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SITUATION</text>\n    <text x=\"100\" y=\"108\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">MOTIVATION</text>\n    <text x=\"160\" y=\"108\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">OUTCOME</text>\n    <text x=\"100\" y=\"130\" font-family=\"Arial\" font-size=\"7\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Christensen (2016)</text>\n  </svg>","definition":"A customer-behaviour theory developed by Christensen and colleagues which holds that customers 'hire' products to make progress in a specific circumstance. The 'job' — not the customer demographic — is the correct unit of analysis for innovation.","whenToApply":["When segmenting a market and demographic segmentation is producing dull, non-actionable clusters","When reframing competitive analysis — the real competitors are all alternatives a customer might hire for the same job","Before ideation to avoid inventing features that serve no actual job"],"harvardRefs":["Christensen, C.M., Hall, T., Dillon, K. and Duncan, D.S. (2016) Competing Against Luck: The Story of Innovation and Customer Choice. New York: HarperBusiness.","Ulwick, A.W. (2016) Jobs to be Done: Theory to Practice. Austin: Idea Bite Press."]},"u3s14f2":{"slibNum":14,"slibName":"Value Proposition Tools","name":"Pain Gain Map","desc":"Visual segment-level pain & gain ranking.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"130\"/>\n    <line x1=\"50\" y1=\"50\" x2=\"150\" y2=\"50\"/>\n    <path d=\"M 35 50 L 50 85 L 65 50 Z\"/>\n    <path d=\"M 135 50 L 150 85 L 165 50 Z\"/>\n    <line x1=\"80\" y1=\"130\" x2=\"120\" y2=\"130\"/>\n  </svg>","definition":"Visual segment-level pain & gain ranking.. The spatial layout makes relationships between entities visible and allows the team to see structure that a list would obscure.","whenToApply":["When the relationships between entities matter as much as the entities themselves","As a pre-workshop artefact that gives participants common orientation","To surface missing entities — the gaps in a map often reveal more than the things in it"],"harvardRefs":["Osterwalder, A., Pigneur, Y., Bernarda, G. and Smith, A. (2020) Value Proposition Design. Hoboken: Wiley."]},"u3s14f3":{"slibNum":14,"slibName":"Value Proposition Tools","name":"Outcome-Driven Innovation (ODI)","desc":"Identify under-served customer outcomes using importance–satisfaction gaps.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <rect x=\"40\" y=\"70\" width=\"30\" height=\"55\"/>\n    <rect x=\"85\" y=\"45\" width=\"30\" height=\"80\"/>\n    <rect x=\"130\" y=\"90\" width=\"30\" height=\"35\"/>\n    <line x1=\"25\" y1=\"125\" x2=\"175\" y2=\"125\"/>\n  </svg>","definition":"Identify under-served customer outcomes using importance–satisfaction gaps.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse identify under-served customer outcomes","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Ulwick, A.W. (2016) Jobs to be Done: Theory to Practice. Austin: Idea Bite Press.","Ulwick, A.W. (2005) What Customers Want: Using Outcome-Driven Innovation to Create Breakthrough Products and Services. New York: McGraw-Hill."]},"u3s14f4":{"slibNum":14,"slibName":"Value Proposition Tools","name":"Value Proposition Canvas","desc":"Jobs, pains, gains mapped to products, pain relievers, gain creators.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <rect x=\"25\" y=\"30\" width=\"60\" height=\"90\"/>\n    <circle cx=\"55\" cy=\"75\" r=\"22\"/>\n    <path d=\"M 85 75 L 115 75\"/>\n    <rect x=\"115\" y=\"30\" width=\"60\" height=\"90\"/>\n    <path d=\"M 115 30 L 175 75 L 115 120 Z\"/>\n    <text x=\"55\" y=\"79\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">JOBS</text>\n    <text x=\"145\" y=\"79\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">VALUE</text>\n  </svg>","definition":"A two-sided diagnostic tool by Osterwalder et al. that explicitly pairs customer jobs, pains and gains (the customer profile) with products/services, pain relievers and gain creators (the value map), making value-proposition fit visible and testable.","whenToApply":["When a team claims to understand the customer but cannot articulate exactly which jobs the product helps complete","Before building any new feature — to verify the feature resolves a real pain or enables a desired gain","When validating whether product-market mis-fit is a customer-side or solution-side problem"],"harvardRefs":["Osterwalder, A., Pigneur, Y., Bernarda, G. and Smith, A. (2020) Value Proposition Design: How to Create Products and Services Customers Want. Hoboken: Wiley."]},"u3s14f5":{"slibNum":14,"slibName":"Value Proposition Tools","name":"Fit–Feedback Loop","desc":"Proof-of-fit evidence drives VP iteration each cycle.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <circle cx=\"100\" cy=\"75\" r=\"50\"/>\n    <path d=\"M 143 50 L 150 32 L 133 40\" stroke-linejoin=\"round\"/>\n    <path d=\"M 57 100 L 50 118 L 67 110\" stroke-linejoin=\"round\"/>\n  </svg>","definition":"Proof-of-fit evidence drives VP iteration each cycle.. The cyclic structure emphasises continuous iteration over linear completion, with each turn of the loop producing new evidence for the next.","whenToApply":["When establishing a rhythm of continuous improvement rather than one-time fixes","When the team must treat each cycle as both a delivery and a learning event","As a meta-framework for retrospectives — each loop generates data for the design of the next"],"harvardRefs":["Osterwalder, A., Pigneur, Y., Bernarda, G. and Smith, A. (2020) Value Proposition Design. Hoboken: Wiley.","Ries, E. (2022) The Lean Startup: 10th Anniversary Edition. New York: Currency."]},"u3s15f1":{"slibNum":15,"slibName":"Measuring Product-Market Fit","name":"Product–Market Fit Pyramid","desc":"Target customer → Underserved needs → VP → Feature set → UX.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\">\n    <path d=\"M 100 20 L 170 130 L 30 130 Z\"/>\n    <line x1=\"65\" y1=\"87\" x2=\"135\" y2=\"87\"/>\n    <line x1=\"50\" y1=\"110\" x2=\"150\" y2=\"110\"/>\n    <line x1=\"82\" y1=\"56\" x2=\"118\" y2=\"56\"/>\n  </svg>","definition":"Target customer → Underserved needs → VP → Feature set → UX.. The hierarchical layering makes foundational elements visually prior to derivative ones and prevents the team from optimising upper tiers before lower tiers are secure.","whenToApply":["When sequencing investment decisions — lower tiers must be secured before upper tiers","In communicating complexity to executives who need to see the dependency structure","As a diagnostic for imbalanced organisations that over-invest in upper tiers"],"harvardRefs":["Olsen, D. (2015) The Lean Product Playbook: How to Innovate with Minimum Viable Products and Rapid Customer Feedback. Hoboken: Wiley."]},"u3s15f2":{"slibNum":15,"slibName":"Measuring Product-Market Fit","name":"Retention Curve Flattening","desc":"Cohort retention curves that flatten above zero indicate PMF; curves that decay to zero do not.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <line x1=\"20\" y1=\"130\" x2=\"180\" y2=\"130\"/>\n    <line x1=\"20\" y1=\"130\" x2=\"20\" y2=\"25\"/>\n    <path d=\"M 20 30 Q 40 32 60 80 Q 80 110 120 115 Q 150 117 180 118\"/>\n    <line x1=\"120\" y1=\"115\" x2=\"120\" y2=\"130\" stroke-dasharray=\"2,2\"/>\n    <text x=\"120\" y=\"145\" font-family=\"Arial\" font-size=\"8\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">flat tail</text>\n  </svg>","definition":"Cohort retention curves that flatten above zero indicate PMF; curves that decay to zero do not.. The curve emphasises change over time and helps the team distinguish between transient fluctuation and durable trend.","whenToApply":["When tracking how a metric evolves over time and the shape of the curve matters more than the absolute level","When comparing actual performance against a theoretical curve to diagnose where reality diverges from expectation","In investor communications where a recognisable curve shape conveys trajectory more efficiently than numbers"],"harvardRefs":["Andreessen, M. (2007) 'The only thing that matters', Blog post, Stanford Graduate School of Business archive.","Reichheld, F.F. (2014) The Loyalty Effect: The Hidden Force Behind Growth, Profits, and Lasting Value. Boston: Harvard Business Review Press."]},"u3s15f3":{"slibNum":15,"slibName":"Measuring Product-Market Fit","name":"Sean Ellis 40% Test","desc":"'How disappointed would you be if you could no longer use this product?' — 40%+ 'Very disappointed' = PMF signal.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <circle cx=\"100\" cy=\"75\" r=\"50\"/>\n    <path d=\"M 100 75 L 100 25 A 50 50 0 0 1 147.55 91.45 Z\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.85\"/>\n    <text x=\"100\" y=\"140\" font-family=\"Arial\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">40%</text>\n  </svg>","definition":"A single-question survey developed by Sean Ellis asking users how they would feel if they could no longer use the product, with three response options: very disappointed, somewhat disappointed, or not disappointed. An empirical threshold of 40% 'very disappointed' correlates with observable product-market fit.","whenToApply":["Once a product has enough active users for the response to be statistically meaningful (typically 30+ respondents who have used the product recently)","As a quarterly PMF diagnostic, tracking the percentage over time to see whether fit is strengthening or decaying","To segment the 'very disappointed' cohort for targeted interviews that reveal the job the product is being hired for"],"harvardRefs":["Ellis, S. (2019) Hacking Growth: How Today's Fastest-Growing Companies Drive Breakout Success. New York: Currency.","Ellis, S. and Brown, M. (2017) Hacking Growth. New York: Currency."]},"u3s15f4":{"slibNum":15,"slibName":"Measuring Product-Market Fit","name":"Net Promoter Score (NPS)","desc":"Promoter minus Detractor %; complement — not substitute — for retention analysis.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <path d=\"M 35 115 A 65 65 0 0 1 165 115\"/>\n    <line x1=\"50\" y1=\"115\" x2=\"50\" y2=\"105\"/>\n    <line x1=\"100\" y1=\"50\" x2=\"100\" y2=\"60\"/>\n    <line x1=\"150\" y1=\"115\" x2=\"150\" y2=\"105\"/>\n    <line x1=\"100\" y1=\"115\" x2=\"140\" y2=\"75\"/>\n    <circle cx=\"100\" cy=\"115\" r=\"5\" fill=\"currentColor\"/>\n  </svg>","definition":"A customer-loyalty metric developed by Reichheld which asks a single question — 'How likely are you to recommend this product to a friend or colleague?' on a 0–10 scale — and computes the score as the percentage of promoters (9–10) minus the percentage of detractors (0–6). Range: -100 to +100.","whenToApply":["As a cheap, repeatable quarterly pulse on customer sentiment","When tracking directional improvement in service quality, without claiming absolute benchmarks across industries","Paired with open-ended follow-up questions to capture the reasons behind the score"],"harvardRefs":["Reichheld, F.F. (2003) 'The one number you need to grow', Harvard Business Review, 81(12), pp. 46–55.","Reichheld, F.F. and Markey, R. (2011) The Ultimate Question 2.0: How Net Promoter Companies Thrive in a Customer-Driven World. Boston: Harvard Business Review Press."]},"u3s15f5":{"slibNum":15,"slibName":"Measuring Product-Market Fit","name":"Superhuman PMF Engine","desc":"Iteratively improve VP for those who would be 'very disappointed' until threshold passes.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <circle cx=\"100\" cy=\"75\" r=\"45\"/>\n    <circle cx=\"100\" cy=\"75\" r=\"8\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 100 30 L 140 75 L 100 120 L 60 75 Z\"/>\n    <path d=\"M 137 55 L 145 48 L 140 60\" stroke-linejoin=\"round\"/>\n    <path d=\"M 118 107 L 128 113 L 117 117\" stroke-linejoin=\"round\"/>\n    <path d=\"M 60 103 L 58 114 L 68 108\" stroke-linejoin=\"round\"/>\n    <path d=\"M 63 50 L 55 44 L 58 55\" stroke-linejoin=\"round\"/>\n  </svg>","definition":"Iteratively improve VP for those who would be 'very disappointed' until threshold passes.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse iteratively improve vp for","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Rauch, R. (2022) 'How Superhuman built an engine to find product/market fit', First Round Review. Available at: https://review.firstround.com."]},"u3s16f1":{"slibNum":16,"slibName":"Ideal Customer Profile & Segmentation","name":"Jobs-Based Segmentation","desc":"Segment by job-to-be-done rather than demographics.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <circle cx=\"100\" cy=\"75\" r=\"50\"/>\n    <path d=\"M 100 75 L 100 25 A 50 50 0 0 1 147.55 91.45 Z\" fill=\"currentColor\" stroke=\"none\" opacity=\"0.85\"/>\n    <text x=\"100\" y=\"140\" font-family=\"Arial\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">40%</text>\n  </svg>","definition":"Segment by job-to-be-done rather than demographics.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse segment by job-to-be-done rather","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Christensen, C.M., Cook, S. and Hall, T. (2005) 'Marketing malpractice: The cause and the cure', Harvard Business Review, 83(12), pp. 74–83.","Kalbach, J. (2020) The Jobs to Be Done Playbook: Align Your Markets, Organization, and Strategy Around Customer Needs. Brooklyn: Two Waves Books."]},"u3s16f2":{"slibNum":16,"slibName":"Ideal Customer Profile & Segmentation","name":"Ideal Customer Profile (ICP)","desc":"Firmographic + behavioural + psychographic portrait of the customer with highest LTV-to-CAC ratio.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <circle cx=\"100\" cy=\"75\" r=\"55\"/>\n    <circle cx=\"100\" cy=\"75\" r=\"38\"/>\n    <circle cx=\"100\" cy=\"75\" r=\"22\"/>\n    <circle cx=\"100\" cy=\"75\" r=\"6\" fill=\"currentColor\"/>\n  </svg>","definition":"Firmographic + behavioural + psychographic portrait of the customer with highest LTV-to-CAC ratio.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse firmographic + behavioural +","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Weinberg, M. (2015) Sales Truth: Debunk the Myths. Apply Powerful Principles. Win More New Sales. New York: HarperCollins Leadership.","Aulet, B. (2013) Disciplined Entrepreneurship: 24 Steps to a Successful Startup. Hoboken: Wiley."]},"u3s16f3":{"slibNum":16,"slibName":"Ideal Customer Profile & Segmentation","name":"Beachhead Market","desc":"Narrow initial segment for concentrated learning and referenceability.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <path d=\"M 15 95 Q 60 90 100 93 Q 140 96 185 92\"/>\n    <path d=\"M 15 110 Q 50 108 100 112 Q 150 115 185 108\" stroke-dasharray=\"3,3\"/>\n    <rect x=\"85\" y=\"60\" width=\"30\" height=\"30\"/>\n    <polygon points=\"100,45 85,60 115,60\" fill=\"currentColor\" stroke=\"none\"/>\n    <line x1=\"100\" y1=\"90\" x2=\"100\" y2=\"125\" stroke-dasharray=\"2,2\"/>\n    <path d=\"M 92 125 L 108 125 L 110 130 L 90 130 Z\"/>\n  </svg>","definition":"Narrow initial segment for concentrated learning and referenceability.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse narrow initial segment for","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Aulet, B. (2013) Disciplined Entrepreneurship: 24 Steps to a Successful Startup. Hoboken: Wiley.","Moore, G.A. (2014) Crossing the Chasm. 3rd edn. New York: HarperBusiness."]},"u3s16f4":{"slibNum":16,"slibName":"Ideal Customer Profile & Segmentation","name":"Bowling Pin Strategy","desc":"Sequence adjacent segments; each prior segment knocks the next forward.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <circle cx=\"100\" cy=\"35\" r=\"8\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"84\" cy=\"60\" r=\"7\"/>\n    <circle cx=\"116\" cy=\"60\" r=\"7\"/>\n    <circle cx=\"68\" cy=\"85\" r=\"7\"/>\n    <circle cx=\"100\" cy=\"85\" r=\"7\"/>\n    <circle cx=\"132\" cy=\"85\" r=\"7\"/>\n    <circle cx=\"52\" cy=\"110\" r=\"7\"/>\n    <circle cx=\"84\" cy=\"110\" r=\"7\"/>\n    <circle cx=\"116\" cy=\"110\" r=\"7\"/>\n    <circle cx=\"148\" cy=\"110\" r=\"7\"/>\n  </svg>","definition":"Sequence adjacent segments; each prior segment knocks the next forward.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse sequence adjacent segments each","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Moore, G.A. (2014) Crossing the Chasm. 3rd edn. New York: HarperBusiness.","Moore, G.A. (2005) Inside the Tornado. Rev. edn. New York: HarperBusiness."]},"u3s16f5":{"slibNum":16,"slibName":"Ideal Customer Profile & Segmentation","name":"Crossing the Chasm","desc":"Early adopter → early majority gap requires a whole-product pivot.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <path d=\"M 20 125 Q 50 125 60 100 Q 72 60 85 45 Q 95 40 100 45 L 100 45\"/>\n    <path d=\"M 100 45 Q 105 40 115 45 Q 128 60 140 100 Q 150 125 180 125\"/>\n    <line x1=\"20\" y1=\"130\" x2=\"180\" y2=\"130\"/>\n    <line x1=\"100\" y1=\"45\" x2=\"100\" y2=\"130\" stroke-dasharray=\"2,2\"/>\n    <text x=\"100\" y=\"15\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CHASM</text>\n    <path d=\"M 96 18 L 96 40\" stroke-dasharray=\"2,2\"/>\n    <path d=\"M 104 18 L 104 40\" stroke-dasharray=\"2,2\"/>\n  </svg>","definition":"A market-adoption model by Moore identifying a discontinuity — the 'chasm' — between early adopters (who buy for vision) and the early majority (who buy for proven productivity). Technology products stall in the chasm because the marketing strategy that won early adopters does not translate to the mainstream.","whenToApply":["When a product has traction with early adopters but mainstream adoption is not materialising","When choosing a beachhead segment small enough to dominate and large enough to matter","When designing the first reference customers whose success stories will unlock the next segment"],"harvardRefs":["Moore, G.A. (2014) Crossing the Chasm: Marketing and Selling Disruptive Products to Mainstream Customers. 3rd edn. New York: HarperBusiness."]}};
+    const modal = document.getElementById('fwModal');
+    const slib = document.getElementById('fwModalSlib');
+    const title = document.getElementById('fwModalTitle');
+    const def = document.getElementById('fwModalDef');
+    const sub = document.getElementById('fwModalSubtitle');
+    const vis = document.getElementById('fwModalVisual');
+    const apply = document.getElementById('fwModalApply');
+    const refs = document.getElementById('fwModalRefs');
+
+    function open(id) {
+      const d = DETAILS[id]; if (!d) return;
+      slib.textContent = 'Slibrary ' + d.slibNum + ' — ' + d.slibName;
+      title.textContent = d.name;
+      def.textContent = d.definition;
+      sub.textContent = d.desc;
+      vis.innerHTML = d.svg;
+      apply.innerHTML = d.whenToApply.map(b => '<li>' + b + '</li>').join('');
+      refs.innerHTML = (d.harvardRefs || []).map(r => '<li>' + r + '</li>').join('');
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+    function close() {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('click', e => {
+      const card = e.target.closest('.fw-card[data-fw]');
+      if (card) { e.preventDefault(); open(card.getAttribute('data-fw')); return; }
+      if (e.target.getAttribute('data-close')) { e.preventDefault(); close(); }
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  })();
+  </script>
+  <footer class="page-footer">
+    <strong>MASCO302</strong> · New Product Development for Growth · © 2026 Dr. Hildegard Haas · EU Business School · All rights reserved
+  </footer>
+</body>
+</html>

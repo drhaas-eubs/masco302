@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Unit 1 — The Project · MASCO302</title>
+<link rel="stylesheet" href="../assets/styles.css" />
+<meta name="robots" content="noindex,nofollow" />
+<style>
+  body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+  input, textarea { -webkit-user-select: text; user-select: text; }
+  @media print { body * { display: none !important; } body::before { content: "MASCO302 — © 2026 Dr. Hildegard Haas · EU Business School. Printing is disabled."; display: block; font-family: Arial; font-size: 14pt; color: #C8102E; text-align: center; margin-top: 20mm; } }
+</style>
+<script>
+  document.addEventListener('contextmenu', e => e.preventDefault());
+  document.addEventListener('copy', e => { e.preventDefault(); if (e.clipboardData) e.clipboardData.setData('text/plain', 'MASCO302 © 2026 Dr. Hildegard Haas — content protected.'); });
+  document.addEventListener('cut', e => e.preventDefault());
+  document.addEventListener('keydown', e => {
+    if ((e.ctrlKey || e.metaKey) && ['c','x','p','s','u'].includes(e.key.toLowerCase())) {
+      if (!['INPUT','TEXTAREA'].includes(e.target.tagName)) e.preventDefault();
+    }
+    if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && ['I','J','C'].includes(e.key))) e.preventDefault();
+  });
+  window.addEventListener('beforeprint', e => { document.body.style.display = 'none'; setTimeout(() => { document.body.style.display = ''; }, 100); });
+</script>
+</head>
+<body oncopy="return false" oncut="return false" oncontextmenu="return false">
+  <div class="top-band"><strong>MASCO302</strong><span class="dot">·</span>New Product Development for Growth<span class="dot">·</span>© 2026 Dr. Hildegard Haas<span class="dot">·</span>EU Business School</div>
+  <div class="banner">
+    <div class="course-meta">MASCO302 · Masters Level 7 · EU Business School</div>
+    <h1>New Product Development for Growth</h1>
+    <div class="tagline">Project-based course following the Lean Startup method — ideation to go-to-market</div>
+    <div class="author-line">Dr. Hildegard Haas · <a href="mailto:hildegard.haas@euruni.edu">hildegard.haas@euruni.edu</a> · <a href="https://www.euruni.edu">www.euruni.edu</a></div>
+  </div>
+  <div class="back-link"><a href="../index.html">← Back to Course Overview</a></div>
+
+  <div class="page-head">
+    <div class="kicker">MASCO302 · Unit 1 · Week 1</div>
+    <h1>The Project</h1>
+    <div class="subtitle">Project Charter, The Case, and Introduction to Agile Methodology</div>
+    <div class="instructions">Click any framework card to open it in detail</div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card"><div class="stat-num">4</div><div class="stat-label">Slibraries</div></div>
+    <div class="stat-card"><div class="stat-num">23</div><div class="stat-label">Frameworks</div></div>
+    <div class="stat-card"><div class="stat-num">1–4</div><div class="stat-label">Sets</div></div>
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="fwSearch" placeholder="🔍 Search 120 frameworks…" autocomplete="off" />
+    <div id="fwSearchResults"></div>
+  </div>
+  <script>
+  (function(){
+    const SEARCH_INDEX = [{"n":"NPD Failure Statistics","d":"~70–80% of new products fail; disciplined process halves that rate.","u":1,"s":1,"ut":"The Project"},{"n":"The Innovator's Dilemma","d":"Why great firms fail by listening too closely to today's best customers.","u":1,"s":1,"ut":"The Project"},{"n":"Three Horizons of Growth","d":"Core, emerging, and disruptive innovation portfolio balance.","u":1,"s":1,"ut":"The Project"},{"n":"Jobs-to-be-Done (JTBD) Lens","d":"Customers 'hire' products to make progress in a specific circumstance.","u":1,"s":1,"ut":"The Project"},{"n":"Diffusion of Innovation Curve","d":"Five adopter categories shaping product launch sequencing.","u":1,"s":1,"ut":"The Project"},{"n":"Kolb's Experiential Learning Cycle","d":"Four-stage loop — concrete experience, reflective observation, abstract conceptualisation, active experimentation — that","u":1,"s":2,"ut":"The Project"},{"n":"Active Learning Typology","d":"Presentation, Case, Role Play, Hackathon, Business Challenge.","u":1,"s":2,"ut":"The Project"},{"n":"Double-Loop Learning","d":"Revise mental models, not just actions, when evidence contradicts assumptions.","u":1,"s":2,"ut":"The Project"},{"n":"Thumbnail Thinking","d":"Build a mental catalogue of visuals; pattern-match under pressure.","u":1,"s":2,"ut":"The Project"},{"n":"Slibrary Concept","d":"Curated libraries of single-slide frameworks organised by domain.","u":1,"s":2,"ut":"The Project"},{"n":"Project Charter","d":"One-page founding document: purpose, scope, stakeholders, risks, milestones, budget.","u":1,"s":3,"ut":"The Project"},{"n":"SMART+R Goals","d":"Specific, Measurable, Achievable, Relevant, Time-bound + Reviewable.","u":1,"s":3,"ut":"The Project"},{"n":"Stakeholder Analysis","d":"Systematic identification, attribute assessment, and engagement planning per stakeholder.","u":1,"s":3,"ut":"The Project"},{"n":"Stakeholder Map","d":"Power × Interest grid placing each stakeholder in one of four engagement quadrants.","u":1,"s":3,"ut":"The Project"},{"n":"Team Alignment Map","d":"Joint objectives, commitments, resources, risks (Strategyzer format).","u":1,"s":3,"ut":"The Project"},{"n":"Working Agreement Canvas","d":"Explicit norms on meetings, decisions, conflict, and communication.","u":1,"s":3,"ut":"The Project"},{"n":"RACI Matrix","d":"Responsible / Accountable / Consulted / Informed clarity per task.","u":1,"s":3,"ut":"The Project"},{"n":"Kanban Flow Visualisation","d":"Limit work-in-progress; make flow and blockers visible.","u":1,"s":3,"ut":"The Project"},{"n":"Agile Manifesto","d":"Four core values and twelve principles that define Agile product development.","u":1,"s":4,"ut":"The Project"},{"n":"Scrum Framework","d":"Three roles (Product Owner, Scrum Master, Team), three artifacts, five events.","u":1,"s":4,"ut":"The Project"},{"n":"Sprint Cycle","d":"Fixed time-box (1–4 weeks) of plan → build → review → retrospect to ship a potentially shippable increment.","u":1,"s":4,"ut":"The Project"},{"n":"User Story","d":"'As a [user], I want [goal], so that [benefit]' — lightweight, customer-centred requirement format.","u":1,"s":4,"ut":"The Project"},{"n":"Agile Ceremonies","d":"Sprint Planning, Daily Standup, Sprint Review, Retrospective — the four recurring team rhythms.","u":1,"s":4,"ut":"The Project"},{"n":"Waterfall Model","d":"Sequential hand-offs; fit for certain requirements and regulated environments.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"BAH Model (Booz Allen Hamilton)","d":"Seven-stage classical new-product process; still taught in FMCG.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Development Funnel","d":"Narrowing from many ideas to few launches with formal screens.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Cooper's Stage-Gate","d":"Phased process with explicit Go/Kill gates; discipline for capital-intensive NPD.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Trott's Integrated Model","d":"Parallel activities across marketing, R&D, and operations with knowledge flows.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Design Thinking","d":"Empathise, Define, Ideate, Prototype, Test — problem-first design.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Double Diamond","d":"Discover–Define–Develop–Deliver with two divergence/convergence cycles.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Lean Startup (BML)","d":"Build–Measure–Learn loops with validated learning as unit of progress.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Scrum & Agile","d":"Iterative delivery in sprints with cross-functional teams.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Dual-Track Agile","d":"Parallel discovery + delivery tracks; keeps backlog evidence-based.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Cynefin Framework","d":"Simple / Complicated / Complex / Chaotic contexts demand different approaches.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Stacey Matrix","d":"Certainty × Agreement: plan, negotiate, or experiment.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Exploration vs Exploitation (Ambidexterity)","d":"Firms need distinct structures for new and existing business.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Discovery-Driven Planning","d":"Reverse income statement; test assumptions cheapest first.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Design Sprint (5-day)","d":"Compressed hybrid method for answering critical product questions.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Validated Learning","d":"Empirical evidence of what customers want, not what they say.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Build–Measure–Learn Loop","d":"The fundamental feedback cycle; optimise loop speed, not output.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Lean Canvas","d":"One-page business model adapted for early-stage startups.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Innovation Accounting","d":"Metrics for progress when revenue is zero: cohort-based learning milestones.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Vanity vs Actionable Metrics","d":"Distinguish metrics that flatter vs those that drive decisions.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Assumptions Map (Desirability/Feasibility/Viability)","d":"Sort hypotheses by risk & evidence to prioritise testing order.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Riskiest Assumption Test (RAT)","d":"Test the single assumption that would kill the business if wrong.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Strategyzer Test Card","d":"Hypothesis, test, metric, criterion — in a single canvas.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Fake-door / Landing Page Test","d":"Signal-demand via a landing page before building.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Strategyzer Learning Card","d":"Observation, insight, decision, next action after a test.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Runway Triangle","d":"Runway = Cash / Burn; pivots must be decided inside the triangle.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Engine of Growth (Sticky/Viral/Paid)","d":"Which engine drives sustainable growth determines which metrics matter.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Failed-Path Audit","d":"Post-mortem on why a cohort didn't convert; distinguishes signal from noise.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Pivot vs Persevere Decision","d":"Innovation-accounting evidence guides the monthly pivot-or-persevere meeting.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Ten Pivot Typologies (Ries)","d":"Zoom-in, zoom-out, customer segment, need, platform, business architecture, value capture, engine of growth, channel, te","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"The Mom Test","d":"Interview technique that extracts evidence from people inclined to flatter you.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Jobs-to-be-Done Interview","d":"Reconstruct the timeline of first thought → first use.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Problem Interview Script","d":"Structure focused on past behaviour, not future intent.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Five Whys","d":"Surface root cause beneath symptomatic complaints.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Problem Tree","d":"Root causes → core problem → effects; visualise problem space.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Landing Page MVP","d":"Signal demand via conversion on a page describing the promise.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Prototype MVP","d":"Clickable or physical mock-up to test usability and desirability.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Wizard-of-Oz MVP","d":"Product looks automated; humans operate behind the curtain.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Concierge MVP","d":"Manual delivery of service before automating; highest-fidelity signal.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Single-Feature MVP","d":"Ship one complete job-solution, nothing else; invite depth over breadth.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Problem–Solution Fit Canvas","d":"Map evidence of (a) problem existence and (b) solution desirability.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Leading vs Lagging Indicators","d":"Signal today vs measurement tomorrow — design for leading indicators.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Strategyzer Experiment Library","d":"44 validated experiments with fidelity, cost, and evidence strength.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Smoke Test Framework","d":"Pre-launch demand test via landing page + paid click sample.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"False-Positive Guard","d":"Detect survivorship, confirmation, and sampling bias in MVP data.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Jobs-to-be-Done (JTBD) Framework","d":"Functional, emotional, social dimensions of the job.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Pain Gain Map","d":"Visual segment-level pain & gain ranking.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Outcome-Driven Innovation (ODI)","d":"Identify under-served customer outcomes using importance–satisfaction gaps.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Value Proposition Canvas","d":"Jobs, pains, gains mapped to products, pain relievers, gain creators.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Fit–Feedback Loop","d":"Proof-of-fit evidence drives VP iteration each cycle.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Product–Market Fit Pyramid","d":"Target customer → Underserved needs → VP → Feature set → UX.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Retention Curve Flattening","d":"Cohort retention curves that flatten above zero indicate PMF; curves that decay to zero do not.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Sean Ellis 40% Test","d":"'How disappointed would you be if you could no longer use this product?' — 40%+ 'Very disappointed' = PMF signal.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Net Promoter Score (NPS)","d":"Promoter minus Detractor %; complement — not substitute — for retention analysis.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Superhuman PMF Engine","d":"Iteratively improve VP for those who would be 'very disappointed' until threshold passes.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Jobs-Based Segmentation","d":"Segment by job-to-be-done rather than demographics.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Ideal Customer Profile (ICP)","d":"Firmographic + behavioural + psychographic portrait of the customer with highest LTV-to-CAC ratio.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Beachhead Market","d":"Narrow initial segment for concentrated learning and referenceability.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Bowling Pin Strategy","d":"Sequence adjacent segments; each prior segment knocks the next forward.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Crossing the Chasm","d":"Early adopter → early majority gap requires a whole-product pivot.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Category Design","d":"Create a new category rather than compete in an existing one.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"April Dunford Positioning Framework","d":"Competitive alternatives, unique attributes, value to a specific segment.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Brand Archetypes (12)","d":"Archetypal narrative identities that resonate with deep customer motives.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"StoryBrand 7-Part Framework","d":"Customer is the Hero; brand is the Guide with a plan.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Message House","d":"Core message + three supporting pillars + proof points.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Sales-Led Growth vs PLG vs Community-Led","d":"Three modern GTM motions with distinct unit economics.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Product-Led Growth (PLG) Loop","d":"The product itself drives acquisition, activation, and retention.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Value-Based Pricing","d":"Price anchored on quantified customer value, not cost-plus.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Van Westendorp Price Sensitivity Meter","d":"Four-question survey revealing acceptable price range.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Freemium Flywheel","d":"Free tier funnels into paid tier via depth-of-use constraints.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Waitlist Strategy","d":"Invite-only scarcity to shape perception and cohort discipline.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Community-Led Launch","d":"Seed community pre-launch; convert members into GTM ambassadors.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Private Beta → Public Beta → GA","d":"Staged launch with cohort learning between stages.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Product Hunt / Hacker News Launch Playbook","d":"Public-launch tactics for consumer and developer products.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Pirate Metrics (AARRR)","d":"Acquisition, Activation, Retention, Referral, Revenue — the GTM scorecard.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"CAC (Customer Acquisition Cost)","d":"Total acquisition spend ÷ new customers in period.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"LTV (Lifetime Value)","d":"(Avg revenue per user × gross margin) ÷ churn rate.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"LTV:CAC Ratio","d":"3:1 is rule of thumb; below 1:1 is cash-destroying.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"CAC Payback Period","d":"Months until cumulative gross profit equals CAC.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Contribution Margin","d":"Revenue minus variable costs per unit; gates scalability.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Three-Statement Model","d":"Integrated P&L, balance sheet, cash flow with full linkage.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Bottoms-Up Forecast","d":"Build revenue from activity drivers rather than top-down market share.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Sensitivity Analysis","d":"Move one driver at a time; identify break points.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Scenario Analysis","d":"Best/Base/Worst cases with explicit driver changes.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Burn Multiple","d":"Net burn ÷ net new ARR; <1 is efficient, >2 is concerning.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Bootstrap vs Venture vs RBF","d":"Three funding archetypes with distinct governance and growth implications.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Seed → Series A → B → C Staircase","d":"Capital-raising stages aligned to milestones (PMF, GTM scale, etc.).","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Venture Capital Method","d":"Exit value ÷ required return ÷ target ownership → today's valuation.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Comparable Company Valuation","d":"EV/Revenue or EV/EBITDA multiples from public peers.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Rule of 40","d":"Growth % + EBITDA margin ≥ 40% is the SaaS efficiency benchmark.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Freytag's Pyramid","d":"Classical five-stage dramatic arc — exposition, rising action, climax, falling action, resolution — a durable structural","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Plot Storyline Structure","d":"Inciting incident → Point of no return → Crisis → Climax.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Character Transformation Arc","d":"Wrong way → moment of insight → full understanding.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Three Narrative Types","d":"Summary, Scenic, Transitions — mix to control pace.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Message–Story Fit","d":"Check whether the primary life-lesson from the story matches the intended message.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Guy Kawasaki 10/20/30 Rule","d":"10 slides, 20 minutes, 30-point minimum font.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Sequoia Pitch Template","d":"Purpose → Problem → Solution → Why Now → Market → Product → Business Model → Team.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Y Combinator Pitch Format","d":"Standard format used by 2,000+ YC companies.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Pixar Story Spine","d":"Once upon a time… Every day… Until one day… Because of that…","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"StoryBrand 7-Part Applied to Pitch","d":"Customer-as-hero framing scaled to investor audiences.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Nancy Duarte Resonate Arc","d":"'What is' vs 'What could be' oscillation to build emotional arc.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Cialdini's Seven Principles","d":"Reciprocity, commitment, social proof, liking, authority, scarcity, unity.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Pre-Mortem","d":"Imagine the project has failed in 6 months; write the post-mortem before launch.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"After-Action Review (AAR)","d":"What did we expect? What happened? Why the gap? What do we change?","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Double-Loop Learning Retrospective","d":"Interrogate the mental models beneath failed actions.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"}];
+    const inp = document.getElementById('fwSearch');
+    const out = document.getElementById('fwSearchResults');
+    if (!inp) return;
+    const unitPath = (u) => '../units/unit' + u + '.html';
+    function render(q) {
+      if (!q || q.length < 2) { out.innerHTML = ''; out.style.display = 'none'; return; }
+      const ql = q.toLowerCase();
+      const hits = SEARCH_INDEX.filter(f => f.n.toLowerCase().includes(ql) || f.d.toLowerCase().includes(ql)).slice(0, 8);
+      if (hits.length === 0) { out.innerHTML = '<div class="search-empty">No framework matches "' + q.replace(/[<>]/g,'') + '"</div>'; out.style.display = 'block'; return; }
+      out.innerHTML = hits.map(f => '<a class="search-hit" href="' + unitPath(f.u) + '"><div class="hit-name">' + f.n + '</div><div class="hit-meta">Unit ' + f.u + ' · Slibrary ' + f.s + ' · ' + f.ut + '</div></a>').join('');
+      out.style.display = 'block';
+    }
+    inp.addEventListener('input', e => render(e.target.value));
+    inp.addEventListener('focus', e => { if (e.target.value) render(e.target.value); });
+    document.addEventListener('click', e => { if (!e.target.closest('.search-box')) out.style.display = 'none'; });
+  })();
+  </script>
+
+  <div class="gallery-page">
+    <div class="sets"><section class="set">
+      <div class="set-head">
+        <span class="set-num">1</span>
+        <h2>Slibrary 1 — NPD Foundations</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u1s1f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <text x="100" y="95" font-family="Arial" font-size="54" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">70%</text>
+    <line x1="50" y1="115" x2="150" y2="115"/>
+  </svg></div>
+        <h3>NPD Failure Statistics</h3>
+        <div class="fw-desc">~70–80% of new products fail; disciplined process halves that rate.</div>
+        <span class="fw-slib-tag">Slibrary 1 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s1f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="22" y1="130" x2="188" y2="130"/>
+    <line x1="22" y1="130" x2="22" y2="22"/>
+    <path d="M 28 115 Q 45 113 60 100 Q 72 82 78 70 Q 82 62 92 62 L 110 62" stroke-width="2"/>
+    <path d="M 110 62 Q 116 62 118 72 Q 120 90 123 100" stroke-dasharray="4,3"/>
+    <path d="M 70 105 Q 86 100 98 82 Q 108 65 122 45 Q 135 30 160 26 L 182 25" stroke-width="2"/>
+    <text x="100" y="40" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">INNOVATOR'S</text>
+    <text x="100" y="50" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">DILEMMA</text>
+    <line x1="22" y1="140" x2="22" y2="144" stroke-width="1"/>
+    <text x="188" y="144" font-family="Arial" font-size="7" font-style="italic" text-anchor="end" fill="currentColor" stroke="none">Time</text>
+  </svg></div>
+        <h3>The Innovator's Dilemma</h3>
+        <div class="fw-desc">Why great firms fail by listening too closely to today's best customers.</div>
+        <span class="fw-slib-tag">Slibrary 1 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s1f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 20 130 L 20 25"/>
+    <path d="M 20 130 L 185 130"/>
+    <path d="M 30 115 L 70 115 L 82 85 L 122 85 L 134 50 L 180 50"/>
+    <text x="42" y="109" font-family="Arial" font-size="11" font-weight="700" fill="currentColor" stroke="none">H1</text>
+    <text x="94" y="79" font-family="Arial" font-size="11" font-weight="700" fill="currentColor" stroke="none">H2</text>
+    <text x="146" y="44" font-family="Arial" font-size="11" font-weight="700" fill="currentColor" stroke="none">H3</text>
+    <text x="100" y="146" font-family="Arial" font-size="9" font-style="italic" text-anchor="middle" fill="currentColor" stroke="none">Time</text>
+  </svg></div>
+        <h3>Three Horizons of Growth</h3>
+        <div class="fw-desc">Core, emerging, and disruptive innovation portfolio balance.</div>
+        <span class="fw-slib-tag">Slibrary 1 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s1f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="14" y="30" width="52" height="36" rx="3"/>
+    <rect x="74" y="30" width="52" height="36" rx="3"/>
+    <rect x="134" y="30" width="52" height="36" rx="3"/>
+    <text x="40" y="45" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">When___</text>
+    <text x="100" y="45" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">I want___</text>
+    <text x="160" y="45" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">So I can___</text>
+    <line x1="22" y1="58" x2="58" y2="58" stroke-width="1"/>
+    <line x1="82" y1="58" x2="118" y2="58" stroke-width="1"/>
+    <line x1="142" y1="58" x2="178" y2="58" stroke-width="1"/>
+    <path d="M 40 72 L 40 90"/>
+    <polygon points="40,90 36,84 44,84" fill="currentColor" stroke="none"/>
+    <path d="M 100 72 L 100 90"/>
+    <polygon points="100,90 96,84 104,84" fill="currentColor" stroke="none"/>
+    <path d="M 160 72 L 160 90"/>
+    <polygon points="160,90 156,84 164,84" fill="currentColor" stroke="none"/>
+    <text x="40" y="108" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">SITUATION</text>
+    <text x="100" y="108" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">MOTIVATION</text>
+    <text x="160" y="108" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">OUTCOME</text>
+    <text x="100" y="130" font-family="Arial" font-size="7" font-style="italic" text-anchor="middle" fill="currentColor" stroke="none">Christensen (2016)</text>
+  </svg></div>
+        <h3>Jobs-to-be-Done (JTBD) Lens</h3>
+        <div class="fw-desc">Customers 'hire' products to make progress in a specific circumstance.</div>
+        <span class="fw-slib-tag">Slibrary 1 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s1f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M 20 125 Q 50 125 65 100 Q 85 50 100 40 Q 115 50 135 100 Q 150 125 180 125"/>
+    <line x1="20" y1="130" x2="180" y2="130"/>
+    <line x1="50" y1="130" x2="50" y2="125" stroke-dasharray="2,2"/>
+    <line x1="75" y1="130" x2="75" y2="100" stroke-dasharray="2,2"/>
+    <line x1="100" y1="130" x2="100" y2="40" stroke-dasharray="2,2"/>
+    <line x1="125" y1="130" x2="125" y2="100" stroke-dasharray="2,2"/>
+    <line x1="150" y1="130" x2="150" y2="125" stroke-dasharray="2,2"/>
+    <text x="36" y="145" font-family="Arial" font-size="7" text-anchor="middle" fill="currentColor" stroke="none">INN</text>
+    <text x="65" y="145" font-family="Arial" font-size="7" text-anchor="middle" fill="currentColor" stroke="none">EA</text>
+    <text x="100" y="145" font-family="Arial" font-size="7" text-anchor="middle" fill="currentColor" stroke="none">EM</text>
+    <text x="135" y="145" font-family="Arial" font-size="7" text-anchor="middle" fill="currentColor" stroke="none">LM</text>
+    <text x="165" y="145" font-family="Arial" font-size="7" text-anchor="middle" fill="currentColor" stroke="none">L</text>
+  </svg></div>
+        <h3>Diffusion of Innovation Curve</h3>
+        <div class="fw-desc">Five adopter categories shaping product launch sequencing.</div>
+        <span class="fw-slib-tag">Slibrary 1 →</span>
+      </div></div>
+    </section><section class="set">
+      <div class="set-head">
+        <span class="set-num">2</span>
+        <h2>Slibrary 2 — The Course's Visual Operating System</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u1s2f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="100" cy="78" r="30"/>
+    <line x1="100" y1="48" x2="100" y2="108"/>
+    <line x1="70" y1="78" x2="130" y2="78"/>
+    <path d="M 100 42 A 36 36 0 0 1 136 78" stroke-width="1.4"/>
+    <polygon points="136,78 132,74 140,74" fill="currentColor" stroke="none"/>
+    <path d="M 136 78 A 36 36 0 0 1 100 114" stroke-width="1.4"/>
+    <polygon points="100,114 96,106 104,106" fill="currentColor" stroke="none"/>
+    <path d="M 100 114 A 36 36 0 0 1 64 78" stroke-width="1.4"/>
+    <polygon points="64,78 68,82 60,82" fill="currentColor" stroke="none"/>
+    <path d="M 64 78 A 36 36 0 0 1 100 42" stroke-width="1.4"/>
+    <polygon points="100,42 104,50 96,50" fill="currentColor" stroke="none"/>
+    <text x="100" y="24" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">CONCRETE</text>
+    <text x="100" y="33" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">EXPERIENCE</text>
+    <text x="184" y="76" font-family="Arial" font-size="7" font-weight="700" text-anchor="end" fill="currentColor" stroke="none">REFLECTIVE</text>
+    <text x="184" y="85" font-family="Arial" font-size="7" font-weight="700" text-anchor="end" fill="currentColor" stroke="none">OBSERVATION</text>
+    <text x="100" y="128" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">ABSTRACT</text>
+    <text x="100" y="137" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">CONCEPTUALISATION</text>
+    <text x="16" y="76" font-family="Arial" font-size="7" font-weight="700" fill="currentColor" stroke="none">ACTIVE</text>
+    <text x="16" y="85" font-family="Arial" font-size="7" font-weight="700" fill="currentColor" stroke="none">EXPERIMENT.</text>
+  </svg></div>
+        <h3>Kolb's Experiential Learning Cycle</h3>
+        <div class="fw-desc">Four-stage loop — concrete experience, reflective observation, abstract conceptualisation, active experimentation — that models how the course's weekly cadence deliberately produces retention.</div>
+        <span class="fw-slib-tag">Slibrary 2 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s2f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="30" y="20" width="140" height="110"/>
+    <line x1="100" y1="20" x2="100" y2="130"/>
+    <line x1="30" y1="75" x2="170" y2="75"/>
+    <circle cx="135" cy="47" r="4" fill="currentColor"/>
+    <circle cx="65" cy="102" r="4" fill="currentColor"/>
+  </svg></div>
+        <h3>Active Learning Typology</h3>
+        <div class="fw-desc">Presentation, Case, Role Play, Hackathon, Business Challenge.</div>
+        <span class="fw-slib-tag">Slibrary 2 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s2f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <circle cx="100" cy="75" r="50"/>
+    <circle cx="100" cy="75" r="28" stroke-dasharray="4,3"/>
+    <path d="M 143 50 L 150 32 L 133 40" stroke-linejoin="round"/>
+    <path d="M 122 65 L 128 54 L 116 58" stroke-linejoin="round"/>
+  </svg></div>
+        <h3>Double-Loop Learning</h3>
+        <div class="fw-desc">Revise mental models, not just actions, when evidence contradicts assumptions.</div>
+        <span class="fw-slib-tag">Slibrary 2 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s2f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+    <rect x="25" y="25" width="38" height="28" rx="2"/>
+    <rect x="72" y="25" width="38" height="28" rx="2"/>
+    <rect x="119" y="25" width="38" height="28" rx="2"/>
+    <rect x="25" y="62" width="38" height="28" rx="2"/>
+    <rect x="72" y="62" width="38" height="28" rx="2"/>
+    <rect x="119" y="62" width="38" height="28" rx="2"/>
+    <rect x="25" y="99" width="38" height="28" rx="2"/>
+    <rect x="72" y="99" width="38" height="28" rx="2"/>
+    <rect x="119" y="99" width="38" height="28" rx="2"/>
+    <circle cx="44" cy="39" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="91" cy="39" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="138" cy="39" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="44" cy="76" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="91" cy="76" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="138" cy="76" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="44" cy="113" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="91" cy="113" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="138" cy="113" r="3" fill="currentColor" stroke="none"/>
+  </svg></div>
+        <h3>Thumbnail Thinking</h3>
+        <div class="fw-desc">Build a mental catalogue of visuals; pattern-match under pressure.</div>
+        <span class="fw-slib-tag">Slibrary 2 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s2f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <rect x="20" y="35" width="55" height="70" rx="3"/>
+    <rect x="85" y="35" width="55" height="70" rx="3"/>
+    <rect x="150" y="35" width="40" height="70" rx="3"/>
+    <line x1="32" y1="55" x2="63" y2="55"/>
+    <line x1="32" y1="68" x2="63" y2="68"/>
+    <line x1="32" y1="81" x2="55" y2="81"/>
+    <line x1="97" y1="55" x2="128" y2="55"/>
+    <line x1="97" y1="68" x2="128" y2="68"/>
+    <line x1="97" y1="81" x2="120" y2="81"/>
+  </svg></div>
+        <h3>Slibrary Concept</h3>
+        <div class="fw-desc">Curated libraries of single-slide frameworks organised by domain.</div>
+        <span class="fw-slib-tag">Slibrary 2 →</span>
+      </div></div>
+    </section><section class="set">
+      <div class="set-head">
+        <span class="set-num">3</span>
+        <h2>Slibrary 3 — Project Contract &amp; Team Charter</h2>
+      </div>
+      <div class="set-subhead">8 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u1s3f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="45" y="18" width="110" height="115" rx="3"/>
+    <text x="100" y="35" font-family="Arial" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">PROJECT CHARTER</text>
+    <line x1="60" y1="44" x2="140" y2="44"/>
+    <line x1="55" y1="57" x2="145" y2="57"/>
+    <line x1="55" y1="68" x2="135" y2="68"/>
+    <line x1="55" y1="79" x2="145" y2="79"/>
+    <line x1="55" y1="90" x2="140" y2="90"/>
+    <line x1="55" y1="101" x2="130" y2="101"/>
+    <circle cx="130" cy="118" r="11"/>
+    <path d="M 124 119 L 129 124 L 136 114" stroke-width="1.8"/>
+    <line x1="55" y1="118" x2="108" y2="118" stroke-dasharray="3,2"/>
+  </svg></div>
+        <h3>Project Charter</h3>
+        <div class="fw-desc">One-page founding document: purpose, scope, stakeholders, risks, milestones, budget.</div>
+        <span class="fw-slib-tag">Slibrary 3 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s3f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <circle cx="100" cy="75" r="55"/>
+    <circle cx="100" cy="75" r="38"/>
+    <circle cx="100" cy="75" r="22"/>
+    <circle cx="100" cy="75" r="6" fill="currentColor"/>
+  </svg></div>
+        <h3>SMART+R Goals</h3>
+        <div class="fw-desc">Specific, Measurable, Achievable, Relevant, Time-bound + Reviewable.</div>
+        <span class="fw-slib-tag">Slibrary 3 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s3f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+    <g>
+      <circle cx="40" cy="50" r="13" stroke-width="2.5"/>
+      <path d="M 27 75 L 27 95 L 34 95 L 34 112 L 46 112 L 46 95 L 53 95 L 53 75 Z" stroke-width="2"/>
+    </g>
+    <g>
+      <circle cx="95" cy="40" r="9"/>
+      <path d="M 86 60 L 86 78 L 92 78 L 92 92 L 98 92 L 98 78 L 104 78 L 104 60 Z"/>
+    </g>
+    <g>
+      <circle cx="155" cy="55" r="11" stroke-width="2.2"/>
+      <path d="M 144 78 L 144 96 L 151 96 L 151 110 L 159 110 L 159 96 L 166 96 L 166 78 Z"/>
+    </g>
+    <g>
+      <circle cx="70" cy="105" r="7"/>
+      <path d="M 63 121 L 63 132 L 67 132 L 67 140 L 73 140 L 73 132 L 77 132 L 77 121 Z"/>
+    </g>
+    <g>
+      <circle cx="125" cy="108" r="8"/>
+      <path d="M 117 125 L 117 137 L 121 137 L 121 145 L 129 145 L 129 137 L 133 137 L 133 125 Z"/>
+    </g>
+    <path d="M 50 55 L 85 45 M 105 40 L 145 55 M 55 75 L 65 100 M 110 95 L 122 105 M 148 80 L 132 105" stroke-dasharray="3,3" stroke-width="1.2"/>
+  </svg></div>
+        <h3>Stakeholder Analysis</h3>
+        <div class="fw-desc">Systematic identification, attribute assessment, and engagement planning per stakeholder.</div>
+        <span class="fw-slib-tag">Slibrary 3 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s3f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="35" y="20" width="140" height="105"/>
+    <line x1="105" y1="20" x2="105" y2="125"/>
+    <line x1="35" y1="72" x2="175" y2="72"/>
+    <text x="70" y="42" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">KEEP</text>
+    <text x="70" y="52" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">SATISFIED</text>
+    <text x="140" y="42" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">MANAGE</text>
+    <text x="140" y="52" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">CLOSELY</text>
+    <text x="70" y="95" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">MONITOR</text>
+    <text x="140" y="95" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">KEEP</text>
+    <text x="140" y="105" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">INFORMED</text>
+    <circle cx="148" cy="38" r="3.5" fill="currentColor" stroke="none"/>
+    <circle cx="62" cy="95" r="3" fill="currentColor" stroke="none"/>
+    <circle cx="132" cy="110" r="3.5" fill="currentColor" stroke="none"/>
+    <text x="28" y="22" font-family="Arial" font-size="7" font-style="italic" text-anchor="end" fill="currentColor" stroke="none">Power</text>
+    <text x="177" y="138" font-family="Arial" font-size="7" font-style="italic" fill="currentColor" stroke="none">Interest</text>
+  </svg></div>
+        <h3>Stakeholder Map</h3>
+        <div class="fw-desc">Power × Interest grid placing each stakeholder in one of four engagement quadrants.</div>
+        <span class="fw-slib-tag">Slibrary 3 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s3f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8">
+    <rect x="15" y="35" width="170" height="80"/>
+    <line x1="49" y1="35" x2="49" y2="115"/>
+    <line x1="83" y1="35" x2="83" y2="115"/>
+    <line x1="117" y1="35" x2="117" y2="115"/>
+    <line x1="151" y1="35" x2="151" y2="115"/>
+    <text x="32" y="58" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">WHY</text>
+    <text x="66" y="58" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">WHAT</text>
+    <text x="100" y="58" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">WHO</text>
+    <text x="134" y="58" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">HOW</text>
+    <text x="168" y="58" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">RISK</text>
+  </svg></div>
+        <h3>Team Alignment Map</h3>
+        <div class="fw-desc">Joint objectives, commitments, resources, risks (Strategyzer format).</div>
+        <span class="fw-slib-tag">Slibrary 3 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s3f6" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="30" y="25" width="140" height="100"/>
+    <line x1="100" y1="25" x2="100" y2="125"/>
+    <line x1="30" y1="75" x2="170" y2="75"/>
+  </svg></div>
+        <h3>Working Agreement Canvas</h3>
+        <div class="fw-desc">Explicit norms on meetings, decisions, conflict, and communication.</div>
+        <span class="fw-slib-tag">Slibrary 3 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s3f7" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8">
+    <rect x="25" y="30" width="150" height="95"/>
+    <line x1="75" y1="30" x2="75" y2="125"/>
+    <line x1="25" y1="55" x2="175" y2="55"/>
+    <line x1="100" y1="55" x2="100" y2="125"/>
+    <line x1="125" y1="55" x2="125" y2="125"/>
+    <line x1="150" y1="55" x2="150" y2="125"/>
+    <text x="87" y="47" font-family="Arial" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">R</text>
+    <text x="112" y="47" font-family="Arial" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">A</text>
+    <text x="137" y="47" font-family="Arial" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">C</text>
+    <text x="162" y="47" font-family="Arial" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">I</text>
+    <circle cx="87" cy="75" r="4" fill="currentColor" stroke="none"/>
+    <circle cx="112" cy="95" r="4" fill="currentColor" stroke="none"/>
+    <circle cx="137" cy="115" r="4" fill="currentColor" stroke="none"/>
+  </svg></div>
+        <h3>RACI Matrix</h3>
+        <div class="fw-desc">Responsible / Accountable / Consulted / Informed clarity per task.</div>
+        <span class="fw-slib-tag">Slibrary 3 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s3f8" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+    <line x1="15" y1="35" x2="185" y2="35" stroke-width="2"/>
+    <text x="42" y="28" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">TODO</text>
+    <text x="100" y="28" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">DOING</text>
+    <text x="158" y="28" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">DONE</text>
+    <rect x="20" y="45" width="46" height="18" rx="2"/>
+    <rect x="20" y="68" width="46" height="18" rx="2"/>
+    <rect x="20" y="91" width="46" height="18" rx="2"/>
+    <rect x="76" y="45" width="46" height="18" rx="2"/>
+    <rect x="76" y="68" width="46" height="18" rx="2"/>
+    <rect x="132" y="45" width="46" height="18" rx="2"/>
+    <rect x="132" y="68" width="46" height="18" rx="2"/>
+    <rect x="132" y="91" width="46" height="18" rx="2"/>
+    <rect x="132" y="114" width="46" height="12" rx="2"/>
+  </svg></div>
+        <h3>Kanban Flow Visualisation</h3>
+        <div class="fw-desc">Limit work-in-progress; make flow and blockers visible.</div>
+        <span class="fw-slib-tag">Slibrary 3 →</span>
+      </div></div>
+    </section><section class="set">
+      <div class="set-head">
+        <span class="set-num">4</span>
+        <h2>Slibrary 4 — Introduction to Agile Methodology</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u1s4f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+    <text x="100" y="20" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">4 VALUES</text>
+    <rect x="15" y="30" width="75" height="18" rx="2"/>
+    <rect x="110" y="30" width="75" height="18" rx="2" stroke-dasharray="2,2"/>
+    <rect x="15" y="53" width="75" height="18" rx="2"/>
+    <rect x="110" y="53" width="75" height="18" rx="2" stroke-dasharray="2,2"/>
+    <rect x="15" y="76" width="75" height="18" rx="2"/>
+    <rect x="110" y="76" width="75" height="18" rx="2" stroke-dasharray="2,2"/>
+    <rect x="15" y="99" width="75" height="18" rx="2"/>
+    <rect x="110" y="99" width="75" height="18" rx="2" stroke-dasharray="2,2"/>
+    <text x="100" y="44" font-family="Arial" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">&gt;</text>
+    <text x="100" y="67" font-family="Arial" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">&gt;</text>
+    <text x="100" y="90" font-family="Arial" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">&gt;</text>
+    <text x="100" y="113" font-family="Arial" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">&gt;</text>
+    <text x="100" y="135" font-family="Arial" font-size="7" font-style="italic" text-anchor="middle" fill="currentColor" stroke="none">over processes</text>
+  </svg></div>
+        <h3>Agile Manifesto</h3>
+        <div class="fw-desc">Four core values and twelve principles that define Agile product development.</div>
+        <span class="fw-slib-tag">Slibrary 4 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s4f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+    <circle cx="35" cy="40" r="14"/>
+    <text x="35" y="44" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">PO</text>
+    <circle cx="100" cy="40" r="14"/>
+    <text x="100" y="44" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">SM</text>
+    <circle cx="165" cy="40" r="14"/>
+    <text x="165" y="44" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">DEV</text>
+    <rect x="25" y="75" width="150" height="45" rx="4"/>
+    <text x="100" y="93" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">SPRINT</text>
+    <text x="100" y="108" font-family="Arial" font-size="8" text-anchor="middle" fill="currentColor" stroke="none">2–4 weeks</text>
+    <line x1="35" y1="54" x2="35" y2="75"/>
+    <line x1="100" y1="54" x2="100" y2="75"/>
+    <line x1="165" y1="54" x2="165" y2="75"/>
+  </svg></div>
+        <h3>Scrum Framework</h3>
+        <div class="fw-desc">Three roles (Product Owner, Scrum Master, Team), three artifacts, five events.</div>
+        <span class="fw-slib-tag">Slibrary 4 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s4f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="100" cy="75" r="42"/>
+    <path d="M 100 37 A 38 38 0 0 1 138 75" stroke-width="1.4"/>
+    <polygon points="138,75 134,71 142,71" fill="currentColor" stroke="none"/>
+    <path d="M 138 75 A 38 38 0 0 1 100 113" stroke-width="1.4"/>
+    <polygon points="100,113 96,105 104,105" fill="currentColor" stroke="none"/>
+    <path d="M 100 113 A 38 38 0 0 1 62 75" stroke-width="1.4"/>
+    <polygon points="62,75 66,79 58,79" fill="currentColor" stroke="none"/>
+    <path d="M 62 75 A 38 38 0 0 1 100 37" stroke-width="1.4"/>
+    <polygon points="100,37 104,45 96,45" fill="currentColor" stroke="none"/>
+    <text x="100" y="25" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">PLAN</text>
+    <text x="158" y="79" font-family="Arial" font-size="8" font-weight="700" text-anchor="start" fill="currentColor" stroke="none">BUILD</text>
+    <text x="100" y="135" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">REVIEW</text>
+    <text x="42" y="79" font-family="Arial" font-size="8" font-weight="700" text-anchor="end" fill="currentColor" stroke="none">RETRO</text>
+  </svg></div>
+        <h3>Sprint Cycle</h3>
+        <div class="fw-desc">Fixed time-box (1–4 weeks) of plan → build → review → retrospect to ship a potentially shippable increment.</div>
+        <span class="fw-slib-tag">Slibrary 4 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s4f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="30" y="25" width="140" height="100" rx="3"/>
+    <line x1="30" y1="42" x2="170" y2="42"/>
+    <text x="40" y="38" font-family="Arial" font-size="8" font-weight="700" fill="currentColor" stroke="none">USER STORY</text>
+    <text x="40" y="60" font-family="Arial" font-size="9" font-weight="700" fill="currentColor" stroke="none">As a</text>
+    <line x1="65" y1="60" x2="160" y2="60"/>
+    <text x="40" y="82" font-family="Arial" font-size="9" font-weight="700" fill="currentColor" stroke="none">I want</text>
+    <line x1="72" y1="82" x2="160" y2="82"/>
+    <text x="40" y="104" font-family="Arial" font-size="9" font-weight="700" fill="currentColor" stroke="none">so that</text>
+    <line x1="78" y1="104" x2="160" y2="104"/>
+    <text x="40" y="120" font-family="Arial" font-size="7" font-style="italic" fill="currentColor" stroke="none">INVEST · Cohn (2004)</text>
+  </svg></div>
+        <h3>User Story</h3>
+        <div class="fw-desc">'As a [user], I want [goal], so that [benefit]' — lightweight, customer-centred requirement format.</div>
+        <span class="fw-slib-tag">Slibrary 4 →</span>
+      </div>
+      <div class="fw-card" data-fw="u1s4f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="12" y="40" width="42" height="70" rx="3"/>
+    <rect x="60" y="40" width="42" height="70" rx="3"/>
+    <rect x="108" y="40" width="42" height="70" rx="3"/>
+    <rect x="156" y="40" width="42" height="70" rx="3"/>
+    <text x="33" y="62" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">SPRINT</text>
+    <text x="33" y="72" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">PLAN</text>
+    <text x="33" y="92" font-family="Arial" font-size="11" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">1</text>
+    <text x="81" y="62" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">DAILY</text>
+    <text x="81" y="72" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">STANDUP</text>
+    <text x="81" y="92" font-family="Arial" font-size="11" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">2</text>
+    <text x="129" y="62" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">SPRINT</text>
+    <text x="129" y="72" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">REVIEW</text>
+    <text x="129" y="92" font-family="Arial" font-size="11" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">3</text>
+    <text x="177" y="62" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">RETRO</text>
+    <text x="177" y="72" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">SPECT</text>
+    <text x="177" y="92" font-family="Arial" font-size="11" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">4</text>
+  </svg></div>
+        <h3>Agile Ceremonies</h3>
+        <div class="fw-desc">Sprint Planning, Daily Standup, Sprint Review, Retrospective — the four recurring team rhythms.</div>
+        <span class="fw-slib-tag">Slibrary 4 →</span>
+      </div></div>
+    </section></div>
+  </div>
+
+  <div id="fwModal" class="fw-modal" role="dialog" aria-hidden="true" aria-labelledby="fwModalTitle">
+    <div class="fw-modal-backdrop" data-close="1"></div>
+    <div class="fw-modal-panel" role="document">
+      <button class="fw-modal-close" aria-label="Close" data-close="1">×</button>
+      <div class="fw-modal-slib" id="fwModalSlib"></div>
+      <h2 class="fw-modal-title" id="fwModalTitle"></h2>
+      <div class="fw-modal-definition" id="fwModalDef"></div>
+      <div class="fw-modal-subtitle" id="fwModalSubtitle"></div>
+      <div class="fw-modal-visual" id="fwModalVisual"></div>
+      <h3 class="fw-modal-section-head">How and when to apply</h3>
+      <ul class="fw-modal-apply" id="fwModalApply"></ul>
+      <h3 class="fw-modal-section-head">References (Harvard style)</h3>
+      <ol class="fw-modal-refs" id="fwModalRefs"></ol>
+    </div>
+  </div>
+  <script>
+  (function(){
+    const DETAILS = {"u1s1f1":{"slibNum":1,"slibName":"NPD Foundations","name":"NPD Failure Statistics","desc":"~70–80% of new products fail; disciplined process halves that rate.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <text x=\"100\" y=\"95\" font-family=\"Arial\" font-size=\"54\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">70%</text>\n    <line x1=\"50\" y1=\"115\" x2=\"150\" y2=\"115\"/>\n  </svg>","definition":"~70–80% of new products fail; disciplined process halves that rate.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse ~70 80% of new","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Cooper, R.G. (2019) 'The drivers of success in new-product development', Industrial Marketing Management, 76, pp. 36–47.","Castellion, G. and Markham, S.K. (2013) 'Perspective: new product failure rates — influence of Argumentum ad Populum and self-interest', Journal of Product Innovation Management, 30(5), pp. 976–979."]},"u1s1f2":{"slibNum":1,"slibName":"NPD Foundations","name":"The Innovator's Dilemma","desc":"Why great firms fail by listening too closely to today's best customers.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <line x1=\"22\" y1=\"130\" x2=\"188\" y2=\"130\"/>\n    <line x1=\"22\" y1=\"130\" x2=\"22\" y2=\"22\"/>\n    <path d=\"M 28 115 Q 45 113 60 100 Q 72 82 78 70 Q 82 62 92 62 L 110 62\" stroke-width=\"2\"/>\n    <path d=\"M 110 62 Q 116 62 118 72 Q 120 90 123 100\" stroke-dasharray=\"4,3\"/>\n    <path d=\"M 70 105 Q 86 100 98 82 Q 108 65 122 45 Q 135 30 160 26 L 182 25\" stroke-width=\"2\"/>\n    <text x=\"100\" y=\"40\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">INNOVATOR'S</text>\n    <text x=\"100\" y=\"50\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">DILEMMA</text>\n    <line x1=\"22\" y1=\"140\" x2=\"22\" y2=\"144\" stroke-width=\"1\"/>\n    <text x=\"188\" y=\"144\" font-family=\"Arial\" font-size=\"7\" font-style=\"italic\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">Time</text>\n  </svg>","definition":"Why great firms fail by listening too closely to today's best customers.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse why great firms fail","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Christensen, C.M. (2016) The Innovator's Dilemma: When New Technologies Cause Great Firms to Fail. Rev. edn. Boston: Harvard Business Review Press.","Christensen, C.M., Raynor, M.E. and McDonald, R. (2015) 'What is disruptive innovation?', Harvard Business Review, 93(12), pp. 44–53."]},"u1s1f3":{"slibNum":1,"slibName":"NPD Foundations","name":"Three Horizons of Growth","desc":"Core, emerging, and disruptive innovation portfolio balance.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <path d=\"M 20 130 L 20 25\"/>\n    <path d=\"M 20 130 L 185 130\"/>\n    <path d=\"M 30 115 L 70 115 L 82 85 L 122 85 L 134 50 L 180 50\"/>\n    <text x=\"42\" y=\"109\" font-family=\"Arial\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">H1</text>\n    <text x=\"94\" y=\"79\" font-family=\"Arial\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">H2</text>\n    <text x=\"146\" y=\"44\" font-family=\"Arial\" font-size=\"11\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">H3</text>\n    <text x=\"100\" y=\"146\" font-family=\"Arial\" font-size=\"9\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Time</text>\n  </svg>","definition":"Core, emerging, and disruptive innovation portfolio balance.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse core emerging and disruptive","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Baghai, M., Coley, S. and White, D. (1999) The Alchemy of Growth: Practical Insights for Building the Enduring Enterprise. Reading: Perseus.","McKinsey & Company (2022) 'Enduring ideas: The three horizons of growth', McKinsey Quarterly, December."]},"u1s1f4":{"slibNum":1,"slibName":"NPD Foundations","name":"Jobs-to-be-Done (JTBD) Lens","desc":"Customers 'hire' products to make progress in a specific circumstance.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <rect x=\"14\" y=\"30\" width=\"52\" height=\"36\" rx=\"3\"/>\n    <rect x=\"74\" y=\"30\" width=\"52\" height=\"36\" rx=\"3\"/>\n    <rect x=\"134\" y=\"30\" width=\"52\" height=\"36\" rx=\"3\"/>\n    <text x=\"40\" y=\"45\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">When___</text>\n    <text x=\"100\" y=\"45\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I want___</text>\n    <text x=\"160\" y=\"45\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">So I can___</text>\n    <line x1=\"22\" y1=\"58\" x2=\"58\" y2=\"58\" stroke-width=\"1\"/>\n    <line x1=\"82\" y1=\"58\" x2=\"118\" y2=\"58\" stroke-width=\"1\"/>\n    <line x1=\"142\" y1=\"58\" x2=\"178\" y2=\"58\" stroke-width=\"1\"/>\n    <path d=\"M 40 72 L 40 90\"/>\n    <polygon points=\"40,90 36,84 44,84\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 100 72 L 100 90\"/>\n    <polygon points=\"100,90 96,84 104,84\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 160 72 L 160 90\"/>\n    <polygon points=\"160,90 156,84 164,84\" fill=\"currentColor\" stroke=\"none\"/>\n    <text x=\"40\" y=\"108\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SITUATION</text>\n    <text x=\"100\" y=\"108\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">MOTIVATION</text>\n    <text x=\"160\" y=\"108\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">OUTCOME</text>\n    <text x=\"100\" y=\"130\" font-family=\"Arial\" font-size=\"7\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">Christensen (2016)</text>\n  </svg>","definition":"Customers 'hire' products to make progress in a specific circumstance.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse customers 'hire' products to","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Christensen, C.M., Hall, T., Dillon, K. and Duncan, D.S. (2016) Competing Against Luck: The Story of Innovation and Customer Choice. New York: HarperBusiness.","Ulwick, A.W. (2016) Jobs to be Done: Theory to Practice. Austin: Idea Bite Press."]},"u1s1f5":{"slibNum":1,"slibName":"NPD Foundations","name":"Diffusion of Innovation Curve","desc":"Five adopter categories shaping product launch sequencing.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <path d=\"M 20 125 Q 50 125 65 100 Q 85 50 100 40 Q 115 50 135 100 Q 150 125 180 125\"/>\n    <line x1=\"20\" y1=\"130\" x2=\"180\" y2=\"130\"/>\n    <line x1=\"50\" y1=\"130\" x2=\"50\" y2=\"125\" stroke-dasharray=\"2,2\"/>\n    <line x1=\"75\" y1=\"130\" x2=\"75\" y2=\"100\" stroke-dasharray=\"2,2\"/>\n    <line x1=\"100\" y1=\"130\" x2=\"100\" y2=\"40\" stroke-dasharray=\"2,2\"/>\n    <line x1=\"125\" y1=\"130\" x2=\"125\" y2=\"100\" stroke-dasharray=\"2,2\"/>\n    <line x1=\"150\" y1=\"130\" x2=\"150\" y2=\"125\" stroke-dasharray=\"2,2\"/>\n    <text x=\"36\" y=\"145\" font-family=\"Arial\" font-size=\"7\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">INN</text>\n    <text x=\"65\" y=\"145\" font-family=\"Arial\" font-size=\"7\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">EA</text>\n    <text x=\"100\" y=\"145\" font-family=\"Arial\" font-size=\"7\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">EM</text>\n    <text x=\"135\" y=\"145\" font-family=\"Arial\" font-size=\"7\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">LM</text>\n    <text x=\"165\" y=\"145\" font-family=\"Arial\" font-size=\"7\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">L</text>\n  </svg>","definition":"Rogers's bell-curve model of how innovations spread through a population, dividing adopters into five categories — innovators (2.5%), early adopters (13.5%), early majority (34%), late majority (34%) and laggards (16%) — each with different motivations and communication preferences.","whenToApply":["When planning a product launch to identify which adopter segment is the right initial target","When designing marketing messages — innovators respond to novelty, early majority to references and productivity","As a diagnostic for stuck adoption — where exactly in the curve has growth flattened?"],"harvardRefs":["Rogers, E.M. (2003) Diffusion of Innovations. 5th edn. New York: Free Press.","Bass, F.M. (1969) 'A new product growth for model consumer durables', Management Science, 15(5), pp. 215–227."]},"u1s2f1":{"slibNum":2,"slibName":"The Course's Visual Operating System","name":"Kolb's Experiential Learning Cycle","desc":"Four-stage loop — concrete experience, reflective observation, abstract conceptualisation, active experimentation — that models how the course's weekly cadence deliberately produces retention.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n    <circle cx=\"100\" cy=\"78\" r=\"30\"/>\n    <line x1=\"100\" y1=\"48\" x2=\"100\" y2=\"108\"/>\n    <line x1=\"70\" y1=\"78\" x2=\"130\" y2=\"78\"/>\n    <path d=\"M 100 42 A 36 36 0 0 1 136 78\" stroke-width=\"1.4\"/>\n    <polygon points=\"136,78 132,74 140,74\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 136 78 A 36 36 0 0 1 100 114\" stroke-width=\"1.4\"/>\n    <polygon points=\"100,114 96,106 104,106\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 100 114 A 36 36 0 0 1 64 78\" stroke-width=\"1.4\"/>\n    <polygon points=\"64,78 68,82 60,82\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 64 78 A 36 36 0 0 1 100 42\" stroke-width=\"1.4\"/>\n    <polygon points=\"100,42 104,50 96,50\" fill=\"currentColor\" stroke=\"none\"/>\n    <text x=\"100\" y=\"24\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CONCRETE</text>\n    <text x=\"100\" y=\"33\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">EXPERIENCE</text>\n    <text x=\"184\" y=\"76\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">REFLECTIVE</text>\n    <text x=\"184\" y=\"85\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">OBSERVATION</text>\n    <text x=\"100\" y=\"128\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">ABSTRACT</text>\n    <text x=\"100\" y=\"137\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CONCEPTUALISATION</text>\n    <text x=\"16\" y=\"76\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">ACTIVE</text>\n    <text x=\"16\" y=\"85\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">EXPERIMENT.</text>\n  </svg>","definition":"Kolb's four-stage model of learning — concrete experience, reflective observation, abstract conceptualisation and active experimentation — which describes how adults convert experience into durable understanding and frames the design of experiential curricula.","whenToApply":["When designing a course or workshop so each session moves through all four stages in sequence","When diagnosing why students retain methods but not mindset — usually because the reflective-observation stage was skipped","As a meta-framework for running retrospectives — experience, reflect, theorise, experiment anew"],"harvardRefs":["Kolb, D.A. (2014) Experiential Learning: Experience as the Source of Learning and Development. 2nd edn. Upper Saddle River: Pearson Education.","Kolb, A.Y. and Kolb, D.A. (2017) 'Experiential learning theory as a guide for experiential educators in higher education', ELTHE: A Journal for Engaged Educators, 1(1), pp. 7–44."]},"u1s2f2":{"slibNum":2,"slibName":"The Course's Visual Operating System","name":"Active Learning Typology","desc":"Presentation, Case, Role Play, Hackathon, Business Challenge.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <rect x=\"30\" y=\"20\" width=\"140\" height=\"110\"/>\n    <line x1=\"100\" y1=\"20\" x2=\"100\" y2=\"130\"/>\n    <line x1=\"30\" y1=\"75\" x2=\"170\" y2=\"75\"/>\n    <circle cx=\"135\" cy=\"47\" r=\"4\" fill=\"currentColor\"/>\n    <circle cx=\"65\" cy=\"102\" r=\"4\" fill=\"currentColor\"/>\n  </svg>","definition":"Presentation, Case, Role Play, Hackathon, Business Challenge.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse presentation case role play","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Freeman, S., Eddy, S.L., McDonough, M., Smith, M.K., Okoroafor, N., Jordt, H. and Wenderoth, M.P. (2014) 'Active learning increases student performance in science, engineering, and mathematics', Proceedings of the National Academy of Sciences, 111(23), pp. 8410–8415.","Prince, M. (2004) 'Does active learning work? A review of the research', Journal of Engineering Education, 93(3), pp. 223–231."]},"u1s2f3":{"slibNum":2,"slibName":"The Course's Visual Operating System","name":"Double-Loop Learning","desc":"Revise mental models, not just actions, when evidence contradicts assumptions.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <circle cx=\"100\" cy=\"75\" r=\"50\"/>\n    <circle cx=\"100\" cy=\"75\" r=\"28\" stroke-dasharray=\"4,3\"/>\n    <path d=\"M 143 50 L 150 32 L 133 40\" stroke-linejoin=\"round\"/>\n    <path d=\"M 122 65 L 128 54 L 116 58\" stroke-linejoin=\"round\"/>\n  </svg>","definition":"Revise mental models, not just actions, when evidence contradicts assumptions.. The cyclic structure emphasises continuous iteration over linear completion, with each turn of the loop producing new evidence for the next.","whenToApply":["When establishing a rhythm of continuous improvement rather than one-time fixes","When the team must treat each cycle as both a delivery and a learning event","As a meta-framework for retrospectives — each loop generates data for the design of the next"],"harvardRefs":["Argyris, C. and Schön, D.A. (1978) Organizational Learning: A Theory of Action Perspective. Reading: Addison-Wesley.","Argyris, C. (2017) Double-Loop Learning, Teaching, and Research. Abingdon: Routledge."]},"u1s2f4":{"slibNum":2,"slibName":"The Course's Visual Operating System","name":"Thumbnail Thinking","desc":"Build a mental catalogue of visuals; pattern-match under pressure.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\">\n    <rect x=\"25\" y=\"25\" width=\"38\" height=\"28\" rx=\"2\"/>\n    <rect x=\"72\" y=\"25\" width=\"38\" height=\"28\" rx=\"2\"/>\n    <rect x=\"119\" y=\"25\" width=\"38\" height=\"28\" rx=\"2\"/>\n    <rect x=\"25\" y=\"62\" width=\"38\" height=\"28\" rx=\"2\"/>\n    <rect x=\"72\" y=\"62\" width=\"38\" height=\"28\" rx=\"2\"/>\n    <rect x=\"119\" y=\"62\" width=\"38\" height=\"28\" rx=\"2\"/>\n    <rect x=\"25\" y=\"99\" width=\"38\" height=\"28\" rx=\"2\"/>\n    <rect x=\"72\" y=\"99\" width=\"38\" height=\"28\" rx=\"2\"/>\n    <rect x=\"119\" y=\"99\" width=\"38\" height=\"28\" rx=\"2\"/>\n    <circle cx=\"44\" cy=\"39\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"91\" cy=\"39\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"138\" cy=\"39\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"44\" cy=\"76\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"91\" cy=\"76\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"138\" cy=\"76\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"44\" cy=\"113\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"91\" cy=\"113\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"138\" cy=\"113\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/>\n  </svg>","definition":"Meier's approach to knowledge organisation in which complex frameworks are distilled into small, recognisable visual thumbnails that can be scanned, recalled and recombined. The thumbnail becomes the cognitive handle for an entire concept.","whenToApply":["When designing any reference material that must be navigable at speed","As the visual architecture of a teaching curriculum — one thumbnail per framework, grouped into libraries","In strategic communication where complex concepts must be anchored in a memorable visual"],"harvardRefs":["Meier, J.D. (2025) Thumbnail Thinking: Compressing Knowledge into Visual Cards. Redmond: Sources of Insight Press."]},"u1s2f5":{"slibNum":2,"slibName":"The Course's Visual Operating System","name":"Slibrary Concept","desc":"Curated libraries of single-slide frameworks organised by domain.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\">\n    <rect x=\"20\" y=\"35\" width=\"55\" height=\"70\" rx=\"3\"/>\n    <rect x=\"85\" y=\"35\" width=\"55\" height=\"70\" rx=\"3\"/>\n    <rect x=\"150\" y=\"35\" width=\"40\" height=\"70\" rx=\"3\"/>\n    <line x1=\"32\" y1=\"55\" x2=\"63\" y2=\"55\"/>\n    <line x1=\"32\" y1=\"68\" x2=\"63\" y2=\"68\"/>\n    <line x1=\"32\" y1=\"81\" x2=\"55\" y2=\"81\"/>\n    <line x1=\"97\" y1=\"55\" x2=\"128\" y2=\"55\"/>\n    <line x1=\"97\" y1=\"68\" x2=\"128\" y2=\"68\"/>\n    <line x1=\"97\" y1=\"81\" x2=\"120\" y2=\"81\"/>\n  </svg>","definition":"Meier's term for a curated collection of visual framework thumbnails (a 'Slibrary' — slide + library) organised around a coherent theme, designed to serve as both reference and teaching tool. Each Slibrary typically contains five to twenty related frameworks.","whenToApply":["When designing course architecture for a knowledge-intensive discipline","As a self-service reference for practitioners who need to select the right framework for a given problem","In knowledge-management contexts where scattered frameworks benefit from curated grouping"],"harvardRefs":["Meier, J.D. (2025) Thumbnail Thinking: Compressing Knowledge into Visual Cards. Redmond: Sources of Insight Press."]},"u1s3f1":{"slibNum":3,"slibName":"Project Contract & Team Charter","name":"Project Charter","desc":"One-page founding document: purpose, scope, stakeholders, risks, milestones, budget.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <rect x=\"45\" y=\"18\" width=\"110\" height=\"115\" rx=\"3\"/>\n    <text x=\"100\" y=\"35\" font-family=\"Arial\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">PROJECT CHARTER</text>\n    <line x1=\"60\" y1=\"44\" x2=\"140\" y2=\"44\"/>\n    <line x1=\"55\" y1=\"57\" x2=\"145\" y2=\"57\"/>\n    <line x1=\"55\" y1=\"68\" x2=\"135\" y2=\"68\"/>\n    <line x1=\"55\" y1=\"79\" x2=\"145\" y2=\"79\"/>\n    <line x1=\"55\" y1=\"90\" x2=\"140\" y2=\"90\"/>\n    <line x1=\"55\" y1=\"101\" x2=\"130\" y2=\"101\"/>\n    <circle cx=\"130\" cy=\"118\" r=\"11\"/>\n    <path d=\"M 124 119 L 129 124 L 136 114\" stroke-width=\"1.8\"/>\n    <line x1=\"55\" y1=\"118\" x2=\"108\" y2=\"118\" stroke-dasharray=\"3,2\"/>\n  </svg>","definition":"A concise one-to-two-page founding document that formally authorises a project, capturing its purpose, objectives, scope, key stakeholders, high-level requirements, risks, milestones, budget and the authority of the project manager. The Charter aligns all parties on what success looks like before any detailed planning begins and serves as the reference document when scope or priorities come under pressure.","whenToApply":["At the very start of a project, before any detailed work breakdown or resource planning is attempted — no Charter, no project","When scope creep, shifting priorities or stakeholder disagreement threaten the project, as the authoritative document to return to","Before requesting budget, staff or decision rights from sponsors, because the Charter is the artefact on which they sign off"],"harvardRefs":["Project Management Institute (2021) A Guide to the Project Management Body of Knowledge (PMBOK Guide). 7th edn. Newtown Square: Project Management Institute.","Heagney, J. (2016) Fundamentals of Project Management. 5th edn. New York: AMACOM.","Kerzner, H. (2022) Project Management: A Systems Approach to Planning, Scheduling, and Controlling. 13th edn. Hoboken: Wiley."]},"u1s3f2":{"slibNum":3,"slibName":"Project Contract & Team Charter","name":"SMART+R Goals","desc":"Specific, Measurable, Achievable, Relevant, Time-bound + Reviewable.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <circle cx=\"100\" cy=\"75\" r=\"55\"/>\n    <circle cx=\"100\" cy=\"75\" r=\"38\"/>\n    <circle cx=\"100\" cy=\"75\" r=\"22\"/>\n    <circle cx=\"100\" cy=\"75\" r=\"6\" fill=\"currentColor\"/>\n  </svg>","definition":"An extension of Doran's SMART framework (Specific, Measurable, Achievable, Relevant, Time-bound) with an added R for Reviewed — ensuring the goal is revisited on a defined cadence rather than written once and forgotten.","whenToApply":["When setting individual or team goals for a quarter or project milestone","In performance-management conversations to distinguish aspirational intent from operational commitment","When a previous goal cycle produced unmet goals — usually because the Review step was missing"],"harvardRefs":["Doran, G.T. (1981) 'There's a S.M.A.R.T. way to write management's goals and objectives', Management Review, 70(11), pp. 35–36.","Locke, E.A. and Latham, G.P. (2019) 'The development of goal setting theory: A half century retrospective', Motivation Science, 5(2), pp. 93–105."]},"u1s3f3":{"slibNum":3,"slibName":"Project Contract & Team Charter","name":"Stakeholder Analysis","desc":"Systematic identification, attribute assessment, and engagement planning per stakeholder.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <g>\n      <circle cx=\"40\" cy=\"50\" r=\"13\" stroke-width=\"2.5\"/>\n      <path d=\"M 27 75 L 27 95 L 34 95 L 34 112 L 46 112 L 46 95 L 53 95 L 53 75 Z\" stroke-width=\"2\"/>\n    </g>\n    <g>\n      <circle cx=\"95\" cy=\"40\" r=\"9\"/>\n      <path d=\"M 86 60 L 86 78 L 92 78 L 92 92 L 98 92 L 98 78 L 104 78 L 104 60 Z\"/>\n    </g>\n    <g>\n      <circle cx=\"155\" cy=\"55\" r=\"11\" stroke-width=\"2.2\"/>\n      <path d=\"M 144 78 L 144 96 L 151 96 L 151 110 L 159 110 L 159 96 L 166 96 L 166 78 Z\"/>\n    </g>\n    <g>\n      <circle cx=\"70\" cy=\"105\" r=\"7\"/>\n      <path d=\"M 63 121 L 63 132 L 67 132 L 67 140 L 73 140 L 73 132 L 77 132 L 77 121 Z\"/>\n    </g>\n    <g>\n      <circle cx=\"125\" cy=\"108\" r=\"8\"/>\n      <path d=\"M 117 125 L 117 137 L 121 137 L 121 145 L 129 145 L 129 137 L 133 137 L 133 125 Z\"/>\n    </g>\n    <path d=\"M 50 55 L 85 45 M 105 40 L 145 55 M 55 75 L 65 100 M 110 95 L 122 105 M 148 80 L 132 105\" stroke-dasharray=\"3,3\" stroke-width=\"1.2\"/>\n  </svg>","definition":"A systematic methodology for identifying every party affected by or influential over a project, assessing each on attributes such as Mitchell, Agle and Wood's three dimensions — power, legitimacy, and urgency — understanding their specific interests, concerns and potential objections, and developing tailored engagement strategies. Stakeholder Analysis builds the evidence base that Stakeholder Maps visualise.","whenToApply":["Before major strategic decisions to surface hidden influencers, legitimate-but-low-power voices and urgent-but-illegitimate blockers","When a project's success depends on adoption or approval by multiple distinct groups with competing interests","In risk assessment, to identify the stakeholders whose active opposition could materially derail the project and plan mitigation early"],"harvardRefs":["Freeman, R.E. (2010) Strategic Management: A Stakeholder Approach. Rev. edn. Cambridge: Cambridge University Press.","Mitchell, R.K., Agle, B.R. and Wood, D.J. (1997) 'Toward a theory of stakeholder identification and salience: Defining the principle of who and what really counts', Academy of Management Review, 22(4), pp. 853–886.","Bryson, J.M., Cunningham, G.L. and Lokkesmoe, K.J. (2002) 'What to do when stakeholders matter: The case of problem formulation for the African American men project of Hennepin County, Minnesota', Public Administration Review, 62(5), pp. 568–584."]},"u1s3f4":{"slibNum":3,"slibName":"Project Contract & Team Charter","name":"Stakeholder Map","desc":"Power × Interest grid placing each stakeholder in one of four engagement quadrants.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\">\n    <rect x=\"35\" y=\"20\" width=\"140\" height=\"105\"/>\n    <line x1=\"105\" y1=\"20\" x2=\"105\" y2=\"125\"/>\n    <line x1=\"35\" y1=\"72\" x2=\"175\" y2=\"72\"/>\n    <text x=\"70\" y=\"42\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">KEEP</text>\n    <text x=\"70\" y=\"52\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SATISFIED</text>\n    <text x=\"140\" y=\"42\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">MANAGE</text>\n    <text x=\"140\" y=\"52\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">CLOSELY</text>\n    <text x=\"70\" y=\"95\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">MONITOR</text>\n    <text x=\"140\" y=\"95\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">KEEP</text>\n    <text x=\"140\" y=\"105\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">INFORMED</text>\n    <circle cx=\"148\" cy=\"38\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"62\" cy=\"95\" r=\"3\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"132\" cy=\"110\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/>\n    <text x=\"28\" y=\"22\" font-family=\"Arial\" font-size=\"7\" font-style=\"italic\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">Power</text>\n    <text x=\"177\" y=\"138\" font-family=\"Arial\" font-size=\"7\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">Interest</text>\n  </svg>","definition":"Mendelow's two-dimensional grid placing each stakeholder on axes of Power (the capacity to affect the project) and Interest (the degree of concern with the project's outcomes), producing four quadrants — Manage Closely, Keep Satisfied, Keep Informed, and Monitor — each implying a different engagement intensity and communication rhythm. The map makes implicit stakeholder hierarchies visible and defensible.","whenToApply":["During project initiation to plan differentiated stakeholder engagement before rather than after tensions emerge","When stakeholder dynamics shift — a new regulator, competitor, executive sponsor or customer cohort enters the field","Before a communications plan is finalised, to match the intensity and formality of the message to each stakeholder's quadrant"],"harvardRefs":["Mendelow, A.L. (1981) 'Environmental scanning — The impact of the stakeholder concept', Proceedings of the Second International Conference on Information Systems, Cambridge, MA, pp. 407–417.","Bryson, J.M. (2004) 'What to do when stakeholders matter: Stakeholder identification and analysis techniques', Public Management Review, 6(1), pp. 21–53.","Johnson, G., Whittington, R., Scholes, K., Angwin, D. and Regnér, P. (2020) Exploring Strategy: Text and Cases. 12th edn. Harlow: Pearson."]},"u1s3f5":{"slibNum":3,"slibName":"Project Contract & Team Charter","name":"Team Alignment Map","desc":"Joint objectives, commitments, resources, risks (Strategyzer format).","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\">\n    <rect x=\"15\" y=\"35\" width=\"170\" height=\"80\"/>\n    <line x1=\"49\" y1=\"35\" x2=\"49\" y2=\"115\"/>\n    <line x1=\"83\" y1=\"35\" x2=\"83\" y2=\"115\"/>\n    <line x1=\"117\" y1=\"35\" x2=\"117\" y2=\"115\"/>\n    <line x1=\"151\" y1=\"35\" x2=\"151\" y2=\"115\"/>\n    <text x=\"32\" y=\"58\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">WHY</text>\n    <text x=\"66\" y=\"58\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">WHAT</text>\n    <text x=\"100\" y=\"58\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">WHO</text>\n    <text x=\"134\" y=\"58\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">HOW</text>\n    <text x=\"168\" y=\"58\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">RISK</text>\n  </svg>","definition":"Joint objectives, commitments, resources, risks (Strategyzer format).. The spatial layout makes relationships between entities visible and allows the team to see structure that a list would obscure.","whenToApply":["When the relationships between entities matter as much as the entities themselves","As a pre-workshop artefact that gives participants common orientation","To surface missing entities — the gaps in a map often reveal more than the things in it"],"harvardRefs":["Mastrogiacomo, S. and Osterwalder, A. (2021) High-Impact Tools for Teams: 5 Tools to Align Team Members, Build Trust, and Get Results Fast. Hoboken: Wiley."]},"u1s3f6":{"slibNum":3,"slibName":"Project Contract & Team Charter","name":"Working Agreement Canvas","desc":"Explicit norms on meetings, decisions, conflict, and communication.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <rect x=\"30\" y=\"25\" width=\"140\" height=\"100\"/>\n    <line x1=\"100\" y1=\"25\" x2=\"100\" y2=\"125\"/>\n    <line x1=\"30\" y1=\"75\" x2=\"170\" y2=\"75\"/>\n  </svg>","definition":"Explicit norms on meetings, decisions, conflict, and communication.. As a single-page visual, the canvas aligns a team on a complex concept and exposes gaps or inconsistencies that prose descriptions tend to hide.","whenToApply":["When the team needs a shared one-page view of explicit norms on meetings that all stakeholders can read at a glance","When diagnosing internal disagreement — gaps appear visually where verbal alignment is missing","As a working document that is revised as new evidence comes in, rather than a one-time artefact"],"harvardRefs":["Avery, C.M., Walker, M.A. and O'Toole Murphy, E. (2001) Teamwork Is an Individual Skill: Getting Your Work Done When Sharing Responsibility. San Francisco: Berrett-Koehler."]},"u1s3f7":{"slibNum":3,"slibName":"Project Contract & Team Charter","name":"RACI Matrix","desc":"Responsible / Accountable / Consulted / Informed clarity per task.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\">\n    <rect x=\"25\" y=\"30\" width=\"150\" height=\"95\"/>\n    <line x1=\"75\" y1=\"30\" x2=\"75\" y2=\"125\"/>\n    <line x1=\"25\" y1=\"55\" x2=\"175\" y2=\"55\"/>\n    <line x1=\"100\" y1=\"55\" x2=\"100\" y2=\"125\"/>\n    <line x1=\"125\" y1=\"55\" x2=\"125\" y2=\"125\"/>\n    <line x1=\"150\" y1=\"55\" x2=\"150\" y2=\"125\"/>\n    <text x=\"87\" y=\"47\" font-family=\"Arial\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">R</text>\n    <text x=\"112\" y=\"47\" font-family=\"Arial\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">A</text>\n    <text x=\"137\" y=\"47\" font-family=\"Arial\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">C</text>\n    <text x=\"162\" y=\"47\" font-family=\"Arial\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I</text>\n    <circle cx=\"87\" cy=\"75\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"112\" cy=\"95\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"137\" cy=\"115\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/>\n  </svg>","definition":"A responsibility-assignment matrix that allocates to each task in a project one or more of four roles: Responsible (does the work), Accountable (owns the outcome), Consulted (input required before acting) and Informed (kept up to date). It prevents the two most common failure modes of distributed work — nobody doing a task, and multiple people duplicating effort.","whenToApply":["At the start of any project involving more than three people working across functions","When a recurring task is repeatedly missed or repeatedly done twice — the RACI surfaces the gap","In cross-company partnerships where roles are especially ambiguous"],"harvardRefs":["Project Management Institute (2021) A Guide to the Project Management Body of Knowledge (PMBOK Guide). 7th edn. Newtown Square: Project Management Institute.","Smith, M.L. and Erwin, J. (2005) 'Role and responsibility charting (RACI)', Project Management Institute PMI White Paper Series."]},"u1s3f8":{"slibNum":3,"slibName":"Project Contract & Team Charter","name":"Kanban Flow Visualisation","desc":"Limit work-in-progress; make flow and blockers visible.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\">\n    <line x1=\"15\" y1=\"35\" x2=\"185\" y2=\"35\" stroke-width=\"2\"/>\n    <text x=\"42\" y=\"28\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">TODO</text>\n    <text x=\"100\" y=\"28\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">DOING</text>\n    <text x=\"158\" y=\"28\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">DONE</text>\n    <rect x=\"20\" y=\"45\" width=\"46\" height=\"18\" rx=\"2\"/>\n    <rect x=\"20\" y=\"68\" width=\"46\" height=\"18\" rx=\"2\"/>\n    <rect x=\"20\" y=\"91\" width=\"46\" height=\"18\" rx=\"2\"/>\n    <rect x=\"76\" y=\"45\" width=\"46\" height=\"18\" rx=\"2\"/>\n    <rect x=\"76\" y=\"68\" width=\"46\" height=\"18\" rx=\"2\"/>\n    <rect x=\"132\" y=\"45\" width=\"46\" height=\"18\" rx=\"2\"/>\n    <rect x=\"132\" y=\"68\" width=\"46\" height=\"18\" rx=\"2\"/>\n    <rect x=\"132\" y=\"91\" width=\"46\" height=\"18\" rx=\"2\"/>\n    <rect x=\"132\" y=\"114\" width=\"46\" height=\"12\" rx=\"2\"/>\n  </svg>","definition":"Limit work-in-progress; make flow and blockers visible.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse limit work-in-progress make flow","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Anderson, D.J. (2010) Kanban: Successful Evolutionary Change for Your Technology Business. Sequim: Blue Hole Press.","Ohno, T. (1988) Toyota Production System: Beyond Large-Scale Production. Cambridge: Productivity Press."]},"u1s4f1":{"slibNum":4,"slibName":"Introduction to Agile Methodology","name":"Agile Manifesto","desc":"Four core values and twelve principles that define Agile product development.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linejoin=\"round\">\n    <text x=\"100\" y=\"20\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4 VALUES</text>\n    <rect x=\"15\" y=\"30\" width=\"75\" height=\"18\" rx=\"2\"/>\n    <rect x=\"110\" y=\"30\" width=\"75\" height=\"18\" rx=\"2\" stroke-dasharray=\"2,2\"/>\n    <rect x=\"15\" y=\"53\" width=\"75\" height=\"18\" rx=\"2\"/>\n    <rect x=\"110\" y=\"53\" width=\"75\" height=\"18\" rx=\"2\" stroke-dasharray=\"2,2\"/>\n    <rect x=\"15\" y=\"76\" width=\"75\" height=\"18\" rx=\"2\"/>\n    <rect x=\"110\" y=\"76\" width=\"75\" height=\"18\" rx=\"2\" stroke-dasharray=\"2,2\"/>\n    <rect x=\"15\" y=\"99\" width=\"75\" height=\"18\" rx=\"2\"/>\n    <rect x=\"110\" y=\"99\" width=\"75\" height=\"18\" rx=\"2\" stroke-dasharray=\"2,2\"/>\n    <text x=\"100\" y=\"44\" font-family=\"Arial\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">&gt;</text>\n    <text x=\"100\" y=\"67\" font-family=\"Arial\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">&gt;</text>\n    <text x=\"100\" y=\"90\" font-family=\"Arial\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">&gt;</text>\n    <text x=\"100\" y=\"113\" font-family=\"Arial\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">&gt;</text>\n    <text x=\"100\" y=\"135\" font-family=\"Arial\" font-size=\"7\" font-style=\"italic\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">over processes</text>\n  </svg>","definition":"The four core values and twelve supporting principles drafted in 2001 by seventeen software development practitioners, which define the Agile approach to product development: valuing individuals and interactions over processes and tools, working software over comprehensive documentation, customer collaboration over contract negotiation, and responding to change over following a plan. The Manifesto does not reject the items on the right — it states that when the two compete, the items on the left produce better outcomes.","whenToApply":["When establishing the working norms for a new product team — the Manifesto is the cultural contract before any process choice is made","When diagnosing why an Agile implementation has stalled — the four values and twelve principles are the test against which any ritual is judged","When advocating for or against a process change — the Manifesto provides the common reference point that prevents debates degenerating into personal preference"],"harvardRefs":["Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., Grenning, J., Highsmith, J., Hunt, A., Jeffries, R., Kern, J., Marick, B., Martin, R.C., Mellor, S., Schwaber, K., Sutherland, J. and Thomas, D. (2001) Manifesto for Agile Software Development. Available at: https://agilemanifesto.org.","Rigby, D.K., Sutherland, J. and Takeuchi, H. (2016) 'Embracing Agile', Harvard Business Review, 94(5), pp. 40–50."]},"u1s4f2":{"slibNum":4,"slibName":"Introduction to Agile Methodology","name":"Scrum Framework","desc":"Three roles (Product Owner, Scrum Master, Team), three artifacts, five events.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\">\n    <circle cx=\"35\" cy=\"40\" r=\"14\"/>\n    <text x=\"35\" y=\"44\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">PO</text>\n    <circle cx=\"100\" cy=\"40\" r=\"14\"/>\n    <text x=\"100\" y=\"44\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SM</text>\n    <circle cx=\"165\" cy=\"40\" r=\"14\"/>\n    <text x=\"165\" y=\"44\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">DEV</text>\n    <rect x=\"25\" y=\"75\" width=\"150\" height=\"45\" rx=\"4\"/>\n    <text x=\"100\" y=\"93\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SPRINT</text>\n    <text x=\"100\" y=\"108\" font-family=\"Arial\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2–4 weeks</text>\n    <line x1=\"35\" y1=\"54\" x2=\"35\" y2=\"75\"/>\n    <line x1=\"100\" y1=\"54\" x2=\"100\" y2=\"75\"/>\n    <line x1=\"165\" y1=\"54\" x2=\"165\" y2=\"75\"/>\n  </svg>","definition":"Schwaber and Sutherland's lightweight framework consisting of three accountabilities (Product Owner, Scrum Master, Developers), three artifacts (Product Backlog, Sprint Backlog, Increment), and five events (Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective). Scrum operationalises the Agile Manifesto into a reproducible team operating system while deliberately leaving technical practices open.","whenToApply":["When a cross-functional team needs a structured cadence for delivering complex work under changing requirements","When stakeholders demand predictability without sacrificing responsiveness — Scrum provides fixed time-boxes around flexible content","In combination with XP, DevOps or Lean UX — Scrum is a framework for team rhythm; technical excellence comes from complementary practices"],"harvardRefs":["Schwaber, K. and Sutherland, J. (2020) The Scrum Guide: The Definitive Guide to Scrum. Available at: https://scrumguides.org.","Sutherland, J. (2014) Scrum: The Art of Doing Twice the Work in Half the Time. New York: Crown Business."]},"u1s4f3":{"slibNum":4,"slibName":"Introduction to Agile Methodology","name":"Sprint Cycle","desc":"Fixed time-box (1–4 weeks) of plan → build → review → retrospect to ship a potentially shippable increment.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\">\n    <circle cx=\"100\" cy=\"75\" r=\"42\"/>\n    <path d=\"M 100 37 A 38 38 0 0 1 138 75\" stroke-width=\"1.4\"/>\n    <polygon points=\"138,75 134,71 142,71\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 138 75 A 38 38 0 0 1 100 113\" stroke-width=\"1.4\"/>\n    <polygon points=\"100,113 96,105 104,105\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 100 113 A 38 38 0 0 1 62 75\" stroke-width=\"1.4\"/>\n    <polygon points=\"62,75 66,79 58,79\" fill=\"currentColor\" stroke=\"none\"/>\n    <path d=\"M 62 75 A 38 38 0 0 1 100 37\" stroke-width=\"1.4\"/>\n    <polygon points=\"100,37 104,45 96,45\" fill=\"currentColor\" stroke=\"none\"/>\n    <text x=\"100\" y=\"25\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">PLAN</text>\n    <text x=\"158\" y=\"79\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"start\" fill=\"currentColor\" stroke=\"none\">BUILD</text>\n    <text x=\"100\" y=\"135\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">REVIEW</text>\n    <text x=\"42\" y=\"79\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"end\" fill=\"currentColor\" stroke=\"none\">RETRO</text>\n  </svg>","definition":"A fixed time-box, typically one to four weeks, during which a Scrum team produces a potentially shippable product increment. The Sprint contains all required work (planning, development, review, retrospective) and has a single commitment to a Sprint Goal that cannot be changed by external parties during the Sprint. Sprints never extend: if the goal is not met, what was delivered is shipped and remaining work returns to the backlog.","whenToApply":["When work must be paced against a regular cadence to sustain predictable delivery and prevent burnout","When the team needs a container in which to make progress tangible — every Sprint ends with something demonstrable","When external stakeholders need regular, predictable review points but the team needs protection from mid-Sprint interruption"],"harvardRefs":["Schwaber, K. and Sutherland, J. (2020) The Scrum Guide: The Definitive Guide to Scrum. Available at: https://scrumguides.org.","Rubin, K.S. (2012) Essential Scrum: A Practical Guide to the Most Popular Agile Process. Upper Saddle River: Addison-Wesley."]},"u1s4f4":{"slibNum":4,"slibName":"Introduction to Agile Methodology","name":"User Story","desc":"'As a [user], I want [goal], so that [benefit]' — lightweight, customer-centred requirement format.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\">\n    <rect x=\"30\" y=\"25\" width=\"140\" height=\"100\" rx=\"3\"/>\n    <line x1=\"30\" y1=\"42\" x2=\"170\" y2=\"42\"/>\n    <text x=\"40\" y=\"38\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">USER STORY</text>\n    <text x=\"40\" y=\"60\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">As a</text>\n    <line x1=\"65\" y1=\"60\" x2=\"160\" y2=\"60\"/>\n    <text x=\"40\" y=\"82\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">I want</text>\n    <line x1=\"72\" y1=\"82\" x2=\"160\" y2=\"82\"/>\n    <text x=\"40\" y=\"104\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" fill=\"currentColor\" stroke=\"none\">so that</text>\n    <line x1=\"78\" y1=\"104\" x2=\"160\" y2=\"104\"/>\n    <text x=\"40\" y=\"120\" font-family=\"Arial\" font-size=\"7\" font-style=\"italic\" fill=\"currentColor\" stroke=\"none\">INVEST · Cohn (2004)</text>\n  </svg>","definition":"A short, customer-centred statement of a desired product capability in the form 'As a [type of user], I want [some goal], so that [some benefit].' Introduced by Beck and systematised by Cohn, the User Story is deliberately lightweight — it is not a requirements specification but an invitation to a conversation between the team and the customer. Quality criteria are captured in the INVEST mnemonic: Independent, Negotiable, Valuable, Estimable, Small, Testable.","whenToApply":["When building a product backlog from scratch — stories are the unit of granularity for planning and prioritisation","When requirements arrive as features or technical specifications — rewriting them as User Stories forces the team to restate the customer benefit","In planning sessions to size work — stories that cannot be sized are usually too large and need splitting"],"harvardRefs":["Cohn, M. (2004) User Stories Applied: For Agile Software Development. Boston: Addison-Wesley.","Patton, J. and Economy, P. (2014) User Story Mapping: Discover the Whole Story, Build the Right Product. Sebastopol: O'Reilly."]},"u1s4f5":{"slibNum":4,"slibName":"Introduction to Agile Methodology","name":"Agile Ceremonies","desc":"Sprint Planning, Daily Standup, Sprint Review, Retrospective — the four recurring team rhythms.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\">\n    <rect x=\"12\" y=\"40\" width=\"42\" height=\"70\" rx=\"3\"/>\n    <rect x=\"60\" y=\"40\" width=\"42\" height=\"70\" rx=\"3\"/>\n    <rect x=\"108\" y=\"40\" width=\"42\" height=\"70\" rx=\"3\"/>\n    <rect x=\"156\" y=\"40\" width=\"42\" height=\"70\" rx=\"3\"/>\n    <text x=\"33\" y=\"62\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SPRINT</text>\n    <text x=\"33\" y=\"72\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">PLAN</text>\n    <text x=\"33\" y=\"92\" font-family=\"Arial\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">1</text>\n    <text x=\"81\" y=\"62\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">DAILY</text>\n    <text x=\"81\" y=\"72\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">STANDUP</text>\n    <text x=\"81\" y=\"92\" font-family=\"Arial\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">2</text>\n    <text x=\"129\" y=\"62\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SPRINT</text>\n    <text x=\"129\" y=\"72\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">REVIEW</text>\n    <text x=\"129\" y=\"92\" font-family=\"Arial\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">3</text>\n    <text x=\"177\" y=\"62\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">RETRO</text>\n    <text x=\"177\" y=\"72\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SPECT</text>\n    <text x=\"177\" y=\"92\" font-family=\"Arial\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">4</text>\n  </svg>","definition":"The four recurring team events that structure the Scrum Sprint: Sprint Planning (commits to a Sprint Goal), Daily Standup (surfaces blockers in 15 minutes), Sprint Review (inspects the Increment with stakeholders), and Sprint Retrospective (improves the process itself). Each ceremony is time-boxed, has a specific purpose, and produces a specific output. Skipping ceremonies is the most common Scrum anti-pattern.","whenToApply":["When setting up team rituals for a new product team — the four ceremonies provide the minimum viable team rhythm","When diagnosing team dysfunction — missing or malformed ceremonies are typically the first symptom of deeper process problems","In retrospectives on retrospectives — the Retrospective ceremony itself must be improved over time, not just its outputs"],"harvardRefs":["Schwaber, K. and Sutherland, J. (2020) The Scrum Guide: The Definitive Guide to Scrum. Available at: https://scrumguides.org.","Derby, E. and Larsen, D. (2006) Agile Retrospectives: Making Good Teams Great. Raleigh: Pragmatic Bookshelf."]}};
+    const modal = document.getElementById('fwModal');
+    const slib = document.getElementById('fwModalSlib');
+    const title = document.getElementById('fwModalTitle');
+    const def = document.getElementById('fwModalDef');
+    const sub = document.getElementById('fwModalSubtitle');
+    const vis = document.getElementById('fwModalVisual');
+    const apply = document.getElementById('fwModalApply');
+    const refs = document.getElementById('fwModalRefs');
+
+    function open(id) {
+      const d = DETAILS[id]; if (!d) return;
+      slib.textContent = 'Slibrary ' + d.slibNum + ' — ' + d.slibName;
+      title.textContent = d.name;
+      def.textContent = d.definition;
+      sub.textContent = d.desc;
+      vis.innerHTML = d.svg;
+      apply.innerHTML = d.whenToApply.map(b => '<li>' + b + '</li>').join('');
+      refs.innerHTML = (d.harvardRefs || []).map(r => '<li>' + r + '</li>').join('');
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+    function close() {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('click', e => {
+      const card = e.target.closest('.fw-card[data-fw]');
+      if (card) { e.preventDefault(); open(card.getAttribute('data-fw')); return; }
+      if (e.target.getAttribute('data-close')) { e.preventDefault(); close(); }
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  })();
+  </script>
+  <footer class="page-footer">
+    <strong>MASCO302</strong> · New Product Development for Growth · © 2026 Dr. Hildegard Haas · EU Business School · All rights reserved
+  </footer>
+</body>
+</html>

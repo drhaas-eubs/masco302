@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>New Product Development for Growth · MASCO302</title>
+<link rel="stylesheet" href="assets/styles.css" />
+<meta name="robots" content="noindex,nofollow" />
+<style>
+  body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+  input, textarea { -webkit-user-select: text; user-select: text; }
+  @media print { body * { display: none !important; } body::before { content: "MASCO302 — © 2026 Dr. Hildegard Haas · EU Business School. Printing is disabled."; display: block; font-family: Arial; font-size: 14pt; color: #C8102E; text-align: center; margin-top: 20mm; } }
+</style>
+<script>
+  document.addEventListener('contextmenu', e => e.preventDefault());
+  document.addEventListener('copy', e => { e.preventDefault(); if (e.clipboardData) e.clipboardData.setData('text/plain', 'MASCO302 © 2026 Dr. Hildegard Haas — content protected.'); });
+  document.addEventListener('cut', e => e.preventDefault());
+  document.addEventListener('keydown', e => {
+    if ((e.ctrlKey || e.metaKey) && ['c','x','p','s','u'].includes(e.key.toLowerCase())) {
+      if (!['INPUT','TEXTAREA'].includes(e.target.tagName)) e.preventDefault();
+    }
+    if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && ['I','J','C'].includes(e.key))) e.preventDefault();
+  });
+  window.addEventListener('beforeprint', e => { document.body.style.display = 'none'; setTimeout(() => { document.body.style.display = ''; }, 100); });
+</script>
+</head>
+<body oncopy="return false" oncut="return false" oncontextmenu="return false">
+  <div class="top-band"><strong>MASCO302</strong><span class="dot">·</span>New Product Development for Growth<span class="dot">·</span>© 2026 Dr. Hildegard Haas<span class="dot">·</span>EU Business School</div>
+  <div class="banner">
+    <div class="course-meta">MASCO302 · Masters Level 7</div>
+    <h1>New Product Development for Growth</h1>
+    <div class="tagline">Interactive Framework Galleries &amp; Course Materials</div>
+    <div class="author-line">© 2026 Dr. Hildegard Haas · EU Business School</div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card"><div class="stat-num">5</div><div class="stat-label">Units</div></div>
+    <div class="stat-card"><div class="stat-num">25</div><div class="stat-label">Slibraries</div></div>
+    <div class="stat-card"><div class="stat-num">128</div><div class="stat-label">Frameworks</div></div>
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="fwSearch" placeholder="🔍 Search 120 frameworks…" autocomplete="off" />
+    <div id="fwSearchResults"></div>
+  </div>
+  <script>
+  (function(){
+    const SEARCH_INDEX = [{"n":"NPD Failure Statistics","d":"~70–80% of new products fail; disciplined process halves that rate.","u":1,"s":1,"ut":"The Project"},{"n":"The Innovator's Dilemma","d":"Why great firms fail by listening too closely to today's best customers.","u":1,"s":1,"ut":"The Project"},{"n":"Three Horizons of Growth","d":"Core, emerging, and disruptive innovation portfolio balance.","u":1,"s":1,"ut":"The Project"},{"n":"Jobs-to-be-Done (JTBD) Lens","d":"Customers 'hire' products to make progress in a specific circumstance.","u":1,"s":1,"ut":"The Project"},{"n":"Diffusion of Innovation Curve","d":"Five adopter categories shaping product launch sequencing.","u":1,"s":1,"ut":"The Project"},{"n":"Kolb's Experiential Learning Cycle","d":"Four-stage loop — concrete experience, reflective observation, abstract conceptualisation, active experimentation — that","u":1,"s":2,"ut":"The Project"},{"n":"Active Learning Typology","d":"Presentation, Case, Role Play, Hackathon, Business Challenge.","u":1,"s":2,"ut":"The Project"},{"n":"Double-Loop Learning","d":"Revise mental models, not just actions, when evidence contradicts assumptions.","u":1,"s":2,"ut":"The Project"},{"n":"Thumbnail Thinking","d":"Build a mental catalogue of visuals; pattern-match under pressure.","u":1,"s":2,"ut":"The Project"},{"n":"Slibrary Concept","d":"Curated libraries of single-slide frameworks organised by domain.","u":1,"s":2,"ut":"The Project"},{"n":"Project Charter","d":"One-page founding document: purpose, scope, stakeholders, risks, milestones, budget.","u":1,"s":3,"ut":"The Project"},{"n":"SMART+R Goals","d":"Specific, Measurable, Achievable, Relevant, Time-bound + Reviewable.","u":1,"s":3,"ut":"The Project"},{"n":"Stakeholder Analysis","d":"Systematic identification, attribute assessment, and engagement planning per stakeholder.","u":1,"s":3,"ut":"The Project"},{"n":"Stakeholder Map","d":"Power × Interest grid placing each stakeholder in one of four engagement quadrants.","u":1,"s":3,"ut":"The Project"},{"n":"Team Alignment Map","d":"Joint objectives, commitments, resources, risks (Strategyzer format).","u":1,"s":3,"ut":"The Project"},{"n":"Working Agreement Canvas","d":"Explicit norms on meetings, decisions, conflict, and communication.","u":1,"s":3,"ut":"The Project"},{"n":"RACI Matrix","d":"Responsible / Accountable / Consulted / Informed clarity per task.","u":1,"s":3,"ut":"The Project"},{"n":"Kanban Flow Visualisation","d":"Limit work-in-progress; make flow and blockers visible.","u":1,"s":3,"ut":"The Project"},{"n":"Agile Manifesto","d":"Four core values and twelve principles that define Agile product development.","u":1,"s":4,"ut":"The Project"},{"n":"Scrum Framework","d":"Three roles (Product Owner, Scrum Master, Team), three artifacts, five events.","u":1,"s":4,"ut":"The Project"},{"n":"Sprint Cycle","d":"Fixed time-box (1–4 weeks) of plan → build → review → retrospect to ship a potentially shippable increment.","u":1,"s":4,"ut":"The Project"},{"n":"User Story","d":"'As a [user], I want [goal], so that [benefit]' — lightweight, customer-centred requirement format.","u":1,"s":4,"ut":"The Project"},{"n":"Agile Ceremonies","d":"Sprint Planning, Daily Standup, Sprint Review, Retrospective — the four recurring team rhythms.","u":1,"s":4,"ut":"The Project"},{"n":"Waterfall Model","d":"Sequential hand-offs; fit for certain requirements and regulated environments.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"BAH Model (Booz Allen Hamilton)","d":"Seven-stage classical new-product process; still taught in FMCG.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Development Funnel","d":"Narrowing from many ideas to few launches with formal screens.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Cooper's Stage-Gate","d":"Phased process with explicit Go/Kill gates; discipline for capital-intensive NPD.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Trott's Integrated Model","d":"Parallel activities across marketing, R&D, and operations with knowledge flows.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Design Thinking","d":"Empathise, Define, Ideate, Prototype, Test — problem-first design.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Double Diamond","d":"Discover–Define–Develop–Deliver with two divergence/convergence cycles.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Lean Startup (BML)","d":"Build–Measure–Learn loops with validated learning as unit of progress.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Scrum & Agile","d":"Iterative delivery in sprints with cross-functional teams.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Dual-Track Agile","d":"Parallel discovery + delivery tracks; keeps backlog evidence-based.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Cynefin Framework","d":"Simple / Complicated / Complex / Chaotic contexts demand different approaches.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Stacey Matrix","d":"Certainty × Agreement: plan, negotiate, or experiment.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Exploration vs Exploitation (Ambidexterity)","d":"Firms need distinct structures for new and existing business.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Discovery-Driven Planning","d":"Reverse income statement; test assumptions cheapest first.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Design Sprint (5-day)","d":"Compressed hybrid method for answering critical product questions.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Validated Learning","d":"Empirical evidence of what customers want, not what they say.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Build–Measure–Learn Loop","d":"The fundamental feedback cycle; optimise loop speed, not output.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Lean Canvas","d":"One-page business model adapted for early-stage startups.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Innovation Accounting","d":"Metrics for progress when revenue is zero: cohort-based learning milestones.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Vanity vs Actionable Metrics","d":"Distinguish metrics that flatter vs those that drive decisions.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Assumptions Map (Desirability/Feasibility/Viability)","d":"Sort hypotheses by risk & evidence to prioritise testing order.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Riskiest Assumption Test (RAT)","d":"Test the single assumption that would kill the business if wrong.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Strategyzer Test Card","d":"Hypothesis, test, metric, criterion — in a single canvas.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Fake-door / Landing Page Test","d":"Signal-demand via a landing page before building.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Strategyzer Learning Card","d":"Observation, insight, decision, next action after a test.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Runway Triangle","d":"Runway = Cash / Burn; pivots must be decided inside the triangle.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Engine of Growth (Sticky/Viral/Paid)","d":"Which engine drives sustainable growth determines which metrics matter.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Failed-Path Audit","d":"Post-mortem on why a cohort didn't convert; distinguishes signal from noise.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Pivot vs Persevere Decision","d":"Innovation-accounting evidence guides the monthly pivot-or-persevere meeting.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Ten Pivot Typologies (Ries)","d":"Zoom-in, zoom-out, customer segment, need, platform, business architecture, value capture, engine of growth, channel, te","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"The Mom Test","d":"Interview technique that extracts evidence from people inclined to flatter you.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Jobs-to-be-Done Interview","d":"Reconstruct the timeline of first thought → first use.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Problem Interview Script","d":"Structure focused on past behaviour, not future intent.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Five Whys","d":"Surface root cause beneath symptomatic complaints.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Problem Tree","d":"Root causes → core problem → effects; visualise problem space.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Landing Page MVP","d":"Signal demand via conversion on a page describing the promise.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Prototype MVP","d":"Clickable or physical mock-up to test usability and desirability.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Wizard-of-Oz MVP","d":"Product looks automated; humans operate behind the curtain.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Concierge MVP","d":"Manual delivery of service before automating; highest-fidelity signal.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Single-Feature MVP","d":"Ship one complete job-solution, nothing else; invite depth over breadth.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Problem–Solution Fit Canvas","d":"Map evidence of (a) problem existence and (b) solution desirability.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Leading vs Lagging Indicators","d":"Signal today vs measurement tomorrow — design for leading indicators.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Strategyzer Experiment Library","d":"44 validated experiments with fidelity, cost, and evidence strength.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Smoke Test Framework","d":"Pre-launch demand test via landing page + paid click sample.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"False-Positive Guard","d":"Detect survivorship, confirmation, and sampling bias in MVP data.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Jobs-to-be-Done (JTBD) Framework","d":"Functional, emotional, social dimensions of the job.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Pain Gain Map","d":"Visual segment-level pain & gain ranking.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Outcome-Driven Innovation (ODI)","d":"Identify under-served customer outcomes using importance–satisfaction gaps.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Value Proposition Canvas","d":"Jobs, pains, gains mapped to products, pain relievers, gain creators.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Fit–Feedback Loop","d":"Proof-of-fit evidence drives VP iteration each cycle.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Product–Market Fit Pyramid","d":"Target customer → Underserved needs → VP → Feature set → UX.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Retention Curve Flattening","d":"Cohort retention curves that flatten above zero indicate PMF; curves that decay to zero do not.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Sean Ellis 40% Test","d":"'How disappointed would you be if you could no longer use this product?' — 40%+ 'Very disappointed' = PMF signal.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Net Promoter Score (NPS)","d":"Promoter minus Detractor %; complement — not substitute — for retention analysis.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Superhuman PMF Engine","d":"Iteratively improve VP for those who would be 'very disappointed' until threshold passes.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Jobs-Based Segmentation","d":"Segment by job-to-be-done rather than demographics.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Ideal Customer Profile (ICP)","d":"Firmographic + behavioural + psychographic portrait of the customer with highest LTV-to-CAC ratio.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Beachhead Market","d":"Narrow initial segment for concentrated learning and referenceability.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Bowling Pin Strategy","d":"Sequence adjacent segments; each prior segment knocks the next forward.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Crossing the Chasm","d":"Early adopter → early majority gap requires a whole-product pivot.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Category Design","d":"Create a new category rather than compete in an existing one.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"April Dunford Positioning Framework","d":"Competitive alternatives, unique attributes, value to a specific segment.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Brand Archetypes (12)","d":"Archetypal narrative identities that resonate with deep customer motives.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"StoryBrand 7-Part Framework","d":"Customer is the Hero; brand is the Guide with a plan.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Message House","d":"Core message + three supporting pillars + proof points.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Sales-Led Growth vs PLG vs Community-Led","d":"Three modern GTM motions with distinct unit economics.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Product-Led Growth (PLG) Loop","d":"The product itself drives acquisition, activation, and retention.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Value-Based Pricing","d":"Price anchored on quantified customer value, not cost-plus.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Van Westendorp Price Sensitivity Meter","d":"Four-question survey revealing acceptable price range.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Freemium Flywheel","d":"Free tier funnels into paid tier via depth-of-use constraints.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Waitlist Strategy","d":"Invite-only scarcity to shape perception and cohort discipline.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Community-Led Launch","d":"Seed community pre-launch; convert members into GTM ambassadors.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Private Beta → Public Beta → GA","d":"Staged launch with cohort learning between stages.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Product Hunt / Hacker News Launch Playbook","d":"Public-launch tactics for consumer and developer products.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Pirate Metrics (AARRR)","d":"Acquisition, Activation, Retention, Referral, Revenue — the GTM scorecard.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"CAC (Customer Acquisition Cost)","d":"Total acquisition spend ÷ new customers in period.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"LTV (Lifetime Value)","d":"(Avg revenue per user × gross margin) ÷ churn rate.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"LTV:CAC Ratio","d":"3:1 is rule of thumb; below 1:1 is cash-destroying.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"CAC Payback Period","d":"Months until cumulative gross profit equals CAC.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Contribution Margin","d":"Revenue minus variable costs per unit; gates scalability.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Three-Statement Model","d":"Integrated P&L, balance sheet, cash flow with full linkage.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Bottoms-Up Forecast","d":"Build revenue from activity drivers rather than top-down market share.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Sensitivity Analysis","d":"Move one driver at a time; identify break points.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Scenario Analysis","d":"Best/Base/Worst cases with explicit driver changes.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Burn Multiple","d":"Net burn ÷ net new ARR; <1 is efficient, >2 is concerning.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Bootstrap vs Venture vs RBF","d":"Three funding archetypes with distinct governance and growth implications.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Seed → Series A → B → C Staircase","d":"Capital-raising stages aligned to milestones (PMF, GTM scale, etc.).","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Venture Capital Method","d":"Exit value ÷ required return ÷ target ownership → today's valuation.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Comparable Company Valuation","d":"EV/Revenue or EV/EBITDA multiples from public peers.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Rule of 40","d":"Growth % + EBITDA margin ≥ 40% is the SaaS efficiency benchmark.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Freytag's Pyramid","d":"Classical five-stage dramatic arc — exposition, rising action, climax, falling action, resolution — a durable structural","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Plot Storyline Structure","d":"Inciting incident → Point of no return → Crisis → Climax.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Character Transformation Arc","d":"Wrong way → moment of insight → full understanding.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Three Narrative Types","d":"Summary, Scenic, Transitions — mix to control pace.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Message–Story Fit","d":"Check whether the primary life-lesson from the story matches the intended message.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Guy Kawasaki 10/20/30 Rule","d":"10 slides, 20 minutes, 30-point minimum font.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Sequoia Pitch Template","d":"Purpose → Problem → Solution → Why Now → Market → Product → Business Model → Team.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Y Combinator Pitch Format","d":"Standard format used by 2,000+ YC companies.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Pixar Story Spine","d":"Once upon a time… Every day… Until one day… Because of that…","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"StoryBrand 7-Part Applied to Pitch","d":"Customer-as-hero framing scaled to investor audiences.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Nancy Duarte Resonate Arc","d":"'What is' vs 'What could be' oscillation to build emotional arc.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Cialdini's Seven Principles","d":"Reciprocity, commitment, social proof, liking, authority, scarcity, unity.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Pre-Mortem","d":"Imagine the project has failed in 6 months; write the post-mortem before launch.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"After-Action Review (AAR)","d":"What did we expect? What happened? Why the gap? What do we change?","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Double-Loop Learning Retrospective","d":"Interrogate the mental models beneath failed actions.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"}];
+    const inp = document.getElementById('fwSearch');
+    const out = document.getElementById('fwSearchResults');
+    if (!inp) return;
+    const unitPath = (u) => 'units/unit' + u + '.html';
+    function render(q) {
+      if (!q || q.length < 2) { out.innerHTML = ''; out.style.display = 'none'; return; }
+      const ql = q.toLowerCase();
+      const hits = SEARCH_INDEX.filter(f => f.n.toLowerCase().includes(ql) || f.d.toLowerCase().includes(ql)).slice(0, 8);
+      if (hits.length === 0) { out.innerHTML = '<div class="search-empty">No framework matches "' + q.replace(/[<>]/g,'') + '"</div>'; out.style.display = 'block'; return; }
+      out.innerHTML = hits.map(f => '<a class="search-hit" href="' + unitPath(f.u) + '"><div class="hit-name">' + f.n + '</div><div class="hit-meta">Unit ' + f.u + ' · Slibrary ' + f.s + ' · ' + f.ut + '</div></a>').join('');
+      out.style.display = 'block';
+    }
+    inp.addEventListener('input', e => render(e.target.value));
+    inp.addEventListener('focus', e => { if (e.target.value) render(e.target.value); });
+    document.addEventListener('click', e => { if (!e.target.closest('.search-box')) out.style.display = 'none'; });
+  })();
+  </script>
+
+  <section class="units-section">
+    <h2>Course Units</h2>
+    <details class="unit-accordion u-c1">
+      <summary>
+        <span class="u-num">1</span>
+        <span class="u-title-group">
+          <span class="u-title">The Project</span>
+          <span class="u-ped">Guided Discovery</span>
+        </span>
+        <span class="u-arrow">▲</span>
+      </summary>
+      <div class="unit-body">
+        <a class="tile fg" href="units/unit1.html">
+          <span class="tile-code">FG</span>
+          <span class="tile-text">
+            <span class="tile-title">Framework Gallery</span>
+            <span class="tile-desc">23 interactive frameworks · Slibraries 1–4</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile activity" href="activities/Unit1_Session1.html">
+          <span class="tile-code">S1</span>
+          <span class="tile-text">
+            <span class="tile-title">Facing the Gap</span>
+            <span class="tile-desc">Session 1 · Guided Discovery — Between Your Conviction and the Evidence a Real Charter Demands</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile cs" href="cases/Unit1_Case.html">
+          <span class="tile-code">CS</span>
+          <span class="tile-text">
+            <span class="tile-title">Case: ING Groep N.V.</span>
+            <span class="tile-desc">2015–2024 · Real-world case</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile pr" href="prereading/Unit1_PreReading.html">
+          <span class="tile-code">PR</span>
+          <span class="tile-text">
+            <span class="tile-title">Pre-Reading: Welcome to MASCO302 — How This Course Will Work</span>
+            <span class="tile-desc">Key framework: The Course Operating Model · The Slibrary · What Session 1 Will Feel Like</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile rf" href="reflections/Unit1_Reflection.html">
+          <span class="tile-code">RF</span>
+          <span class="tile-text">
+            <span class="tile-title">Reflection Prompt</span>
+            <span class="tile-desc">3 questions for independent study</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+      </div>
+    </details>
+<details class="unit-accordion u-c2">
+      <summary>
+        <span class="u-num">2</span>
+        <span class="u-title-group">
+          <span class="u-title">Product Development with Agile Methodologies</span>
+          <span class="u-ped">Case Study</span>
+        </span>
+        <span class="u-arrow">▲</span>
+      </summary>
+      <div class="unit-body">
+        <a class="tile fg" href="units/unit2.html">
+          <span class="tile-code">FG</span>
+          <span class="tile-text">
+            <span class="tile-title">Framework Gallery</span>
+            <span class="tile-desc">25 interactive frameworks · Slibraries 5–9</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile activity" href="activities/Unit2_Session2.html">
+          <span class="tile-code">S2</span>
+          <span class="tile-text">
+            <span class="tile-title">Why Processes Fail</span>
+            <span class="tile-desc">Session 2 · Case Study — Spotify DJ and the Contingent Theory of Process Choice</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile activity" href="activities/Unit2_Session3.html">
+          <span class="tile-code">S3</span>
+          <span class="tile-text">
+            <span class="tile-title">Closing the Loop</span>
+            <span class="tile-desc">Session 3 · Case Study — Validated Learning and the Build–Measure–Learn Loop in Practice</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile cs" href="cases/Unit2_Case.html">
+          <span class="tile-code">CS</span>
+          <span class="tile-text">
+            <span class="tile-title">Case: Spotify Technology S.A.</span>
+            <span class="tile-desc">2023–2024 · Real-world case</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile pr" href="prereading/Unit2_PreReading.html">
+          <span class="tile-code">PR</span>
+          <span class="tile-text">
+            <span class="tile-title">Pre-Reading: Before Unit 2 — Two Cases, Three Sentences</span>
+            <span class="tile-desc">Key framework: Case Study method · Stage-Gate vs. Lean · Dual-Track Agile</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile rf" href="reflections/Unit2_Reflection.html">
+          <span class="tile-code">RF</span>
+          <span class="tile-text">
+            <span class="tile-title">Reflection Prompt</span>
+            <span class="tile-desc">3 questions for independent study</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+      </div>
+    </details>
+<details class="unit-accordion u-c3">
+      <summary>
+        <span class="u-num">3</span>
+        <span class="u-title-group">
+          <span class="u-title">From the Idea to the Product</span>
+          <span class="u-ped">Role Play · Hackathon · Case Study</span>
+        </span>
+        <span class="u-arrow">▲</span>
+      </summary>
+      <div class="unit-body">
+        <a class="tile fg" href="units/unit3.html">
+          <span class="tile-code">FG</span>
+          <span class="tile-text">
+            <span class="tile-title">Framework Gallery</span>
+            <span class="tile-desc">35 interactive frameworks · Slibraries 10–16</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile activity" href="activities/Unit3_Session4.html">
+          <span class="tile-code">S4</span>
+          <span class="tile-text">
+            <span class="tile-title">When Customers Lie</span>
+            <span class="tile-desc">Session 4 · Role Play — Problem Discovery Through The Mom Test</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile activity" href="activities/Unit3_Session5.html">
+          <span class="tile-code">S5</span>
+          <span class="tile-text">
+            <span class="tile-title">The Smallest Useful Truth</span>
+            <span class="tile-desc">Session 5 · Hackathon — Ship an MVP in 150 Minutes</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile activity" href="activities/Unit3_Session6.html">
+          <span class="tile-code">S6</span>
+          <span class="tile-text">
+            <span class="tile-title">When Customers Stay</span>
+            <span class="tile-desc">Session 6 · Case Study — Measuring Product–Market Fit at OpenAI, The Browser Company, Inc. and Humane, Inc.</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile cs" href="cases/Unit3_Case.html">
+          <span class="tile-code">CS</span>
+          <span class="tile-text">
+            <span class="tile-title">Case: Notion Labs, Inc.</span>
+            <span class="tile-desc">2015–2024 · Real-world case</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile pr" href="prereading/Unit3_PreReading.html">
+          <span class="tile-code">PR</span>
+          <span class="tile-text">
+            <span class="tile-title">Pre-Reading: Before Unit 3 — Three Sessions, Three Methods</span>
+            <span class="tile-desc">Key framework: Role Play · Hackathon · Case Study · Jigsaw Expertise · Observation Diary</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile rf" href="reflections/Unit3_Reflection.html">
+          <span class="tile-code">RF</span>
+          <span class="tile-text">
+            <span class="tile-title">Reflection Prompt</span>
+            <span class="tile-desc">3 questions for independent study</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+      </div>
+    </details>
+<details class="unit-accordion u-c4">
+      <summary>
+        <span class="u-num">4</span>
+        <span class="u-title-group">
+          <span class="u-title">Go-to-Market Strategy and Financial Model</span>
+          <span class="u-ped">Role Play · Hackathon</span>
+        </span>
+        <span class="u-arrow">▲</span>
+      </summary>
+      <div class="unit-body">
+        <a class="tile fg" href="units/unit4.html">
+          <span class="tile-code">FG</span>
+          <span class="tile-text">
+            <span class="tile-title">Framework Gallery</span>
+            <span class="tile-desc">30 interactive frameworks · Slibraries 17–22</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile activity" href="activities/Unit4_Session7.html">
+          <span class="tile-code">S7</span>
+          <span class="tile-text">
+            <span class="tile-title">Finding the Motion</span>
+            <span class="tile-desc">Session 7 · Role Play — The GTM War Room</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile activity" href="activities/Unit4_Session8.html">
+          <span class="tile-code">S8</span>
+          <span class="tile-text">
+            <span class="tile-title">The Arithmetic of the Hypothesis</span>
+            <span class="tile-desc">Session 8 · Hackathon — The Financial Model Under Investor Stress</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile cs" href="cases/Unit4_Case.html">
+          <span class="tile-code">CS</span>
+          <span class="tile-text">
+            <span class="tile-title">Case: The Browser Company, Inc.</span>
+            <span class="tile-desc">2022–2024 · Real-world case</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile pr" href="prereading/Unit4_PreReading.html">
+          <span class="tile-code">PR</span>
+          <span class="tile-text">
+            <span class="tile-title">Pre-Reading: Before Unit 4 — Numbers and Positioning Under Pressure</span>
+            <span class="tile-desc">Key framework: Role Play · Hackathon · Pre-Mortem · Fermi Estimation</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile rf" href="reflections/Unit4_Reflection.html">
+          <span class="tile-code">RF</span>
+          <span class="tile-text">
+            <span class="tile-title">Reflection Prompt</span>
+            <span class="tile-desc">3 questions for independent study</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+      </div>
+    </details>
+<details class="unit-accordion u-c5">
+      <summary>
+        <span class="u-num">5</span>
+        <span class="u-title-group">
+          <span class="u-title">Product Story, Wrap-up and Guidelines on the Assessments</span>
+          <span class="u-ped">Business Challenge</span>
+        </span>
+        <span class="u-arrow">▲</span>
+      </summary>
+      <div class="unit-body">
+        <a class="tile fg" href="units/unit5.html">
+          <span class="tile-code">FG</span>
+          <span class="tile-text">
+            <span class="tile-title">Framework Gallery</span>
+            <span class="tile-desc">15 interactive frameworks · Slibraries 23–25</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile activity" href="activities/Unit5_Session9.html">
+          <span class="tile-code">S9</span>
+          <span class="tile-text">
+            <span class="tile-title">The Proof in the Story</span>
+            <span class="tile-desc">Session 9 · Business Challenge — The Investor Panel Capstone</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile cs" href="cases/Unit5_Case.html">
+          <span class="tile-code">CS</span>
+          <span class="tile-text">
+            <span class="tile-title">Case: Duolingo, Inc. vs Rabbit Inc.</span>
+            <span class="tile-desc">2023–2025 · Real-world case</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile pr" href="prereading/Unit5_PreReading.html">
+          <span class="tile-code">PR</span>
+          <span class="tile-text">
+            <span class="tile-title">Pre-Reading: Before Session 9 — The Pitch Is the Test</span>
+            <span class="tile-desc">Key framework: Business Challenge · Presentation · Deliberate Rehearsal · Message–Story Fit Audit</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+        <a class="tile rf" href="reflections/Unit5_Reflection.html">
+          <span class="tile-code">RF</span>
+          <span class="tile-text">
+            <span class="tile-title">Reflection Prompt</span>
+            <span class="tile-desc">3 questions for independent study</span>
+          </span>
+          <span class="tile-badge">HTML</span>
+        </a>
+      </div>
+    </details>
+  </section>
+
+  <section class="complete-section">
+    <h2>Complete Gallery</h2>
+    <a class="complete-btn" href="complete.html">All 128 Frameworks — Complete Gallery Wall</a>
+  </section>
+
+  <footer class="page-footer">
+    <strong>MASCO302</strong> · New Product Development for Growth · © 2026 Dr. Hildegard Haas · EU Business School · All rights reserved
+  </footer>
+  <div style="text-align:center;padding:0.5rem 2rem 2rem;font-size:0.72rem;color:#999;">
+    <a href="facilitator.html" style="color:#999;">Facilitator</a>
+  </div>
+</body>
+</html>

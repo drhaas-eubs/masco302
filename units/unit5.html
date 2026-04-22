@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Unit 5 — Product Story, Wrap-up and Guidelines on the Assessments · MASCO302</title>
+<link rel="stylesheet" href="../assets/styles.css" />
+<meta name="robots" content="noindex,nofollow" />
+<style>
+  body { -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+  input, textarea { -webkit-user-select: text; user-select: text; }
+  @media print { body * { display: none !important; } body::before { content: "MASCO302 — © 2026 Dr. Hildegard Haas · EU Business School. Printing is disabled."; display: block; font-family: Arial; font-size: 14pt; color: #C8102E; text-align: center; margin-top: 20mm; } }
+</style>
+<script>
+  document.addEventListener('contextmenu', e => e.preventDefault());
+  document.addEventListener('copy', e => { e.preventDefault(); if (e.clipboardData) e.clipboardData.setData('text/plain', 'MASCO302 © 2026 Dr. Hildegard Haas — content protected.'); });
+  document.addEventListener('cut', e => e.preventDefault());
+  document.addEventListener('keydown', e => {
+    if ((e.ctrlKey || e.metaKey) && ['c','x','p','s','u'].includes(e.key.toLowerCase())) {
+      if (!['INPUT','TEXTAREA'].includes(e.target.tagName)) e.preventDefault();
+    }
+    if (e.key === 'F12' || (e.ctrlKey && e.shiftKey && ['I','J','C'].includes(e.key))) e.preventDefault();
+  });
+  window.addEventListener('beforeprint', e => { document.body.style.display = 'none'; setTimeout(() => { document.body.style.display = ''; }, 100); });
+</script>
+</head>
+<body oncopy="return false" oncut="return false" oncontextmenu="return false">
+  <div class="top-band"><strong>MASCO302</strong><span class="dot">·</span>New Product Development for Growth<span class="dot">·</span>© 2026 Dr. Hildegard Haas<span class="dot">·</span>EU Business School</div>
+  <div class="banner">
+    <div class="course-meta">MASCO302 · Masters Level 7 · EU Business School</div>
+    <h1>New Product Development for Growth</h1>
+    <div class="tagline">Project-based course following the Lean Startup method — ideation to go-to-market</div>
+    <div class="author-line">Dr. Hildegard Haas · <a href="mailto:hildegard.haas@euruni.edu">hildegard.haas@euruni.edu</a> · <a href="https://www.euruni.edu">www.euruni.edu</a></div>
+  </div>
+  <div class="back-link"><a href="../index.html">← Back to Course Overview</a></div>
+
+  <div class="page-head">
+    <div class="kicker">MASCO302 · Unit 5 · Week 9</div>
+    <h1>Product Story, Wrap-up and Guidelines on the Assessments</h1>
+    <div class="subtitle">Product story, pitch architecture, influence principles, and the Capstone integration</div>
+    <div class="instructions">Click any framework card to open it in detail</div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card"><div class="stat-num">3</div><div class="stat-label">Slibraries</div></div>
+    <div class="stat-card"><div class="stat-num">15</div><div class="stat-label">Frameworks</div></div>
+    <div class="stat-card"><div class="stat-num">23–25</div><div class="stat-label">Sets</div></div>
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="fwSearch" placeholder="🔍 Search 120 frameworks…" autocomplete="off" />
+    <div id="fwSearchResults"></div>
+  </div>
+  <script>
+  (function(){
+    const SEARCH_INDEX = [{"n":"NPD Failure Statistics","d":"~70–80% of new products fail; disciplined process halves that rate.","u":1,"s":1,"ut":"The Project"},{"n":"The Innovator's Dilemma","d":"Why great firms fail by listening too closely to today's best customers.","u":1,"s":1,"ut":"The Project"},{"n":"Three Horizons of Growth","d":"Core, emerging, and disruptive innovation portfolio balance.","u":1,"s":1,"ut":"The Project"},{"n":"Jobs-to-be-Done (JTBD) Lens","d":"Customers 'hire' products to make progress in a specific circumstance.","u":1,"s":1,"ut":"The Project"},{"n":"Diffusion of Innovation Curve","d":"Five adopter categories shaping product launch sequencing.","u":1,"s":1,"ut":"The Project"},{"n":"Kolb's Experiential Learning Cycle","d":"Four-stage loop — concrete experience, reflective observation, abstract conceptualisation, active experimentation — that","u":1,"s":2,"ut":"The Project"},{"n":"Active Learning Typology","d":"Presentation, Case, Role Play, Hackathon, Business Challenge.","u":1,"s":2,"ut":"The Project"},{"n":"Double-Loop Learning","d":"Revise mental models, not just actions, when evidence contradicts assumptions.","u":1,"s":2,"ut":"The Project"},{"n":"Thumbnail Thinking","d":"Build a mental catalogue of visuals; pattern-match under pressure.","u":1,"s":2,"ut":"The Project"},{"n":"Slibrary Concept","d":"Curated libraries of single-slide frameworks organised by domain.","u":1,"s":2,"ut":"The Project"},{"n":"Project Charter","d":"One-page founding document: purpose, scope, stakeholders, risks, milestones, budget.","u":1,"s":3,"ut":"The Project"},{"n":"SMART+R Goals","d":"Specific, Measurable, Achievable, Relevant, Time-bound + Reviewable.","u":1,"s":3,"ut":"The Project"},{"n":"Stakeholder Analysis","d":"Systematic identification, attribute assessment, and engagement planning per stakeholder.","u":1,"s":3,"ut":"The Project"},{"n":"Stakeholder Map","d":"Power × Interest grid placing each stakeholder in one of four engagement quadrants.","u":1,"s":3,"ut":"The Project"},{"n":"Team Alignment Map","d":"Joint objectives, commitments, resources, risks (Strategyzer format).","u":1,"s":3,"ut":"The Project"},{"n":"Working Agreement Canvas","d":"Explicit norms on meetings, decisions, conflict, and communication.","u":1,"s":3,"ut":"The Project"},{"n":"RACI Matrix","d":"Responsible / Accountable / Consulted / Informed clarity per task.","u":1,"s":3,"ut":"The Project"},{"n":"Kanban Flow Visualisation","d":"Limit work-in-progress; make flow and blockers visible.","u":1,"s":3,"ut":"The Project"},{"n":"Agile Manifesto","d":"Four core values and twelve principles that define Agile product development.","u":1,"s":4,"ut":"The Project"},{"n":"Scrum Framework","d":"Three roles (Product Owner, Scrum Master, Team), three artifacts, five events.","u":1,"s":4,"ut":"The Project"},{"n":"Sprint Cycle","d":"Fixed time-box (1–4 weeks) of plan → build → review → retrospect to ship a potentially shippable increment.","u":1,"s":4,"ut":"The Project"},{"n":"User Story","d":"'As a [user], I want [goal], so that [benefit]' — lightweight, customer-centred requirement format.","u":1,"s":4,"ut":"The Project"},{"n":"Agile Ceremonies","d":"Sprint Planning, Daily Standup, Sprint Review, Retrospective — the four recurring team rhythms.","u":1,"s":4,"ut":"The Project"},{"n":"Waterfall Model","d":"Sequential hand-offs; fit for certain requirements and regulated environments.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"BAH Model (Booz Allen Hamilton)","d":"Seven-stage classical new-product process; still taught in FMCG.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Development Funnel","d":"Narrowing from many ideas to few launches with formal screens.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Cooper's Stage-Gate","d":"Phased process with explicit Go/Kill gates; discipline for capital-intensive NPD.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Trott's Integrated Model","d":"Parallel activities across marketing, R&D, and operations with knowledge flows.","u":2,"s":5,"ut":"Product Development with Agile Methodologies"},{"n":"Design Thinking","d":"Empathise, Define, Ideate, Prototype, Test — problem-first design.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Double Diamond","d":"Discover–Define–Develop–Deliver with two divergence/convergence cycles.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Lean Startup (BML)","d":"Build–Measure–Learn loops with validated learning as unit of progress.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Scrum & Agile","d":"Iterative delivery in sprints with cross-functional teams.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Dual-Track Agile","d":"Parallel discovery + delivery tracks; keeps backlog evidence-based.","u":2,"s":6,"ut":"Product Development with Agile Methodologies"},{"n":"Cynefin Framework","d":"Simple / Complicated / Complex / Chaotic contexts demand different approaches.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Stacey Matrix","d":"Certainty × Agreement: plan, negotiate, or experiment.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Exploration vs Exploitation (Ambidexterity)","d":"Firms need distinct structures for new and existing business.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Discovery-Driven Planning","d":"Reverse income statement; test assumptions cheapest first.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Design Sprint (5-day)","d":"Compressed hybrid method for answering critical product questions.","u":2,"s":7,"ut":"Product Development with Agile Methodologies"},{"n":"Validated Learning","d":"Empirical evidence of what customers want, not what they say.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Build–Measure–Learn Loop","d":"The fundamental feedback cycle; optimise loop speed, not output.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Lean Canvas","d":"One-page business model adapted for early-stage startups.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Innovation Accounting","d":"Metrics for progress when revenue is zero: cohort-based learning milestones.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Vanity vs Actionable Metrics","d":"Distinguish metrics that flatter vs those that drive decisions.","u":2,"s":8,"ut":"Product Development with Agile Methodologies"},{"n":"Assumptions Map (Desirability/Feasibility/Viability)","d":"Sort hypotheses by risk & evidence to prioritise testing order.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Riskiest Assumption Test (RAT)","d":"Test the single assumption that would kill the business if wrong.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Strategyzer Test Card","d":"Hypothesis, test, metric, criterion — in a single canvas.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Fake-door / Landing Page Test","d":"Signal-demand via a landing page before building.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Strategyzer Learning Card","d":"Observation, insight, decision, next action after a test.","u":2,"s":9,"ut":"Product Development with Agile Methodologies"},{"n":"Runway Triangle","d":"Runway = Cash / Burn; pivots must be decided inside the triangle.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Engine of Growth (Sticky/Viral/Paid)","d":"Which engine drives sustainable growth determines which metrics matter.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Failed-Path Audit","d":"Post-mortem on why a cohort didn't convert; distinguishes signal from noise.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Pivot vs Persevere Decision","d":"Innovation-accounting evidence guides the monthly pivot-or-persevere meeting.","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"Ten Pivot Typologies (Ries)","d":"Zoom-in, zoom-out, customer segment, need, platform, business architecture, value capture, engine of growth, channel, te","u":3,"s":10,"ut":"From the Idea to the Product"},{"n":"The Mom Test","d":"Interview technique that extracts evidence from people inclined to flatter you.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Jobs-to-be-Done Interview","d":"Reconstruct the timeline of first thought → first use.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Problem Interview Script","d":"Structure focused on past behaviour, not future intent.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Five Whys","d":"Surface root cause beneath symptomatic complaints.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Problem Tree","d":"Root causes → core problem → effects; visualise problem space.","u":3,"s":11,"ut":"From the Idea to the Product"},{"n":"Landing Page MVP","d":"Signal demand via conversion on a page describing the promise.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Prototype MVP","d":"Clickable or physical mock-up to test usability and desirability.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Wizard-of-Oz MVP","d":"Product looks automated; humans operate behind the curtain.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Concierge MVP","d":"Manual delivery of service before automating; highest-fidelity signal.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Single-Feature MVP","d":"Ship one complete job-solution, nothing else; invite depth over breadth.","u":3,"s":12,"ut":"From the Idea to the Product"},{"n":"Problem–Solution Fit Canvas","d":"Map evidence of (a) problem existence and (b) solution desirability.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Leading vs Lagging Indicators","d":"Signal today vs measurement tomorrow — design for leading indicators.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Strategyzer Experiment Library","d":"44 validated experiments with fidelity, cost, and evidence strength.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Smoke Test Framework","d":"Pre-launch demand test via landing page + paid click sample.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"False-Positive Guard","d":"Detect survivorship, confirmation, and sampling bias in MVP data.","u":3,"s":13,"ut":"From the Idea to the Product"},{"n":"Jobs-to-be-Done (JTBD) Framework","d":"Functional, emotional, social dimensions of the job.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Pain Gain Map","d":"Visual segment-level pain & gain ranking.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Outcome-Driven Innovation (ODI)","d":"Identify under-served customer outcomes using importance–satisfaction gaps.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Value Proposition Canvas","d":"Jobs, pains, gains mapped to products, pain relievers, gain creators.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Fit–Feedback Loop","d":"Proof-of-fit evidence drives VP iteration each cycle.","u":3,"s":14,"ut":"From the Idea to the Product"},{"n":"Product–Market Fit Pyramid","d":"Target customer → Underserved needs → VP → Feature set → UX.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Retention Curve Flattening","d":"Cohort retention curves that flatten above zero indicate PMF; curves that decay to zero do not.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Sean Ellis 40% Test","d":"'How disappointed would you be if you could no longer use this product?' — 40%+ 'Very disappointed' = PMF signal.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Net Promoter Score (NPS)","d":"Promoter minus Detractor %; complement — not substitute — for retention analysis.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Superhuman PMF Engine","d":"Iteratively improve VP for those who would be 'very disappointed' until threshold passes.","u":3,"s":15,"ut":"From the Idea to the Product"},{"n":"Jobs-Based Segmentation","d":"Segment by job-to-be-done rather than demographics.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Ideal Customer Profile (ICP)","d":"Firmographic + behavioural + psychographic portrait of the customer with highest LTV-to-CAC ratio.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Beachhead Market","d":"Narrow initial segment for concentrated learning and referenceability.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Bowling Pin Strategy","d":"Sequence adjacent segments; each prior segment knocks the next forward.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Crossing the Chasm","d":"Early adopter → early majority gap requires a whole-product pivot.","u":3,"s":16,"ut":"From the Idea to the Product"},{"n":"Category Design","d":"Create a new category rather than compete in an existing one.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"April Dunford Positioning Framework","d":"Competitive alternatives, unique attributes, value to a specific segment.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Brand Archetypes (12)","d":"Archetypal narrative identities that resonate with deep customer motives.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"StoryBrand 7-Part Framework","d":"Customer is the Hero; brand is the Guide with a plan.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Message House","d":"Core message + three supporting pillars + proof points.","u":4,"s":17,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Sales-Led Growth vs PLG vs Community-Led","d":"Three modern GTM motions with distinct unit economics.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Product-Led Growth (PLG) Loop","d":"The product itself drives acquisition, activation, and retention.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Value-Based Pricing","d":"Price anchored on quantified customer value, not cost-plus.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Van Westendorp Price Sensitivity Meter","d":"Four-question survey revealing acceptable price range.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Freemium Flywheel","d":"Free tier funnels into paid tier via depth-of-use constraints.","u":4,"s":18,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Waitlist Strategy","d":"Invite-only scarcity to shape perception and cohort discipline.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Community-Led Launch","d":"Seed community pre-launch; convert members into GTM ambassadors.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Private Beta → Public Beta → GA","d":"Staged launch with cohort learning between stages.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Product Hunt / Hacker News Launch Playbook","d":"Public-launch tactics for consumer and developer products.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Pirate Metrics (AARRR)","d":"Acquisition, Activation, Retention, Referral, Revenue — the GTM scorecard.","u":4,"s":19,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"CAC (Customer Acquisition Cost)","d":"Total acquisition spend ÷ new customers in period.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"LTV (Lifetime Value)","d":"(Avg revenue per user × gross margin) ÷ churn rate.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"LTV:CAC Ratio","d":"3:1 is rule of thumb; below 1:1 is cash-destroying.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"CAC Payback Period","d":"Months until cumulative gross profit equals CAC.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Contribution Margin","d":"Revenue minus variable costs per unit; gates scalability.","u":4,"s":20,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Three-Statement Model","d":"Integrated P&L, balance sheet, cash flow with full linkage.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Bottoms-Up Forecast","d":"Build revenue from activity drivers rather than top-down market share.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Sensitivity Analysis","d":"Move one driver at a time; identify break points.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Scenario Analysis","d":"Best/Base/Worst cases with explicit driver changes.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Burn Multiple","d":"Net burn ÷ net new ARR; <1 is efficient, >2 is concerning.","u":4,"s":21,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Bootstrap vs Venture vs RBF","d":"Three funding archetypes with distinct governance and growth implications.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Seed → Series A → B → C Staircase","d":"Capital-raising stages aligned to milestones (PMF, GTM scale, etc.).","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Venture Capital Method","d":"Exit value ÷ required return ÷ target ownership → today's valuation.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Comparable Company Valuation","d":"EV/Revenue or EV/EBITDA multiples from public peers.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Rule of 40","d":"Growth % + EBITDA margin ≥ 40% is the SaaS efficiency benchmark.","u":4,"s":22,"ut":"Go-to-Market Strategy and Financial Model"},{"n":"Freytag's Pyramid","d":"Classical five-stage dramatic arc — exposition, rising action, climax, falling action, resolution — a durable structural","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Plot Storyline Structure","d":"Inciting incident → Point of no return → Crisis → Climax.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Character Transformation Arc","d":"Wrong way → moment of insight → full understanding.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Three Narrative Types","d":"Summary, Scenic, Transitions — mix to control pace.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Message–Story Fit","d":"Check whether the primary life-lesson from the story matches the intended message.","u":5,"s":23,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Guy Kawasaki 10/20/30 Rule","d":"10 slides, 20 minutes, 30-point minimum font.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Sequoia Pitch Template","d":"Purpose → Problem → Solution → Why Now → Market → Product → Business Model → Team.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Y Combinator Pitch Format","d":"Standard format used by 2,000+ YC companies.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Pixar Story Spine","d":"Once upon a time… Every day… Until one day… Because of that…","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"StoryBrand 7-Part Applied to Pitch","d":"Customer-as-hero framing scaled to investor audiences.","u":5,"s":24,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Nancy Duarte Resonate Arc","d":"'What is' vs 'What could be' oscillation to build emotional arc.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Cialdini's Seven Principles","d":"Reciprocity, commitment, social proof, liking, authority, scarcity, unity.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Pre-Mortem","d":"Imagine the project has failed in 6 months; write the post-mortem before launch.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"After-Action Review (AAR)","d":"What did we expect? What happened? Why the gap? What do we change?","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"},{"n":"Double-Loop Learning Retrospective","d":"Interrogate the mental models beneath failed actions.","u":5,"s":25,"ut":"Product Story, Wrap-up and Guidelines on the Assessments"}];
+    const inp = document.getElementById('fwSearch');
+    const out = document.getElementById('fwSearchResults');
+    if (!inp) return;
+    const unitPath = (u) => '../units/unit' + u + '.html';
+    function render(q) {
+      if (!q || q.length < 2) { out.innerHTML = ''; out.style.display = 'none'; return; }
+      const ql = q.toLowerCase();
+      const hits = SEARCH_INDEX.filter(f => f.n.toLowerCase().includes(ql) || f.d.toLowerCase().includes(ql)).slice(0, 8);
+      if (hits.length === 0) { out.innerHTML = '<div class="search-empty">No framework matches "' + q.replace(/[<>]/g,'') + '"</div>'; out.style.display = 'block'; return; }
+      out.innerHTML = hits.map(f => '<a class="search-hit" href="' + unitPath(f.u) + '"><div class="hit-name">' + f.n + '</div><div class="hit-meta">Unit ' + f.u + ' · Slibrary ' + f.s + ' · ' + f.ut + '</div></a>').join('');
+      out.style.display = 'block';
+    }
+    inp.addEventListener('input', e => render(e.target.value));
+    inp.addEventListener('focus', e => { if (e.target.value) render(e.target.value); });
+    document.addEventListener('click', e => { if (!e.target.closest('.search-box')) out.style.display = 'none'; });
+  })();
+  </script>
+
+  <div class="gallery-page">
+    <div class="sets"><section class="set">
+      <div class="set-head">
+        <span class="set-num">23</span>
+        <h2>Slibrary 23 — Story Architecture</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u5s23f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M 20 125 L 60 90 L 100 30 L 140 90 L 180 125"/>
+    <circle cx="20" cy="125" r="3" fill="currentColor"/>
+    <circle cx="60" cy="90" r="3" fill="currentColor"/>
+    <circle cx="100" cy="30" r="3" fill="currentColor"/>
+    <circle cx="140" cy="90" r="3" fill="currentColor"/>
+    <circle cx="180" cy="125" r="3" fill="currentColor"/>
+  </svg></div>
+        <h3>Freytag's Pyramid</h3>
+        <div class="fw-desc">Classical five-stage dramatic arc — exposition, rising action, climax, falling action, resolution — a durable structural template for shaping a capstone pitch into a story that holds attention.</div>
+        <span class="fw-slib-tag">Slibrary 23 →</span>
+      </div>
+      <div class="fw-card" data-fw="u5s23f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <rect x="20" y="55" width="46" height="40" rx="3"/>
+    <rect x="77" y="55" width="46" height="40" rx="3"/>
+    <rect x="134" y="55" width="46" height="40" rx="3"/>
+    <text x="43" y="80" font-family="Arial" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">I</text>
+    <text x="100" y="80" font-family="Arial" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">II</text>
+    <text x="157" y="80" font-family="Arial" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">III</text>
+    <line x1="66" y1="75" x2="77" y2="75"/>
+    <line x1="123" y1="75" x2="134" y2="75"/>
+  </svg></div>
+        <h3>Plot Storyline Structure</h3>
+        <div class="fw-desc">Inciting incident → Point of no return → Crisis → Climax.</div>
+        <span class="fw-slib-tag">Slibrary 23 →</span>
+      </div>
+      <div class="fw-card" data-fw="u5s23f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M 25 60 L 125 60 L 125 35 L 175 75 L 125 115 L 125 90 L 25 90 Z"/>
+  </svg></div>
+        <h3>Character Transformation Arc</h3>
+        <div class="fw-desc">Wrong way → moment of insight → full understanding.</div>
+        <span class="fw-slib-tag">Slibrary 23 →</span>
+      </div>
+      <div class="fw-card" data-fw="u5s23f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M 20 40 L 20 115 L 55 115 L 55 40 Q 37 30 20 40 Z"/>
+    <line x1="25" y1="60" x2="50" y2="60"/>
+    <line x1="25" y1="73" x2="50" y2="73"/>
+    <line x1="25" y1="86" x2="45" y2="86"/>
+    <path d="M 82 40 L 82 115 L 117 115 L 117 40 Q 99 30 82 40 Z"/>
+    <circle cx="99" cy="65" r="4"/>
+    <path d="M 89 85 L 99 75 L 109 85 L 99 95 Z"/>
+    <line x1="88" y1="100" x2="110" y2="100"/>
+    <path d="M 144 40 L 144 115 L 179 115 L 179 40 Q 161 30 144 40 Z"/>
+    <path d="M 149 65 L 174 65 M 152 75 L 171 75 M 149 85 L 174 85 M 155 95 L 168 95"/>
+    <text x="100" y="135" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">EXPLAIN · PERSUADE · INSPIRE</text>
+  </svg></div>
+        <h3>Three Narrative Types</h3>
+        <div class="fw-desc">Summary, Scenic, Transitions — mix to control pace.</div>
+        <span class="fw-slib-tag">Slibrary 23 →</span>
+      </div>
+      <div class="fw-card" data-fw="u5s23f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <circle cx="80" cy="60" r="40"/>
+    <circle cx="120" cy="60" r="40"/>
+    <circle cx="100" cy="95" r="40"/>
+  </svg></div>
+        <h3>Message–Story Fit</h3>
+        <div class="fw-desc">Check whether the primary life-lesson from the story matches the intended message.</div>
+        <span class="fw-slib-tag">Slibrary 23 →</span>
+      </div></div>
+    </section><section class="set">
+      <div class="set-head">
+        <span class="set-num">24</span>
+        <h2>Slibrary 24 — Pitch Architecture</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u5s24f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="40" y="55" width="80" height="60" rx="3"/>
+    <rect x="50" y="45" width="80" height="60" rx="3"/>
+    <rect x="60" y="35" width="80" height="60" rx="3"/>
+    <rect x="70" y="25" width="80" height="60" rx="3" fill="white"/>
+    <line x1="78" y1="40" x2="142" y2="40" stroke-width="1.5"/>
+    <line x1="78" y1="55" x2="142" y2="55" stroke-width="1"/>
+    <line x1="78" y1="65" x2="130" y2="65" stroke-width="1"/>
+    <line x1="78" y1="75" x2="135" y2="75" stroke-width="1"/>
+  </svg></div>
+        <h3>Guy Kawasaki 10/20/30 Rule</h3>
+        <div class="fw-desc">10 slides, 20 minutes, 30-point minimum font.</div>
+        <span class="fw-slib-tag">Slibrary 24 →</span>
+      </div>
+      <div class="fw-card" data-fw="u5s24f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+    <rect x="30" y="30" width="140" height="90" rx="3"/>
+    <text x="100" y="55" font-family="Arial" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">10</text>
+    <text x="100" y="72" font-family="Arial" font-size="8" text-anchor="middle" fill="currentColor" stroke="none">COMPANY PURPOSE</text>
+    <text x="100" y="85" font-family="Arial" font-size="8" text-anchor="middle" fill="currentColor" stroke="none">PROBLEM · SOLUTION</text>
+    <text x="100" y="98" font-family="Arial" font-size="8" text-anchor="middle" fill="currentColor" stroke="none">TAM · MARKET</text>
+    <text x="100" y="111" font-family="Arial" font-size="8" text-anchor="middle" fill="currentColor" stroke="none">TEAM · ASK</text>
+    <text x="100" y="140" font-family="Arial" font-size="8" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">SEQUOIA</text>
+  </svg></div>
+        <h3>Sequoia Pitch Template</h3>
+        <div class="fw-desc">Purpose → Problem → Solution → Why Now → Market → Product → Business Model → Team.</div>
+        <span class="fw-slib-tag">Slibrary 24 →</span>
+      </div>
+      <div class="fw-card" data-fw="u5s24f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <rect x="28" y="28" width="42" height="32" rx="2"/>
+    <rect x="78" y="28" width="42" height="32" rx="2"/>
+    <rect x="128" y="28" width="42" height="32" rx="2"/>
+    <rect x="28" y="68" width="42" height="32" rx="2"/>
+    <rect x="78" y="68" width="42" height="32" rx="2"/>
+    <rect x="128" y="68" width="42" height="32" rx="2"/>
+    <rect x="28" y="108" width="42" height="12" rx="2"/>
+    <text x="49" y="49" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">PROB</text>
+    <text x="99" y="49" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">SOL</text>
+    <text x="149" y="49" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">TRACT</text>
+    <text x="49" y="89" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">MKT</text>
+    <text x="99" y="89" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">COMP</text>
+    <text x="149" y="89" font-family="Arial" font-size="7" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">TEAM</text>
+    <text x="100" y="135" font-family="Arial" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">YC · 7 SLIDES</text>
+  </svg></div>
+        <h3>Y Combinator Pitch Format</h3>
+        <div class="fw-desc">Standard format used by 2,000+ YC companies.</div>
+        <span class="fw-slib-tag">Slibrary 24 →</span>
+      </div>
+      <div class="fw-card" data-fw="u5s24f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M 20 125 L 60 90 L 100 30 L 140 90 L 180 125"/>
+    <circle cx="20" cy="125" r="3" fill="currentColor"/>
+    <circle cx="60" cy="90" r="3" fill="currentColor"/>
+    <circle cx="100" cy="30" r="3" fill="currentColor"/>
+    <circle cx="140" cy="90" r="3" fill="currentColor"/>
+    <circle cx="180" cy="125" r="3" fill="currentColor"/>
+  </svg></div>
+        <h3>Pixar Story Spine</h3>
+        <div class="fw-desc">Once upon a time… Every day… Until one day… Because of that…</div>
+        <span class="fw-slib-tag">Slibrary 24 →</span>
+      </div>
+      <div class="fw-card" data-fw="u5s24f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <circle cx="50" cy="75" r="18"/>
+    <circle cx="50" cy="60" r="7"/>
+    <path d="M 38 80 L 38 95 L 45 95 L 45 110 L 55 110 L 55 95 L 62 95 L 62 80" stroke-linejoin="round"/>
+    <path d="M 80 75 L 120 75"/>
+    <polygon points="120,75 114,71 114,79" fill="currentColor" stroke="none"/>
+    <circle cx="150" cy="75" r="18"/>
+    <polygon points="150,65 155,70 160,60 145,60 150,65" stroke-linejoin="round"/>
+    <path d="M 138 80 L 138 95 L 145 95 L 145 110 L 155 110 L 155 95 L 162 95 L 162 80"/>
+  </svg></div>
+        <h3>StoryBrand 7-Part Applied to Pitch</h3>
+        <div class="fw-desc">Customer-as-hero framing scaled to investor audiences.</div>
+        <span class="fw-slib-tag">Slibrary 24 →</span>
+      </div></div>
+    </section><section class="set">
+      <div class="set-head">
+        <span class="set-num">25</span>
+        <h2>Slibrary 25 — Influence &amp; Retrospective</h2>
+      </div>
+      <div class="set-subhead">5 frameworks · click any card to explore</div>
+      <div class="fw-grid">
+      <div class="fw-card" data-fw="u5s25f1" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M 20 125 L 60 90 L 100 30 L 140 90 L 180 125"/>
+    <circle cx="20" cy="125" r="3" fill="currentColor"/>
+    <circle cx="60" cy="90" r="3" fill="currentColor"/>
+    <circle cx="100" cy="30" r="3" fill="currentColor"/>
+    <circle cx="140" cy="90" r="3" fill="currentColor"/>
+    <circle cx="180" cy="125" r="3" fill="currentColor"/>
+  </svg></div>
+        <h3>Nancy Duarte Resonate Arc</h3>
+        <div class="fw-desc">'What is' vs 'What could be' oscillation to build emotional arc.</div>
+        <span class="fw-slib-tag">Slibrary 25 →</span>
+      </div>
+      <div class="fw-card" data-fw="u5s25f2" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <polygon points="100,22 148,47 158,95 128,132 72,132 42,95 52,47"/>
+    <circle cx="100" cy="22" r="5" fill="currentColor" stroke="none"/>
+    <circle cx="148" cy="47" r="5" fill="currentColor" stroke="none"/>
+    <circle cx="158" cy="95" r="5" fill="currentColor" stroke="none"/>
+    <circle cx="128" cy="132" r="5" fill="currentColor" stroke="none"/>
+    <circle cx="72" cy="132" r="5" fill="currentColor" stroke="none"/>
+    <circle cx="42" cy="95" r="5" fill="currentColor" stroke="none"/>
+    <circle cx="52" cy="47" r="5" fill="currentColor" stroke="none"/>
+    <text x="100" y="82" font-family="Arial" font-size="14" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">7</text>
+  </svg></div>
+        <h3>Cialdini's Seven Principles</h3>
+        <div class="fw-desc">Reciprocity, commitment, social proof, liking, authority, scarcity, unity.</div>
+        <span class="fw-slib-tag">Slibrary 25 →</span>
+      </div>
+      <div class="fw-card" data-fw="u5s25f3" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M 65 130 L 65 55 Q 65 25 100 25 Q 135 25 135 55 L 135 130 Z"/>
+    <line x1="40" y1="130" x2="160" y2="130"/>
+    <text x="100" y="80" font-family="Arial" font-size="13" font-weight="700" text-anchor="middle" fill="currentColor" stroke="none">R.I.P.</text>
+    <text x="100" y="105" font-family="Arial" font-size="8" text-anchor="middle" fill="currentColor" stroke="none">the idea</text>
+  </svg></div>
+        <h3>Pre-Mortem</h3>
+        <div class="fw-desc">Imagine the project has failed in 6 months; write the post-mortem before launch.</div>
+        <span class="fw-slib-tag">Slibrary 25 →</span>
+      </div>
+      <div class="fw-card" data-fw="u5s25f4" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2">
+    <rect x="30" y="25" width="140" height="100"/>
+    <line x1="100" y1="25" x2="100" y2="125"/>
+    <line x1="30" y1="75" x2="170" y2="75"/>
+  </svg></div>
+        <h3>After-Action Review (AAR)</h3>
+        <div class="fw-desc">What did we expect? What happened? Why the gap? What do we change?</div>
+        <span class="fw-slib-tag">Slibrary 25 →</span>
+      </div>
+      <div class="fw-card" data-fw="u5s25f5" tabindex="0">
+        <div class="fw-visual"><svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <circle cx="100" cy="75" r="50"/>
+    <circle cx="100" cy="75" r="28" stroke-dasharray="4,3"/>
+    <path d="M 143 50 L 150 32 L 133 40" stroke-linejoin="round"/>
+    <path d="M 122 65 L 128 54 L 116 58" stroke-linejoin="round"/>
+  </svg></div>
+        <h3>Double-Loop Learning Retrospective</h3>
+        <div class="fw-desc">Interrogate the mental models beneath failed actions.</div>
+        <span class="fw-slib-tag">Slibrary 25 →</span>
+      </div></div>
+    </section></div>
+  </div>
+
+  <div id="fwModal" class="fw-modal" role="dialog" aria-hidden="true" aria-labelledby="fwModalTitle">
+    <div class="fw-modal-backdrop" data-close="1"></div>
+    <div class="fw-modal-panel" role="document">
+      <button class="fw-modal-close" aria-label="Close" data-close="1">×</button>
+      <div class="fw-modal-slib" id="fwModalSlib"></div>
+      <h2 class="fw-modal-title" id="fwModalTitle"></h2>
+      <div class="fw-modal-definition" id="fwModalDef"></div>
+      <div class="fw-modal-subtitle" id="fwModalSubtitle"></div>
+      <div class="fw-modal-visual" id="fwModalVisual"></div>
+      <h3 class="fw-modal-section-head">How and when to apply</h3>
+      <ul class="fw-modal-apply" id="fwModalApply"></ul>
+      <h3 class="fw-modal-section-head">References (Harvard style)</h3>
+      <ol class="fw-modal-refs" id="fwModalRefs"></ol>
+    </div>
+  </div>
+  <script>
+  (function(){
+    const DETAILS = {"u5s23f1":{"slibNum":23,"slibName":"Story Architecture","name":"Freytag's Pyramid","desc":"Classical five-stage dramatic arc — exposition, rising action, climax, falling action, resolution — a durable structural template for shaping a capstone pitch into a story that holds attention.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <path d=\"M 20 125 L 60 90 L 100 30 L 140 90 L 180 125\"/>\n    <circle cx=\"20\" cy=\"125\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"60\" cy=\"90\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"100\" cy=\"30\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"140\" cy=\"90\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"180\" cy=\"125\" r=\"3\" fill=\"currentColor\"/>\n  </svg>","definition":"Freytag's classical five-stage dramatic structure — exposition, rising action, climax, falling action, resolution — derived from analysis of ancient Greek drama. It provides a durable template for any narrative that must hold audience attention through sustained tension and release.","whenToApply":["When structuring a capstone pitch or investor presentation into a story with narrative pull","When diagnosing why a pitch is falling flat — usually a missing climax or premature resolution","In case-study writing to distinguish exposition (setting the scene) from rising action (the real tension)"],"harvardRefs":["Freytag, G. (2008 [1863]) Technique of the Drama: An Exposition of Dramatic Composition and Art. Translated by E.J. MacEwan. Whitefish: Kessinger Publishing."]},"u5s23f2":{"slibNum":23,"slibName":"Story Architecture","name":"Plot Storyline Structure","desc":"Inciting incident → Point of no return → Crisis → Climax.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\">\n    <rect x=\"20\" y=\"55\" width=\"46\" height=\"40\" rx=\"3\"/>\n    <rect x=\"77\" y=\"55\" width=\"46\" height=\"40\" rx=\"3\"/>\n    <rect x=\"134\" y=\"55\" width=\"46\" height=\"40\" rx=\"3\"/>\n    <text x=\"43\" y=\"80\" font-family=\"Arial\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">I</text>\n    <text x=\"100\" y=\"80\" font-family=\"Arial\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">II</text>\n    <text x=\"157\" y=\"80\" font-family=\"Arial\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">III</text>\n    <line x1=\"66\" y1=\"75\" x2=\"77\" y2=\"75\"/>\n    <line x1=\"123\" y1=\"75\" x2=\"134\" y2=\"75\"/>\n  </svg>","definition":"Inciting incident → Point of no return → Crisis → Climax.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse inciting incident → point","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["McKee, R. (1997) Story: Substance, Structure, Style, and the Principles of Screenwriting. New York: Regan Books.","Field, S. (2005) Screenplay: The Foundations of Screenwriting. Rev. edn. New York: Delta."]},"u5s23f3":{"slibNum":23,"slibName":"Story Architecture","name":"Character Transformation Arc","desc":"Wrong way → moment of insight → full understanding.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\">\n    <path d=\"M 25 60 L 125 60 L 125 35 L 175 75 L 125 115 L 125 90 L 25 90 Z\"/>\n  </svg>","definition":"Wrong way → moment of insight → full understanding.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse wrong way → moment","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Campbell, J. (2008) The Hero with a Thousand Faces. 3rd edn. Novato: New World Library.","Vogler, C. (2007) The Writer's Journey: Mythic Structure for Writers. 3rd edn. Studio City: Michael Wiese Productions."]},"u5s23f4":{"slibNum":23,"slibName":"Story Architecture","name":"Three Narrative Types","desc":"Summary, Scenic, Transitions — mix to control pace.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\">\n    <path d=\"M 20 40 L 20 115 L 55 115 L 55 40 Q 37 30 20 40 Z\"/>\n    <line x1=\"25\" y1=\"60\" x2=\"50\" y2=\"60\"/>\n    <line x1=\"25\" y1=\"73\" x2=\"50\" y2=\"73\"/>\n    <line x1=\"25\" y1=\"86\" x2=\"45\" y2=\"86\"/>\n    <path d=\"M 82 40 L 82 115 L 117 115 L 117 40 Q 99 30 82 40 Z\"/>\n    <circle cx=\"99\" cy=\"65\" r=\"4\"/>\n    <path d=\"M 89 85 L 99 75 L 109 85 L 99 95 Z\"/>\n    <line x1=\"88\" y1=\"100\" x2=\"110\" y2=\"100\"/>\n    <path d=\"M 144 40 L 144 115 L 179 115 L 179 40 Q 161 30 144 40 Z\"/>\n    <path d=\"M 149 65 L 174 65 M 152 75 L 171 75 M 149 85 L 174 85 M 155 95 L 168 95\"/>\n    <text x=\"100\" y=\"135\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">EXPLAIN · PERSUADE · INSPIRE</text>\n  </svg>","definition":"Summary, Scenic, Transitions — mix to control pace.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse summary scenic transitions mix","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Denning, S. (2011) The Leader's Guide to Storytelling: Mastering the Art and Discipline of Business Narrative. Rev. edn. San Francisco: Jossey-Bass."]},"u5s23f5":{"slibNum":23,"slibName":"Story Architecture","name":"Message–Story Fit","desc":"Check whether the primary life-lesson from the story matches the intended message.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <circle cx=\"80\" cy=\"60\" r=\"40\"/>\n    <circle cx=\"120\" cy=\"60\" r=\"40\"/>\n    <circle cx=\"100\" cy=\"95\" r=\"40\"/>\n  </svg>","definition":"Check whether the primary life-lesson from the story matches the intended message.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse check whether the primary","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Heath, C. and Heath, D. (2007) Made to Stick: Why Some Ideas Survive and Others Die. New York: Random House."]},"u5s24f1":{"slibNum":24,"slibName":"Pitch Architecture","name":"Guy Kawasaki 10/20/30 Rule","desc":"10 slides, 20 minutes, 30-point minimum font.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\">\n    <rect x=\"40\" y=\"55\" width=\"80\" height=\"60\" rx=\"3\"/>\n    <rect x=\"50\" y=\"45\" width=\"80\" height=\"60\" rx=\"3\"/>\n    <rect x=\"60\" y=\"35\" width=\"80\" height=\"60\" rx=\"3\"/>\n    <rect x=\"70\" y=\"25\" width=\"80\" height=\"60\" rx=\"3\" fill=\"white\"/>\n    <line x1=\"78\" y1=\"40\" x2=\"142\" y2=\"40\" stroke-width=\"1.5\"/>\n    <line x1=\"78\" y1=\"55\" x2=\"142\" y2=\"55\" stroke-width=\"1\"/>\n    <line x1=\"78\" y1=\"65\" x2=\"130\" y2=\"65\" stroke-width=\"1\"/>\n    <line x1=\"78\" y1=\"75\" x2=\"135\" y2=\"75\" stroke-width=\"1\"/>\n  </svg>","definition":"Kawasaki's pitch heuristic: a venture pitch should contain no more than 10 slides, last no longer than 20 minutes, and use no font smaller than 30 points. The constraints force the presenter to prioritise and prevent the visual crutch of dense text.","whenToApply":["When preparing an investor pitch or strategic-review presentation under time pressure","As a discipline for any presentation where attention, not information, is the scarce resource","When coaching a team whose slides have become a document rather than a presentation"],"harvardRefs":["Kawasaki, G. (2011) The Art of the Start 2.0: The Time-Tested, Battle-Hardened Guide for Anyone Starting Anything. New York: Portfolio/Penguin.","Kawasaki, G. (2005) 'The 10/20/30 Rule of PowerPoint', Guy Kawasaki Blog, 30 December."]},"u5s24f2":{"slibNum":24,"slibName":"Pitch Architecture","name":"Sequoia Pitch Template","desc":"Purpose → Problem → Solution → Why Now → Market → Product → Business Model → Team.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\">\n    <rect x=\"30\" y=\"30\" width=\"140\" height=\"90\" rx=\"3\"/>\n    <text x=\"100\" y=\"55\" font-family=\"Arial\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">10</text>\n    <text x=\"100\" y=\"72\" font-family=\"Arial\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">COMPANY PURPOSE</text>\n    <text x=\"100\" y=\"85\" font-family=\"Arial\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">PROBLEM · SOLUTION</text>\n    <text x=\"100\" y=\"98\" font-family=\"Arial\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">TAM · MARKET</text>\n    <text x=\"100\" y=\"111\" font-family=\"Arial\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">TEAM · ASK</text>\n    <text x=\"100\" y=\"140\" font-family=\"Arial\" font-size=\"8\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SEQUOIA</text>\n  </svg>","definition":"Purpose → Problem → Solution → Why Now → Market → Product → Business Model → Team.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse purpose → problem →","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Sequoia Capital (2020) 'Writing a business plan', Sequoia Capital Resources. Available at: https://www.sequoiacap.com."]},"u5s24f3":{"slibNum":24,"slibName":"Pitch Architecture","name":"Y Combinator Pitch Format","desc":"Standard format used by 2,000+ YC companies.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\">\n    <rect x=\"28\" y=\"28\" width=\"42\" height=\"32\" rx=\"2\"/>\n    <rect x=\"78\" y=\"28\" width=\"42\" height=\"32\" rx=\"2\"/>\n    <rect x=\"128\" y=\"28\" width=\"42\" height=\"32\" rx=\"2\"/>\n    <rect x=\"28\" y=\"68\" width=\"42\" height=\"32\" rx=\"2\"/>\n    <rect x=\"78\" y=\"68\" width=\"42\" height=\"32\" rx=\"2\"/>\n    <rect x=\"128\" y=\"68\" width=\"42\" height=\"32\" rx=\"2\"/>\n    <rect x=\"28\" y=\"108\" width=\"42\" height=\"12\" rx=\"2\"/>\n    <text x=\"49\" y=\"49\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">PROB</text>\n    <text x=\"99\" y=\"49\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">SOL</text>\n    <text x=\"149\" y=\"49\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">TRACT</text>\n    <text x=\"49\" y=\"89\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">MKT</text>\n    <text x=\"99\" y=\"89\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">COMP</text>\n    <text x=\"149\" y=\"89\" font-family=\"Arial\" font-size=\"7\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">TEAM</text>\n    <text x=\"100\" y=\"135\" font-family=\"Arial\" font-size=\"9\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">YC · 7 SLIDES</text>\n  </svg>","definition":"Standard format used by 2,000+ YC companies.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse standard format used by","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Graham, P. (2013) 'How to present to investors', Paul Graham Essays. Available at: http://paulgraham.com/investors.html.","Livingston, J. (2008) Founders at Work: Stories of Startups' Early Days. Berkeley: Apress."]},"u5s24f4":{"slibNum":24,"slibName":"Pitch Architecture","name":"Pixar Story Spine","desc":"Once upon a time… Every day… Until one day… Because of that…","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <path d=\"M 20 125 L 60 90 L 100 30 L 140 90 L 180 125\"/>\n    <circle cx=\"20\" cy=\"125\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"60\" cy=\"90\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"100\" cy=\"30\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"140\" cy=\"90\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"180\" cy=\"125\" r=\"3\" fill=\"currentColor\"/>\n  </svg>","definition":"Once upon a time… Every day… Until one day… Because of that…. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse once upon a time…","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["McKee, R. (1997) Story: Substance, Structure, Style, and the Principles of Screenwriting. New York: Regan Books.","Catmull, E. and Wallace, A. (2014) Creativity, Inc.: Overcoming the Unseen Forces That Stand in the Way of True Inspiration. New York: Random House."]},"u5s24f5":{"slibNum":24,"slibName":"Pitch Architecture","name":"StoryBrand 7-Part Applied to Pitch","desc":"Customer-as-hero framing scaled to investor audiences.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <circle cx=\"50\" cy=\"75\" r=\"18\"/>\n    <circle cx=\"50\" cy=\"60\" r=\"7\"/>\n    <path d=\"M 38 80 L 38 95 L 45 95 L 45 110 L 55 110 L 55 95 L 62 95 L 62 80\" stroke-linejoin=\"round\"/>\n    <path d=\"M 80 75 L 120 75\"/>\n    <polygon points=\"120,75 114,71 114,79\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"150\" cy=\"75\" r=\"18\"/>\n    <polygon points=\"150,65 155,70 160,60 145,60 150,65\" stroke-linejoin=\"round\"/>\n    <path d=\"M 138 80 L 138 95 L 145 95 L 145 110 L 155 110 L 155 95 L 162 95 L 162 80\"/>\n  </svg>","definition":"Customer-as-hero framing scaled to investor audiences.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse customer-as-hero framing scaled to","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Miller, D. (2017) Building a StoryBrand: Clarify Your Message So Customers Will Listen. New York: HarperCollins Leadership."]},"u5s25f1":{"slibNum":25,"slibName":"Influence & Retrospective","name":"Nancy Duarte Resonate Arc","desc":"'What is' vs 'What could be' oscillation to build emotional arc.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <path d=\"M 20 125 L 60 90 L 100 30 L 140 90 L 180 125\"/>\n    <circle cx=\"20\" cy=\"125\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"60\" cy=\"90\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"100\" cy=\"30\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"140\" cy=\"90\" r=\"3\" fill=\"currentColor\"/>\n    <circle cx=\"180\" cy=\"125\" r=\"3\" fill=\"currentColor\"/>\n  </svg>","definition":"'What is' vs 'What could be' oscillation to build emotional arc.. The framework gives the team a shared vocabulary and visual anchor for discussing complex trade-offs.","whenToApply":["When the team needs a structured lens to analyse 'what is' vs 'what","When competing intuitions among team members need to be resolved by reference to a shared framework","When communicating the underlying logic to audiences who have less context than the team"],"harvardRefs":["Duarte, N. (2018) Resonate: Present Visual Stories that Transform Audiences. Hoboken: Wiley.","Duarte, N. (2010) Resonate: Present Visual Stories that Transform Audiences. Hoboken: Wiley."]},"u5s25f2":{"slibNum":25,"slibName":"Influence & Retrospective","name":"Cialdini's Seven Principles","desc":"Reciprocity, commitment, social proof, liking, authority, scarcity, unity.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <polygon points=\"100,22 148,47 158,95 128,132 72,132 42,95 52,47\"/>\n    <circle cx=\"100\" cy=\"22\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"148\" cy=\"47\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"158\" cy=\"95\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"128\" cy=\"132\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"72\" cy=\"132\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"42\" cy=\"95\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <circle cx=\"52\" cy=\"47\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/>\n    <text x=\"100\" y=\"82\" font-family=\"Arial\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">7</text>\n  </svg>","definition":"Cialdini's catalogue of persuasion mechanisms — reciprocity, commitment and consistency, social proof, liking, authority, scarcity and unity — each rooted in experimental social psychology and documented in field settings. The seventh principle, unity, was added in the 2021 revision.","whenToApply":["When designing marketing, sales or fundraising communications that must move an audience to action","To diagnose why a particular pitch or ad succeeded or failed — usually by identifying which principle carried the message","With caution: the principles can be used ethically (aligning interests) or manipulatively (exploiting bias)"],"harvardRefs":["Cialdini, R.B. (2021) Influence: The Psychology of Persuasion. Rev. edn. New York: Harper Business.","Cialdini, R.B. (2016) Pre-Suasion: A Revolutionary Way to Influence and Persuade. New York: Simon & Schuster."]},"u5s25f3":{"slibNum":25,"slibName":"Influence & Retrospective","name":"Pre-Mortem","desc":"Imagine the project has failed in 6 months; write the post-mortem before launch.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\">\n    <path d=\"M 65 130 L 65 55 Q 65 25 100 25 Q 135 25 135 55 L 135 130 Z\"/>\n    <line x1=\"40\" y1=\"130\" x2=\"160\" y2=\"130\"/>\n    <text x=\"100\" y=\"80\" font-family=\"Arial\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">R.I.P.</text>\n    <text x=\"100\" y=\"105\" font-family=\"Arial\" font-size=\"8\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\">the idea</text>\n  </svg>","definition":"A risk-identification technique developed by Klein in which the team imagines, before the project starts, that it has failed, and writes a plausible post-mortem explaining why. The exercise surfaces concerns that individuals feel socially uncomfortable raising during normal planning.","whenToApply":["At the launch of any high-stakes initiative where groupthink is a risk","Before a major strategic bet — to force explicit identification of the assumptions that could invalidate it","In combination with a traditional risk register — the pre-mortem catches risks a register misses"],"harvardRefs":["Klein, G. (2007) 'Performing a project premortem', Harvard Business Review, 85(9), pp. 18–19.","Klein, G. (2003) The Power of Intuition: How to Use Your Gut Feelings to Make Better Decisions at Work. New York: Currency."]},"u5s25f4":{"slibNum":25,"slibName":"Influence & Retrospective","name":"After-Action Review (AAR)","desc":"What did we expect? What happened? Why the gap? What do we change?","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n    <rect x=\"30\" y=\"25\" width=\"140\" height=\"100\"/>\n    <line x1=\"100\" y1=\"25\" x2=\"100\" y2=\"125\"/>\n    <line x1=\"30\" y1=\"75\" x2=\"170\" y2=\"75\"/>\n  </svg>","definition":"A structured debrief developed by the US Army consisting of four questions: what was supposed to happen, what actually happened, why were there differences, and what can we learn. It converts experience into organisational memory.","whenToApply":["At the close of any significant project, campaign or sprint","In sequence with a pre-mortem — the pre-mortem predicts, the AAR verifies","As a routine discipline after weekly sprints to compound learning across a project"],"harvardRefs":["Garvin, D.A. (2000) Learning in Action: A Guide to Putting the Learning Organization to Work. Boston: Harvard Business School Press.","US Army Training and Doctrine Command (1993) A Leader's Guide to After-Action Reviews. Fort Leavenworth: TRADOC."]},"u5s25f5":{"slibNum":25,"slibName":"Influence & Retrospective","name":"Double-Loop Learning Retrospective","desc":"Interrogate the mental models beneath failed actions.","svg":"<svg viewBox=\"0 0 200 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\">\n    <circle cx=\"100\" cy=\"75\" r=\"50\"/>\n    <circle cx=\"100\" cy=\"75\" r=\"28\" stroke-dasharray=\"4,3\"/>\n    <path d=\"M 143 50 L 150 32 L 133 40\" stroke-linejoin=\"round\"/>\n    <path d=\"M 122 65 L 128 54 L 116 58\" stroke-linejoin=\"round\"/>\n  </svg>","definition":"Interrogate the mental models beneath failed actions.. The cyclic structure emphasises continuous iteration over linear completion, with each turn of the loop producing new evidence for the next.","whenToApply":["When establishing a rhythm of continuous improvement rather than one-time fixes","When the team must treat each cycle as both a delivery and a learning event","As a meta-framework for retrospectives — each loop generates data for the design of the next"],"harvardRefs":["Argyris, C. and Schön, D.A. (1978) Organizational Learning: A Theory of Action Perspective. Reading: Addison-Wesley.","Argyris, C. (2017) Double-Loop Learning, Teaching, and Research. Abingdon: Routledge."]}};
+    const modal = document.getElementById('fwModal');
+    const slib = document.getElementById('fwModalSlib');
+    const title = document.getElementById('fwModalTitle');
+    const def = document.getElementById('fwModalDef');
+    const sub = document.getElementById('fwModalSubtitle');
+    const vis = document.getElementById('fwModalVisual');
+    const apply = document.getElementById('fwModalApply');
+    const refs = document.getElementById('fwModalRefs');
+
+    function open(id) {
+      const d = DETAILS[id]; if (!d) return;
+      slib.textContent = 'Slibrary ' + d.slibNum + ' — ' + d.slibName;
+      title.textContent = d.name;
+      def.textContent = d.definition;
+      sub.textContent = d.desc;
+      vis.innerHTML = d.svg;
+      apply.innerHTML = d.whenToApply.map(b => '<li>' + b + '</li>').join('');
+      refs.innerHTML = (d.harvardRefs || []).map(r => '<li>' + r + '</li>').join('');
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+    function close() {
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+    document.addEventListener('click', e => {
+      const card = e.target.closest('.fw-card[data-fw]');
+      if (card) { e.preventDefault(); open(card.getAttribute('data-fw')); return; }
+      if (e.target.getAttribute('data-close')) { e.preventDefault(); close(); }
+    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  })();
+  </script>
+  <footer class="page-footer">
+    <strong>MASCO302</strong> · New Product Development for Growth · © 2026 Dr. Hildegard Haas · EU Business School · All rights reserved
+  </footer>
+</body>
+</html>
